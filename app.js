@@ -56,9 +56,10 @@
     repspeed: store.get('repspeed', N.paceDefault),
     talk: store.get('talk', 1),
     ff: store.get('ff', 'off'),
+    theme: store.get('theme', 'match'),
     rounds: store.get('rounds', N.roundsDefault)
   };
-  var BUILD = '20261205';
+  var BUILD = '20261206';
   /* week 1 starts on plan.start; weeks keep counting after week 4 (Next Phase) */
   function planWeek(dt) {
     var P = C.plan, a = P.start.split('-'), d = dt || new Date();
@@ -135,6 +136,19 @@
   if (!(S.repspeed >= 0 && S.repspeed < N.paceNames.length)) S.repspeed = N.paceDefault;
   if (S.talk !== 0 && S.talk !== 1) S.talk = 1;
   if (['both', 'feel', 'fix', 'off'].indexOf(S.ff) < 0) S.ff = 'off';
+  /* the look: Match phone (Soft glow by day, Dark athletic when the phone is dark), or one theme always */
+  var THEMES = [{ t: 'Match phone', v: 'match' }, { t: 'Soft glow', v: 'glow' }, { t: 'Dark athletic', v: 'dark' }, { t: 'Sunrise', v: 'sun' }];
+  var BARCOLOR = { glow: '#9DC3E6', dark: '#0e1117', sun: '#ffe9c9' };
+  if (['match', 'glow', 'dark', 'sun'].indexOf(S.theme) < 0) S.theme = 'match';
+  var darkMq = null;
+  try { darkMq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null; } catch (e) { darkMq = null; }
+  function applyTheme() {
+    var t = S.theme === 'match' ? ((darkMq && darkMq.matches) ? 'dark' : 'glow') : S.theme;
+    document.documentElement.setAttribute('data-theme', t);
+    try { var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', BARCOLOR[t]); } catch (e) { /* ignore */ }
+  }
+  applyTheme();
+  try { if (darkMq) { if (darkMq.addEventListener) darkMq.addEventListener('change', applyTheme); else if (darkMq.addListener) darkMq.addListener(applyTheme); } } catch (e) { /* ignore */ }
   /* what the voice says about feel and fix: both, feel only, fix only, or nothing */
   function ffTypes() { return S.ff === 'both' ? ['feel', 'fix'] : (S.ff === 'feel' ? ['feel'] : (S.ff === 'fix' ? ['fix'] : [])); }
   if (N.rounds.indexOf(S.rounds) < 0) S.rounds = N.roundsDefault;
@@ -1144,7 +1158,14 @@
     unlockScreen();
     if (s.voice) { recordSession(true); clearResume(); }
     G.running = false;
-    appEl.appendChild(h('div', { class: 'screen finish' },
+    var confetti = null;
+    if (s.voice) {
+      var cols = ['#ff6b6b', '#ffd93d', '#4ecdc4', '#5b8def', '#b36bff', '#8be04e'], pieces = [], ci;
+      for (ci = 0; ci < 28; ci++) pieces.push(h('i', { style: 'left:' + Math.round((ci * 37) % 100) + '%;background:' + cols[ci % cols.length] + ';animation-delay:' + ((ci % 9) * 0.18).toFixed(2) + 's;animation-duration:' + (2.6 + (ci % 5) * 0.35).toFixed(2) + 's' }));
+      confetti = h('div', { class: 'confetti', 'aria-hidden': 'true' }, pieces);
+    }
+    appEl.appendChild(h('div', { class: 'screen finish' + (s.voice ? ' celebrate' : '') },
+      confetti,
       h('h1', {}, s.msg || 'Done'),
       h('button', { class: 'btn start', type: 'button', onclick: function () { goHome(); } }, 'Home')));
     if (s.voice) Voice.say([{ id: DONE_CUE[S.day], text: curDay().title.split(':')[0] + ' complete.' }], { nocap: true });
@@ -1439,6 +1460,30 @@
     Voice.clear(); unlockScreen();
     renderHome();
   }
+  /* motion marks: the big number pulses in its last 3 seconds; on workout screens the rep number bumps and the UP / DOWN strip pops when it changes */
+  function decorate() {
+    if (!G.ui || !G.ui.root) return;
+    var work = G.ui.root.className.indexOf('work') >= 0, bigs = G.ui.root.querySelectorAll('.card .big'), i, b, tx;
+    for (i = 0; i < bigs.length; i++) {
+      b = bigs[i]; tx = b.textContent;
+      if (/^([123]|0:0[123])$/.test(tx)) { if (b.className.indexOf('low') < 0) b.className += ' low'; }
+      else if (b.className.indexOf('low') >= 0) b.className = b.className.replace(/ ?\blow\b/, '');
+      if (work && b.getAttribute('data-t') !== tx) {
+        if (b.getAttribute('data-t') !== null && /^\d+ \/ \d+$/.test(tx)) { b.className = b.className.replace(/ ?\bbump\b/, ''); void b.offsetWidth; b.className += ' bump'; }
+        b.setAttribute('data-t', tx);
+      }
+    }
+    if (work) {
+      var sts = G.ui.root.querySelectorAll('.card .strip'), w;
+      for (i = 0; i < sts.length; i++) {
+        w = sts[i].textContent.split(' ')[0];
+        if (sts[i].getAttribute('data-w') !== w) {
+          if (sts[i].getAttribute('data-w') !== null && (w === 'UP' || w === 'DOWN' || w === 'OUT' || w === 'IN' || w === 'TAP')) { sts[i].className = sts[i].className.replace(/ ?\bpop\b/, ''); void sts[i].offsetWidth; sts[i].className += ' pop'; }
+          sts[i].setAttribute('data-w', w);
+        }
+      }
+    }
+  }
   var lastT = nowMs();
   setInterval(function () {
     var n = nowMs(), dt = Math.min(0.5, (n - lastT) / 1000);
@@ -1447,6 +1492,7 @@
     if (G.paused) return;
     if (G.running) G.activeSec = (G.activeSec || 0) + dt;
     if (G.running && G.step && stepTick[G.step.t]) stepTick[G.step.t](G.step, dt);
+    if (G.running) decorate();
     if (G.running && G.step && G.ui && G.ui.skip) { var sl = skipLabel(); if (G.ui.skip.textContent !== sl) G.ui.skip.textContent = sl; }
   }, 100);
 
@@ -1584,6 +1630,11 @@
       h('label', {}, 'Spoken feel and fix (what you should feel, and what to fix)'),
       segOf([{ t: 'Both', v: 'both' }, { t: 'Feel only', v: 'feel' }, { t: 'Fix only', v: 'fix' }, { t: 'Off', v: 'off' }], function () { return S.ff; }, function (v) { S.ff = v; store.set('ff', v); }),
       h('div', { class: 'vtest' }, test));
+  }
+  function themeBox() {
+    return h('section', { class: 'sec voicebox' }, h('h2', {}, 'Theme'),
+      h('label', {}, 'Look of the app (Match phone follows your phone\'s light or dark setting)'),
+      segOf(THEMES, function () { return S.theme; }, function (v) { S.theme = v; store.set('theme', v); applyTheme(); }, 'wrap'));
   }
   function settingsBox() {
     return h('section', { class: 'sec voicebox' }, h('h2', {}, 'Pace, rep speed and rounds'),
@@ -1724,7 +1775,7 @@
     appEl.textContent = '';
     appEl.appendChild(h('div', { class: 'screen' }, h('h1', {}, 'Settings'),
       h('div', { class: 'slots' }, slotBox('her'), slotBox('his')),
-      settingsBox(), equipmentBox(), voiceBox(),
+      themeBox(), settingsBox(), equipmentBox(), voiceBox(),
       h('button', { class: 'btn start', type: 'button', onclick: renderHome }, 'Back'),
       h('p', { class: 'sub build' }, 'Build ' + BUILD)));
   }

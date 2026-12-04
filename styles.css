@@ -222,3 +222,94 @@ h1{font-size:26px;margin:4px 0 2px}
 .seeit a{color:var(--btn);font-weight:700}
 .startline.doit{font-size:17px;margin-top:6px}
 .feelfix p{margin:0 0 6px}.feelfix p:last-child{margin:0}
+
+/* ================= Dec 6: themes, Nunito font and motion =================
+   Everything above is unchanged. The look is picked in Settings > Theme (Match phone, Soft glow, Dark athletic, Sunrise);
+   app.js puts data-theme="glow|dark|sun" on the page. With no data-theme the old look shows. */
+@font-face{font-family:"Nunito";font-style:normal;font-weight:200 1000;font-display:swap;src:url("fonts/nunito-latin-wght-normal.woff2") format("woff2-variations"),url("fonts/nunito-latin-wght-normal.woff2") format("woff2")}
+
+html[data-theme="glow"]{--bg:#f7f2ee;--bgimg:linear-gradient(160deg,#fdf1ea 0%,#eef4fc 55%,#ecf6ee 100%);--ink:#1f2430;--muted:#5a6272;--card:rgba(255,255,255,.78);--line:#d9d3e3;
+  --btn:#3a5fd0;--btn2:#7b4fd6;--btn-ink:#fff;--glow:rgba(91,110,225,.45);--shadow:0 6px 18px rgba(60,70,120,.14);
+  --inputbg:#fff;--rowbg:rgba(255,255,255,.72);--altbg:rgba(255,255,255,.88);--barbg:#e4e1ec;--blur:blur(10px)}
+html[data-theme="dark"]{--bg:#0e1117;--bgimg:radial-gradient(120% 80% at 50% 0%,#1b2433 0%,#0e1117 62%);--ink:#eaf0f8;--muted:#9aa7ba;--card:rgba(26,32,43,.92);--line:#2c3646;
+  --warm-fill:#34200f;--warm-line:#ff8a3d;--work-fill:#10243f;--work-line:#3d9bff;--cool-fill:#12301c;--cool-line:#8be04e;
+  --btn:#2f7bff;--btn2:#00b8ff;--btn-ink:#fff;--glow:rgba(61,155,255,.55);--shadow:0 6px 20px rgba(0,0,0,.5);
+  --inputbg:#0f141c;--rowbg:rgba(255,255,255,.06);--altbg:rgba(255,255,255,.07);--barbg:rgba(255,255,255,.14);--blur:none;color-scheme:dark}
+html[data-theme="sun"]{--bg:#fff6e6;--bgimg:linear-gradient(170deg,#fffaf0 0%,#ffe9c9 60%,#ffdcc8 100%);--ink:#3a2030;--muted:#7a5a68;--card:rgba(255,255,255,.88);--line:#efd2b4;
+  --warm-fill:#FFE0C7;--warm-line:#FF9A62;--work-fill:#F6DDEE;--work-line:#C0629B;--cool-fill:#FFF0B8;--cool-line:#E7B02E;
+  --btn:#d9482f;--btn2:#a8326b;--btn-ink:#fff;--glow:rgba(217,72,47,.45);--shadow:0 6px 18px rgba(150,70,40,.16);
+  --inputbg:#fff;--rowbg:rgba(255,255,255,.72);--altbg:rgba(255,255,255,.9);--barbg:#f2dcc3;--blur:blur(6px)}
+
+html[data-theme]{--fill:var(--work-fill);--edge:var(--work-line)}
+html[data-theme] body{font-family:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);background-image:var(--bgimg);background-attachment:fixed;color:var(--ink)}
+html[data-theme] button,html[data-theme] input,html[data-theme] select{font-family:inherit}
+html[data-theme] #play{background:transparent}
+html[data-theme] h1{font-weight:900;letter-spacing:-.01em}
+html[data-theme] .sec h2,html[data-theme] .band .secname{font-weight:900}
+
+/* buttons: rounded, gradient, soft glow */
+html[data-theme] .btn{border-radius:26px;border-color:transparent;background-color:var(--btn);background-image:linear-gradient(135deg,var(--btn),var(--btn2));color:var(--btn-ink);font-weight:800;box-shadow:var(--shadow);transition:transform .12s ease,box-shadow .2s ease,filter .2s ease}
+html[data-theme] .btn:active{transform:scale(.94);box-shadow:0 0 16px var(--glow);filter:brightness(1.08)}
+html[data-theme] .btn.alt,html[data-theme] .seg .btn[aria-pressed=false],html[data-theme] .btn.day[aria-pressed=false]{background-image:none;background-color:var(--altbg);color:var(--btn);border:2px solid var(--btn)}
+html[data-theme] .seg .btn[aria-pressed=true],html[data-theme] .btn.day[aria-pressed=true]{background-color:var(--btn);background-image:linear-gradient(135deg,var(--btn),var(--btn2));color:var(--btn-ink);border-color:transparent;box-shadow:0 0 14px var(--glow)}
+html[data-theme] .btn:disabled{box-shadow:none}
+html[data-theme] .link{color:var(--btn);font-weight:700}
+html[data-theme] .seeit a{color:var(--btn)}
+
+/* cards and sections */
+html[data-theme] .sec{border-radius:20px;border-color:var(--edge);background-color:var(--fill);background-image:linear-gradient(160deg,var(--fill) 0%,color-mix(in srgb,var(--edge) 38%,var(--fill)) 100%);box-shadow:var(--shadow)}
+html[data-theme] .voicebox{--fill:var(--card);--edge:var(--line)}
+html[data-theme] .slot,html[data-theme] .today,html[data-theme] .verse{background:var(--card);border-radius:20px;border-color:var(--line);box-shadow:var(--shadow);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+html[data-theme] .today{border-color:var(--btn)}
+html[data-theme] .today.resume{background:var(--card)}
+html[data-theme] .band{background-color:var(--fill);background-image:linear-gradient(120deg,var(--fill) 0%,color-mix(in srgb,var(--edge) 55%,var(--fill)) 100%);border-bottom:0;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+html[data-theme] .card{background:var(--card);border-radius:22px;border-color:var(--edge);box-shadow:var(--shadow);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+html[data-theme] .row,html[data-theme] .startline,html[data-theme] .howbox,html[data-theme] .ladstep,html[data-theme] .easier{background:var(--rowbg);border-radius:14px}
+html[data-theme] .row{border-color:var(--edge)}
+html[data-theme] .startline{border-left-color:var(--edge)}
+html[data-theme] .bar{background:var(--barbg);height:12px;border-radius:8px}
+html[data-theme] .bar i{background-image:linear-gradient(90deg,var(--edge),var(--btn2));border-radius:8px;transition:width .25s linear}
+html[data-theme] .dock,html[data-theme] .ctrls{background:var(--bg);background-image:var(--bgimg);background-attachment:fixed}
+html[data-theme] input,html[data-theme] select{background:var(--inputbg);color:var(--ink);border-color:var(--line);border-radius:14px}
+html[data-theme] .msg{filter:brightness(1.05)}
+html[data-theme="dark"] .msg{filter:brightness(1.7)}
+html[data-theme] .card .big{text-shadow:0 2px 10px var(--glow)}
+
+/* motion: everywhere (warm-up, cool-down and the rest) */
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes cardin{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+html[data-theme] #app>.screen{animation:rise .35s ease both}
+html[data-theme] #app>#play{animation:fade .3s ease both}
+html[data-theme] .card{animation:cardin .4s ease both}
+html[data-theme] .card .big.low{animation:pulse 1s ease-in-out infinite}
+
+/* motion: lively, on the workout screens only */
+@keyframes bump{0%{transform:scale(1)}35%{transform:scale(1.22)}100%{transform:scale(1)}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}60%{transform:scale(1.12);opacity:1}100%{transform:scale(1);opacity:1}}
+@keyframes breathe{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(34,197,94,0)}50%{transform:scale(1.025);box-shadow:0 0 18px 2px rgba(34,197,94,.45)}}
+@keyframes edgeglow{0%,100%{box-shadow:var(--shadow)}50%{box-shadow:var(--shadow),0 0 22px 2px var(--glow)}}
+@keyframes sheen{0%,70%{transform:translateX(-120%)}100%{transform:translateX(220%)}}
+html[data-theme] #play.work .card{animation:cardin .4s ease both,edgeglow 3s ease-in-out .5s infinite}
+html[data-theme] #play.work .card .big.bump{animation:bump .35s ease-out}
+html[data-theme] #play.work .card .strip.pop{animation:pop .3s ease-out}
+html[data-theme] #play.work .card .strip.hold{animation:breathe 2.4s ease-in-out infinite}
+html[data-theme] #play.work .ctrls .btn{position:relative;overflow:hidden}
+html[data-theme] #play.work .ctrls .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);animation:sheen 6s ease-in-out infinite;pointer-events:none}
+html[data-theme] #play.work .ctrls .btn:nth-child(2)::after{animation-delay:.3s}
+html[data-theme] #play.work .ctrls .btn:nth-child(3)::after{animation-delay:.6s}
+html[data-theme] #play.work .ctrls .btn:nth-child(4)::after{animation-delay:.9s}
+html[data-theme] #play.work .ctrls .btn:nth-child(5)::after{animation-delay:1.2s}
+html[data-theme] #play.work .ctrls .btn:nth-child(6)::after{animation-delay:1.5s}
+
+/* finish celebration: after a full workout only */
+@keyframes fall{0%{transform:translateY(-12vh) rotate(0);opacity:1}100%{transform:translateY(108vh) rotate(720deg);opacity:.9}}
+.confetti{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:5}
+.confetti i{position:absolute;top:0;width:10px;height:16px;border-radius:2px;opacity:0;animation:fall 3.2s ease-in both}
+html[data-theme] .finish.celebrate h1{animation:pop .8s ease-out both}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .confetti{display:none}
+}
