@@ -57,9 +57,10 @@
     talk: store.get('talk', 1),
     ff: store.get('ff', 'off'),
     theme: store.get('theme', 'match'),
+    voicepick: store.get('voicepick', 'auto'),
     rounds: store.get('rounds', N.roundsDefault)
   };
-  var BUILD = '20261206';
+  var BUILD = '20261207';
   /* week 1 starts on plan.start; weeks keep counting after week 4 (Next Phase) */
   function planWeek(dt) {
     var P = C.plan, a = P.start.split('-'), d = dt || new Date();
@@ -342,6 +343,11 @@
       if (this.picked) return this.picked;
       try {
         var vs = window.speechSynthesis.getVoices() || [];
+        /* a voice chosen in Settings wins; if it is gone from the phone, Automatic is used */
+        if (S.voicepick && S.voicepick !== 'auto') {
+          var chosen = vs.filter(function (v) { return v.voiceURI === S.voicepick; })[0];
+          if (chosen) { this.picked = chosen; return chosen; }
+        }
         var en = vs.filter(function (v) { return /^en[-_]US/i.test(v.lang); });
         if (!en.length) en = vs.filter(function (v) { return /^en/i.test(v.lang); });
         var fem = /female|samantha|victoria|karen|moira|tessa|fiona|zira|jenny|aria|susan|hazel|catherine|serena|allison|ava\b|nicky|kathy|heather|linda/i;
@@ -1616,7 +1622,29 @@
     });
   }
 
+  /* the English voices on this phone, for the Voice choice in Settings */
+  function englishVoices() {
+    try {
+      return (window.speechSynthesis.getVoices() || []).filter(function (v) { return /^en/i.test(v.lang); })
+        .sort(function (a, b) { return (a.name || '').localeCompare(b.name || ''); });
+    } catch (e) { return []; }
+  }
   function voiceBox() {
+    var pickSel = h('select', { 'aria-label': 'Voice' }), pickNote = h('p', { class: 'sub' }, '');
+    function fillVoices() {
+      var vs = englishVoices(), ok = false;
+      pickSel.textContent = '';
+      pickSel.appendChild(h('option', { value: 'auto' }, 'Automatic'));
+      vs.forEach(function (v) {
+        if (v.voiceURI === S.voicepick) ok = true;
+        pickSel.appendChild(h('option', { value: v.voiceURI }, v.name + ' (' + v.lang.replace('_', '-') + ')'));
+      });
+      pickSel.value = ok ? S.voicepick : 'auto';
+      pickNote.textContent = vs.length ? '' : 'No other English voices found on this phone.';
+    }
+    pickSel.onchange = function () { S.voicepick = pickSel.value; store.set('voicepick', S.voicepick); Voice.picked = null; };
+    fillVoices();
+    try { if ('speechSynthesis' in window) window.speechSynthesis.onvoiceschanged = fillVoices; } catch (e) { /* ignore */ }
     var speedRow = segOf(SPEEDNAMES.map(function (n, i) { return { t: n, v: i }; }), function () { return S.vspeed; }, function (v) { S.vspeed = v; store.set('vspeed', v); }, 'vseg');
     var test = h('button', { class: 'btn alt small', type: 'button', onclick: function () {
       Voice.unlock(); Voice.clear();
@@ -1625,6 +1653,7 @@
     } }, 'Test voice');
     return h('section', { class: 'sec voicebox' }, h('h2', {}, 'Voice'),
       h('label', {}, 'Speed'), speedRow,
+      h('label', {}, 'Voice (the phone voice; your own recordings still play first)'), h('div', { class: 'ctl' }, pickSel), pickNote,
       h('label', {}, 'Spoken instructions (how to do each move)'),
       segOf([{ t: 'On', v: 1 }, { t: 'Off', v: 0 }], function () { return S.talk; }, function (v) { S.talk = v; store.set('talk', v); }),
       h('label', {}, 'Spoken feel and fix (what you should feel, and what to fix)'),
