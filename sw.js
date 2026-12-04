@@ -1,8 +1,8 @@
 /* Offline copy. Saves every file on the first visit. With a signal the newest
    files load; with no signal the saved files open. Change VERSION on each update. */
-var VERSION = 'workout-20261207';
+var VERSION = 'workout-20261208';
 var FILES = [
-  './', 'index.html', 'styles.css?v=20261207', 'content.js?v=20261207', 'app.js?v=20261207',
+  './', 'index.html', 'styles.css?v=20261208', 'content.js?v=20261208', 'app.js?v=20261208',
   'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'fonts/nunito-latin-wght-normal.woff2'
 ];
 self.addEventListener('install', function (e) {

@@ -60,7 +60,7 @@
     voicepick: store.get('voicepick', 'auto'),
     rounds: store.get('rounds', N.roundsDefault)
   };
-  var BUILD = '20261207';
+  var BUILD = '20261208';
   /* week 1 starts on plan.start; weeks keep counting after week 4 (Next Phase) */
   function planWeek(dt) {
     var P = C.plan, a = P.start.split('-'), d = dt || new Date();
@@ -1640,11 +1640,19 @@
         pickSel.appendChild(h('option', { value: v.voiceURI }, v.name + ' (' + v.lang.replace('_', '-') + ')'));
       });
       pickSel.value = ok ? S.voicepick : 'auto';
-      pickNote.textContent = vs.length ? '' : 'No other English voices found on this phone.';
+      pickNote.textContent = vs.length ? '' : 'No other English voices found on this phone. Tap Refresh voices. If it stays empty, open your phone\'s Settings, search for Text-to-speech, choose Google Speech Services and install an English voice.';
     }
     pickSel.onchange = function () { S.voicepick = pickSel.value; store.set('voicepick', S.voicepick); Voice.picked = null; };
     fillVoices();
     try { if ('speechSynthesis' in window) window.speechSynthesis.onvoiceschanged = fillVoices; } catch (e) { /* ignore */ }
+    /* some phones give the voice list late: ask again at 0.5, 1, 2 and 4 seconds, and stop once voices are found or Settings is closed */
+    [500, 1000, 2000, 4000].forEach(function (ms) {
+      setTimeout(function () { if (pickSel.isConnected && englishVoices().length && pickSel.options.length <= 1) fillVoices(); }, ms);
+    });
+    var refresh = h('button', { class: 'btn alt small', type: 'button', onclick: function () {
+      Voice.unlock(); fillVoices();
+      setTimeout(fillVoices, 600); setTimeout(fillVoices, 1800);
+    } }, 'Refresh voices');
     var speedRow = segOf(SPEEDNAMES.map(function (n, i) { return { t: n, v: i }; }), function () { return S.vspeed; }, function (v) { S.vspeed = v; store.set('vspeed', v); }, 'vseg');
     var test = h('button', { class: 'btn alt small', type: 'button', onclick: function () {
       Voice.unlock(); Voice.clear();
@@ -1653,7 +1661,7 @@
     } }, 'Test voice');
     return h('section', { class: 'sec voicebox' }, h('h2', {}, 'Voice'),
       h('label', {}, 'Speed'), speedRow,
-      h('label', {}, 'Voice (the phone voice; your own recordings still play first)'), h('div', { class: 'ctl' }, pickSel), pickNote,
+      h('label', {}, 'Voice (the phone voice; your own recordings still play first)'), h('div', { class: 'ctl' }, pickSel), h('div', { class: 'vtest' }, refresh), pickNote,
       h('label', {}, 'Spoken instructions (how to do each move)'),
       segOf([{ t: 'On', v: 1 }, { t: 'Off', v: 0 }], function () { return S.talk; }, function (v) { S.talk = v; store.set('talk', v); }),
       h('label', {}, 'Spoken feel and fix (what you should feel, and what to fix)'),
