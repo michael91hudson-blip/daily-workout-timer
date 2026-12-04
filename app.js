@@ -60,7 +60,7 @@
     voicepick: store.get('voicepick', 'auto'),
     rounds: store.get('rounds', N.roundsDefault)
   };
-  var BUILD = '20261208';
+  var BUILD = 'Version 1.0 \u00b7 Dec 4, 2026 \u00b7 5:24 PM CST';
   /* week 1 starts on plan.start; weeks keep counting after week 4 (Next Phase) */
   function planWeek(dt) {
     var P = C.plan, a = P.start.split('-'), d = dt || new Date();
@@ -1640,7 +1640,7 @@
         pickSel.appendChild(h('option', { value: v.voiceURI }, v.name + ' (' + v.lang.replace('_', '-') + ')'));
       });
       pickSel.value = ok ? S.voicepick : 'auto';
-      pickNote.textContent = vs.length ? '' : 'No other English voices found on this phone. Tap Refresh voices. If it stays empty, open your phone\'s Settings, search for Text-to-speech, choose Google Speech Services and install an English voice.';
+      pickNote.textContent = vs.length ? '' : 'No other English voices found on this phone. Tap Refresh voices. If it stays empty, choose the voice in your phone\'s settings instead: open Settings, search for Text-to-speech, set the Preferred engine to Speech Recognition and Synthesis from Google, tap the gear next to it, install an English voice, and pick one. Then close this app fully and reopen it. With Automatic selected, the app uses the voice you pick there.';
     }
     pickSel.onchange = function () { S.voicepick = pickSel.value; store.set('voicepick', S.voicepick); Voice.picked = null; };
     fillVoices();
@@ -1814,7 +1814,7 @@
       h('div', { class: 'slots' }, slotBox('her'), slotBox('his')),
       themeBox(), settingsBox(), equipmentBox(), voiceBox(),
       h('button', { class: 'btn start', type: 'button', onclick: renderHome }, 'Back'),
-      h('p', { class: 'sub build' }, 'Build ' + BUILD)));
+      h('p', { class: 'sub build' }, BUILD)));
   }
 
   function renderHome() {
