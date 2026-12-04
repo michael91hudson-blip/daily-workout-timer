@@ -1,4 +1,4 @@
-/* All words and numbers for the app. Text copied from the workout documents (Oct 26 – Nov 22, 2026, saved Nov 20); the documents win if they differ. */
+/* All words and numbers for the app. Text copied from the workout documents (Dec 7, 2026 – Jan 3, 2027, saved Dec 4); the documents win if they differ. */
 window.CONTENT = {
  "days": [
   {
@@ -7,12 +7,12 @@ window.CONTENT = {
    "subtitle": "Works chest, shoulders, arms, upper back, abs, and lower back.",
    "box": [
     "Workout: Do the moves in order, top to bottom. Each number lines up with the same number in her workout, so you can do them at the same time.",
-    "Sets: choose 2, 3 or 4 before you start; 3 is the default. Rest: 1–2 min between sets.",
+    "Sets: start at 2. Choose 2, 3 or 4 before you start, going up as When to Move Up or Down says. Rest: 1–2 min between sets.",
     "One set: one set is one pass through the moves in order. Rest, then do the next set.",
     "Effort: end each set when you could still do 2–3 more good reps.",
     "Speed: take about 1 second to lift and about 3 seconds to lower. Where a move says to pause, pause about 1 second.",
     "Breathing: breathe steadily through every move and never hold your breath. Where a move gives its own breathing cue, follow it.",
-    "Weights: you each use your own. Choose your weight before you start. Her: 2 to 5 lb. His: 10 to 20 lb per hand. Keep one weight for the whole workout.",
+    "Weights: you each use your own. Choose your weight before you start. Her: 2 to 5 lb. His: 10 to 20 lb per hand. Keep one weight for the whole workout. Today: his dumbbells are 10 lb and hers are 5 lb. If 5 lb is too heavy for 8 good reps on a move, she uses the 2 lb wrist weights for that move.",
     "Tool: before you start, choose dumbbells or bands for Single-Arm Rows and Biceps Curls, the moves that have a band version. Every other move stays as listed. Choose bands only once you own them.",
     "10-second holds: Curl-Ups, Side Planks, and Bird Dogs use 10-second holds: 5 in set 1, 3 in set 2, 1 in set 3, and 1 in set 4. Stop at the number of sets you chose. Rest about 3 seconds between holds.",
     "Timing: take about 10 seconds to get into position before each move. When you finish all your reps or holds on one side, take about 10 seconds to switch sides. Moves that switch sides on every rep need no switch time.",
@@ -20,12 +20,12 @@ window.CONTENT = {
    ],
    "boxHer": [
     "Workout: Do the moves in order, top to bottom. Each number lines up with the same number in his workout, so you can do them at the same time.",
-    "Sets: choose 2, 3 or 4 before you start; 3 is the default. Rest: 1–2 min between sets.",
+    "Sets: start at 2. Choose 2, 3 or 4 before you start, going up as When to Move Up or Down says. Rest: 1–2 min between sets.",
     "One set: one set is one pass through the moves in order. Rest, then do the next set.",
     "Effort: end each set when you could still do 2–3 more good reps.",
     "Speed: take about 1 second to lift and about 3 seconds to lower. Where a move says to pause, pause about 1 second.",
     "Breathing: breathe steadily through every move and never hold your breath. Where a move gives its own breathing cue, follow it.",
-    "Weights: you each use your own. Choose your weight before you start. Her: 2 to 5 lb. His: 10 to 20 lb per hand. Keep one weight for the whole workout.",
+    "Weights: you each use your own. Choose your weight before you start. Her: 2 to 5 lb. His: 10 to 20 lb per hand. Keep one weight for the whole workout. Today: his dumbbells are 10 lb and hers are 5 lb. If 5 lb is too heavy for 8 good reps on a move, she uses the 2 lb wrist weights for that move.",
     "Tool: before you start, choose dumbbells or bands for Single-Arm Rows and Biceps Curls, the moves that have a band version. Every other move stays as listed. Choose bands only once you own them.",
     "10-second holds: Curl-Ups and Bird Dogs use 10-second holds. Start with 3 in set 1, 2 in set 2, and 1 in sets 3 and 4. Stop at the number of sets you chose. When that feels steady, move to 4, 3, 2, 1, then to 5, 3, 1, 1. Rest about 3 seconds between holds.",
     "Timing: take about 10 seconds to get into position before each move. When you finish all your reps or holds on one side, take about 10 seconds to switch sides. Moves that switch sides on every rep need no switch time.",
@@ -42,11 +42,11 @@ window.CONTENT = {
       "ladder": "pushups",
       "name": "Counter Pushups",
       "amount": "8–15",
-      "show": "Set up: hands on the counter, slightly wider than your shoulders. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders down and back, and hips in line, not sagging.",
+      "show": "Set up: hands on the counter, slightly wider than your shoulders, fingers pointing forward. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders away from your ears, and hips in line, not sagging.",
       "see": "nasm.org/resource-center/exercise-library/incline-push-up",
       "how": {
        "id": "daya-m1-her-how",
-       "text": "Set up: hands on the counter, slightly wider than your shoulders. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders down and back, and hips in line, not sagging."
+       "text": "Set up: hands on the counter, slightly wider than your shoulders, fingers pointing forward. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders away from your ears, and hips in line, not sagging."
       },
       "easier": "Wall pushups",
       "easierSteps": [
@@ -57,7 +57,7 @@ window.CONTENT = {
       ],
       "row": "Counter Pushups",
       "start": 2,
-      "startLine": "Set up: hands on the counter, slightly wider than your shoulders. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter.",
+      "startLine": "Set up: hands on the counter, slightly wider than your shoulders, fingers pointing forward. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter.",
       "first": {
        "id": "first-down-toward-the-counter",
        "text": "First move: down toward the counter."
@@ -67,11 +67,11 @@ window.CONTENT = {
       "ladder": "pushups",
       "name": "Floor Pushups",
       "amount": "8–15",
-      "show": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging.",
+      "show": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, fingers pointing forward, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging.",
       "see": "nasm.org/resource-center/exercise-library/push-up",
       "how": {
        "id": "how-pushups-4",
-       "text": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging."
+       "text": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, fingers pointing forward, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging."
       },
       "easier": "Knee pushups",
       "easierSteps": [
@@ -82,7 +82,7 @@ window.CONTENT = {
       ],
       "row": "Floor Pushups",
       "start": 4,
-      "startLine": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, feet together or hip-width apart, body in a straight line from head to heels. First move: down.",
+      "startLine": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, fingers pointing forward, feet together or hip-width apart, body in a straight line from head to heels. First move: down.",
       "first": {
        "id": "first-down",
        "text": "First move: down."
@@ -95,17 +95,17 @@ window.CONTENT = {
       "ladder": "row",
       "name": "Single-Arm Rows",
       "amount": "8–15/side",
-      "show": "Works with: dumbbell, kettlebell, or wrist weight (strapped on your wrist instead of holding anything). Band: pick Bands under Using to see the Band Row. No equipment: Pull-Up Superman. Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up. Do it: 1. Pull the weight up by bending your elbow and drawing your upper arm back, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting.",
+      "show": "Works with: dumbbell, kettlebell, or wrist weight (strapped on your wrist instead of holding anything). Band: pick Bands under Using to see the Band Row. No equipment: Pull-Up Superman. Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up. Do it: 1. Pull the weight up by bending your elbow and driving it back toward your hip, like reaching for your back pocket, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting.",
       "see": "acefitness.org/resources/everyone/exercise-library/126/single-arm-row",
       "how": {
        "id": "how-row-2",
-       "text": "Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up. Do it: 1. Pull the weight up by bending your elbow and drawing your upper arm back, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting."
+       "text": "Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up. Do it: 1. Pull the weight up by bending your elbow and driving it back toward your hip, like reaching for your back pocket, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Single-Arm Rows",
       "start": 2,
-      "startLine": "Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up.",
+      "startLine": "Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -115,17 +115,17 @@ window.CONTENT = {
       "ladder": "row",
       "name": "Single-Arm Rows",
       "amount": "8–15/side",
-      "show": "Works with: dumbbell, kettlebell, or wrist weight (strapped on your wrist instead of holding anything). Band: pick Bands under Using to see the Band Row. No equipment: Pull-Up Superman. Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up. Do it: 1. Pull the weight up by bending your elbow and drawing your upper arm back, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting.",
+      "show": "Works with: dumbbell, kettlebell, or wrist weight (strapped on your wrist instead of holding anything). Band: pick Bands under Using to see the Band Row. No equipment: Pull-Up Superman. Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up. Do it: 1. Pull the weight up by bending your elbow and driving it back toward your hip, like reaching for your back pocket, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting.",
       "see": "acefitness.org/resources/everyone/exercise-library/126/single-arm-row",
       "how": {
        "id": "how-row-2",
-       "text": "Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up. Do it: 1. Pull the weight up by bending your elbow and drawing your upper arm back, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting."
+       "text": "Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up. Do it: 1. Pull the weight up by bending your elbow and driving it back toward your hip, like reaching for your back pocket, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Single-Arm Rows",
       "start": 2,
-      "startLine": "Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up.",
+      "startLine": "Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -138,17 +138,17 @@ window.CONTENT = {
       "ladder": "press",
       "name": "Seated Overhead Press",
       "amount": "8–15",
-      "show": "Works with: dumbbells, kettlebells, or wrist weights. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop.",
+      "show": "Works with: dumbbells, kettlebells, or wrist weights. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop.",
       "see": "acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press",
       "how": {
        "id": "how-press-1",
-       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop."
+       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Seated Overhead Press",
       "start": 1,
-      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up.",
+      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -158,17 +158,17 @@ window.CONTENT = {
       "ladder": "press",
       "name": "Seated Overhead Press",
       "amount": "8–15",
-      "show": "Works with: dumbbells, kettlebells, or wrist weights. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop.",
+      "show": "Works with: dumbbells, kettlebells, or wrist weights. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop.",
       "see": "acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press",
       "how": {
        "id": "how-press-1",
-       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop."
+       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Seated Overhead Press",
       "start": 1,
-      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up.",
+      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -181,17 +181,17 @@ window.CONTENT = {
       "ladder": "bicep",
       "name": "Biceps Curls",
       "amount": "8–15",
-      "show": "Works with: dumbbells. Band: pick Bands under Using to see the Band Biceps Curl. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Pull your shoulder blades down and back. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging.",
+      "show": "Works with: dumbbells or wrist weights. Band: pick Bands under Using to see the Band Biceps Curl. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging.",
       "see": "acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl",
       "how": {
        "id": "how-bicep-1",
-       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Pull your shoulder blades down and back. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging."
+       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Biceps Curls",
       "start": 1,
-      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Pull your shoulder blades down and back. First move: up.",
+      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -201,17 +201,17 @@ window.CONTENT = {
       "ladder": "bicep",
       "name": "Biceps Curls",
       "amount": "8–15",
-      "show": "Works with: dumbbells. Band: pick Bands under Using to see the Band Biceps Curl. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Pull your shoulder blades down and back. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging.",
+      "show": "Works with: dumbbells or wrist weights. Band: pick Bands under Using to see the Band Biceps Curl. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging.",
       "see": "acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl",
       "how": {
        "id": "how-bicep-1",
-       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Pull your shoulder blades down and back. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging."
+       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Biceps Curls",
       "start": 1,
-      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Pull your shoulder blades down and back. First move: up.",
+      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -224,17 +224,17 @@ window.CONTENT = {
       "ladder": "lateral",
       "name": "Lateral Raises",
       "amount": "8–15",
-      "show": "Works with: dumbbells. Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and pull your shoulders down and back. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight.",
+      "show": "Works with: dumbbells or wrist weights. Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and stand tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. Keep your hands no higher than your elbows. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight.",
       "see": "acefitness.org/resources/everyone/exercise-library/26/lateral-raise",
       "how": {
        "id": "how-lateral-1",
-       "text": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and pull your shoulders down and back. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight."
+       "text": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and stand tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. Keep your hands no higher than your elbows. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Lateral Raises",
       "start": 1,
-      "startLine": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and pull your shoulders down and back. First move: up.",
+      "startLine": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and stand tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -244,17 +244,17 @@ window.CONTENT = {
       "ladder": "lateral",
       "name": "Lateral Raises",
       "amount": "8–15",
-      "show": "Works with: dumbbells. Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and pull your shoulders down and back. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight.",
+      "show": "Works with: dumbbells or wrist weights. Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and stand tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. Keep your hands no higher than your elbows. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight.",
       "see": "acefitness.org/resources/everyone/exercise-library/26/lateral-raise",
       "how": {
        "id": "how-lateral-1",
-       "text": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and pull your shoulders down and back. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight."
+       "text": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and stand tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. Keep your hands no higher than your elbows. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Lateral Raises",
       "start": 1,
-      "startLine": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and pull your shoulders down and back. First move: up.",
+      "startLine": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and stand tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -287,11 +287,11 @@ window.CONTENT = {
       "ladder": "scap",
       "name": "Scapular Pushups",
       "amount": "8–15",
-      "show": "Set up: in a plank on your hands and toes, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move.",
+      "show": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move.",
       "see": null,
       "how": {
        "id": "how-scap-3",
-       "text": "Set up: in a plank on your hands and toes, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move."
+       "text": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move."
       },
       "easier": "From your knees",
       "easierSteps": [
@@ -302,7 +302,7 @@ window.CONTENT = {
       ],
       "row": "Scapular Pushups",
       "start": 3,
-      "startLine": "Set up: in a plank on your hands and toes, arms straight. First move: down (your chest sinks).",
+      "startLine": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks).",
       "first": {
        "id": "first-down-your-chest-sinks",
        "text": "First move: down (your chest sinks)."
@@ -315,17 +315,17 @@ window.CONTENT = {
       "ladder": "rfly",
       "name": "Seated Reverse Fly",
       "amount": "8–15",
-      "show": "Works with: dumbbells. Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent. First move: up. Do it: 1. Slowly raise the weights out to the sides until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back.",
+      "show": "Works with: dumbbells or wrist weights. Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent, palms facing each other. First move: up. Do it: 1. Slowly raise your upper arms, elbows and weights out to the sides together, keeping the same slight bend in your elbows, until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back.",
       "see": "mayoclinic.org/healthy-lifestyle/fitness/multimedia/reverse-fly/vid-20084679",
       "how": {
        "id": "how-rfly-1",
-       "text": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent. First move: up. Do it: 1. Slowly raise the weights out to the sides until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back."
+       "text": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent, palms facing each other. First move: up. Do it: 1. Slowly raise your upper arms, elbows and weights out to the sides together, keeping the same slight bend in your elbows, until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Seated Reverse Fly",
       "start": 1,
-      "startLine": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent. First move: up.",
+      "startLine": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent, palms facing each other. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -335,17 +335,17 @@ window.CONTENT = {
       "ladder": "rfly",
       "name": "Seated Reverse Fly",
       "amount": "8–15",
-      "show": "Works with: dumbbells. Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent. First move: up. Do it: 1. Slowly raise the weights out to the sides until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back.",
+      "show": "Works with: dumbbells or wrist weights. Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent, palms facing each other. First move: up. Do it: 1. Slowly raise your upper arms, elbows and weights out to the sides together, keeping the same slight bend in your elbows, until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back.",
       "see": "mayoclinic.org/healthy-lifestyle/fitness/multimedia/reverse-fly/vid-20084679",
       "how": {
        "id": "how-rfly-1",
-       "text": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent. First move: up. Do it: 1. Slowly raise the weights out to the sides until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back."
+       "text": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent, palms facing each other. First move: up. Do it: 1. Slowly raise your upper arms, elbows and weights out to the sides together, keeping the same slight bend in your elbows, until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Seated Reverse Fly",
       "start": 1,
-      "startLine": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent. First move: up.",
+      "startLine": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent, palms facing each other. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -479,7 +479,7 @@ window.CONTENT = {
    "subtitle": "Works thighs, glutes, back of the thighs, outer hips, and calves.",
    "box": [
     "Workout: Do the moves in order, top to bottom. Each number lines up with the same number in her workout, so you can do them at the same time.",
-    "Sets: choose 2, 3 or 4 before you start; 3 is the default. Rest: 1–2 min between sets.",
+    "Sets: start at 2. Choose 2, 3 or 4 before you start, going up as When to Move Up or Down says. Rest: 1–2 min between sets.",
     "One set: one set is one pass through the moves in order. Rest, then do the next set.",
     "Effort: end each set when you could still do 2–3 more good reps.",
     "Speed: take about 1 second to lift and about 3 seconds to lower. Where a move says to pause, pause about 1 second.",
@@ -489,7 +489,7 @@ window.CONTENT = {
    ],
    "boxHer": [
     "Workout: Do the moves in order, top to bottom. Each number lines up with the same number in his workout, so you can do them at the same time.",
-    "Sets: choose 2, 3 or 4 before you start; 3 is the default. Rest: 1–2 min between sets.",
+    "Sets: start at 2. Choose 2, 3 or 4 before you start, going up as When to Move Up or Down says. Rest: 1–2 min between sets.",
     "One set: one set is one pass through the moves in order. Rest, then do the next set.",
     "Effort: end each set when you could still do 2–3 more good reps.",
     "Speed: take about 1 second to lift and about 3 seconds to lower. Where a move says to pause, pause about 1 second.",
@@ -604,17 +604,17 @@ window.CONTENT = {
       "ladder": "stepup",
       "name": "Step-Ups",
       "amount": "8–15/side",
-      "show": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Pull your shoulders down and back. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging.",
+      "show": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Stand tall with your chest up and your shoulders down, away from your ears. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging.",
       "see": "acefitness.org/resources/everyone/exercise-library/28/step-up",
       "how": {
        "id": "how-stepup-1",
-       "text": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Pull your shoulders down and back. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging."
+       "text": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Stand tall with your chest up and your shoulders down, away from your ears. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Step-Ups",
       "start": 1,
-      "startLine": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Pull your shoulders down and back. First move: up.",
+      "startLine": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Stand tall with your chest up and your shoulders down, away from your ears. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -624,17 +624,17 @@ window.CONTENT = {
       "ladder": "stepup",
       "name": "Step-Ups",
       "amount": "8–15/side",
-      "show": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Pull your shoulders down and back. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging.",
+      "show": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Stand tall with your chest up and your shoulders down, away from your ears. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging.",
       "see": "acefitness.org/resources/everyone/exercise-library/28/step-up",
       "how": {
        "id": "how-stepup-1",
-       "text": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Pull your shoulders down and back. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging."
+       "text": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Stand tall with your chest up and your shoulders down, away from your ears. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Step-Ups",
       "start": 1,
-      "startLine": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Pull your shoulders down and back. First move: up.",
+      "startLine": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Stand tall with your chest up and your shoulders down, away from your ears. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -788,12 +788,12 @@ window.CONTENT = {
    "subtitle": "Works chest, shoulders, arms, upper back, thighs, glutes, calves, and abs.",
    "box": [
     "Workout: Do the moves in order, top to bottom. Each number lines up with the same number in her workout, so you can do them at the same time.",
-    "Sets: choose 2, 3 or 4 before you start; 3 is the default. Rest: 1–2 min between sets.",
+    "Sets: start at 2. Choose 2, 3 or 4 before you start, going up as When to Move Up or Down says. Rest: 1–2 min between sets.",
     "One set: one set is one pass through the moves in order. Rest, then do the next set.",
     "Effort: end each set when you could still do 2–3 more good reps.",
     "Speed: take about 1 second to lift and about 3 seconds to lower. Where a move says to pause, pause about 1 second.",
     "Breathing: breathe steadily through every move and never hold your breath. Where a move gives its own breathing cue, follow it.",
-    "Weights: you each use your own. Choose your weight before you start. Her: 2 to 5 lb. His: 10 to 20 lb per hand. Keep one weight for the whole workout.",
+    "Weights: you each use your own. Choose your weight before you start. Her: 2 to 5 lb. His: 10 to 20 lb per hand. Keep one weight for the whole workout. Today: his dumbbells are 10 lb and hers are 5 lb. If 5 lb is too heavy for 8 good reps on a move, she uses the 2 lb wrist weights for that move.",
     "Tool: before you start, choose dumbbells or bands for Single-Arm Rows, the move that has a band version. Every other move stays as listed. Choose bands only once you own them.",
     "10-second holds: Side Planks use 10-second holds: 5 in set 1, 3 in set 2, 1 in set 3, and 1 in set 4. Stop at the number of sets you chose. Rest about 3 seconds between holds.",
     "Timing: take about 10 seconds to get into position before each move. When you finish all your reps or holds on one side, take about 10 seconds to switch sides. Moves that switch sides on every rep need no switch time.",
@@ -801,12 +801,12 @@ window.CONTENT = {
    ],
    "boxHer": [
     "Workout: Do the moves in order, top to bottom. Each number lines up with the same number in his workout, so you can do them at the same time.",
-    "Sets: choose 2, 3 or 4 before you start; 3 is the default. Rest: 1–2 min between sets.",
+    "Sets: start at 2. Choose 2, 3 or 4 before you start, going up as When to Move Up or Down says. Rest: 1–2 min between sets.",
     "One set: one set is one pass through the moves in order. Rest, then do the next set.",
     "Effort: end each set when you could still do 2–3 more good reps.",
     "Speed: take about 1 second to lift and about 3 seconds to lower. Where a move says to pause, pause about 1 second.",
     "Breathing: breathe steadily through every move and never hold your breath. Where a move gives its own breathing cue, follow it.",
-    "Weights: you each use your own. Choose your weight before you start. Her: 2 to 5 lb. His: 10 to 20 lb per hand. Keep one weight for the whole workout.",
+    "Weights: you each use your own. Choose your weight before you start. Her: 2 to 5 lb. His: 10 to 20 lb per hand. Keep one weight for the whole workout. Today: his dumbbells are 10 lb and hers are 5 lb. If 5 lb is too heavy for 8 good reps on a move, she uses the 2 lb wrist weights for that move.",
     "Tool: before you start, choose dumbbells or bands for Single-Arm Rows, the move that has a band version. Every other move stays as listed. Choose bands only once you own them.",
     "10-second holds: Bird Dogs use 10-second holds. Start with 3 in set 1, 2 in set 2, and 1 in sets 3 and 4. Stop at the number of sets you chose. When that feels steady, move to 4, 3, 2, 1, then to 5, 3, 1, 1. Rest about 3 seconds between holds.",
     "Timing: take about 10 seconds to get into position before each move. When you finish all your reps or holds on one side, take about 10 seconds to switch sides. Moves that switch sides on every rep need no switch time.",
@@ -823,11 +823,11 @@ window.CONTENT = {
       "ladder": "pushups",
       "name": "Counter Pushups",
       "amount": "8–15",
-      "show": "Set up: hands on the counter, slightly wider than your shoulders. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders down and back, and hips in line, not sagging.",
+      "show": "Set up: hands on the counter, slightly wider than your shoulders, fingers pointing forward. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders away from your ears, and hips in line, not sagging.",
       "see": "nasm.org/resource-center/exercise-library/incline-push-up",
       "how": {
        "id": "daya-m1-her-how",
-       "text": "Set up: hands on the counter, slightly wider than your shoulders. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders down and back, and hips in line, not sagging."
+       "text": "Set up: hands on the counter, slightly wider than your shoulders, fingers pointing forward. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders away from your ears, and hips in line, not sagging."
       },
       "easier": "Wall pushups",
       "easierSteps": [
@@ -838,7 +838,7 @@ window.CONTENT = {
       ],
       "row": "Counter Pushups",
       "start": 2,
-      "startLine": "Set up: hands on the counter, slightly wider than your shoulders. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter.",
+      "startLine": "Set up: hands on the counter, slightly wider than your shoulders, fingers pointing forward. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter.",
       "first": {
        "id": "first-down-toward-the-counter",
        "text": "First move: down toward the counter."
@@ -848,11 +848,11 @@ window.CONTENT = {
       "ladder": "pushups",
       "name": "Floor Pushups",
       "amount": "8–15",
-      "show": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging.",
+      "show": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, fingers pointing forward, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging.",
       "see": "nasm.org/resource-center/exercise-library/push-up",
       "how": {
        "id": "how-pushups-4",
-       "text": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging."
+       "text": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, fingers pointing forward, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging."
       },
       "easier": "Knee pushups",
       "easierSteps": [
@@ -863,7 +863,7 @@ window.CONTENT = {
       ],
       "row": "Floor Pushups",
       "start": 4,
-      "startLine": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, feet together or hip-width apart, body in a straight line from head to heels. First move: down.",
+      "startLine": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, fingers pointing forward, feet together or hip-width apart, body in a straight line from head to heels. First move: down.",
       "first": {
        "id": "first-down",
        "text": "First move: down."
@@ -929,17 +929,17 @@ window.CONTENT = {
       "ladder": "row",
       "name": "Single-Arm Rows",
       "amount": "8–15/side",
-      "show": "Works with: dumbbell, kettlebell, or wrist weight (strapped on your wrist instead of holding anything). Band: pick Bands under Using to see the Band Row. No equipment: Pull-Up Superman. Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up. Do it: 1. Pull the weight up by bending your elbow and drawing your upper arm back, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting.",
+      "show": "Works with: dumbbell, kettlebell, or wrist weight (strapped on your wrist instead of holding anything). Band: pick Bands under Using to see the Band Row. No equipment: Pull-Up Superman. Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up. Do it: 1. Pull the weight up by bending your elbow and driving it back toward your hip, like reaching for your back pocket, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting.",
       "see": "acefitness.org/resources/everyone/exercise-library/126/single-arm-row",
       "how": {
        "id": "how-row-2",
-       "text": "Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up. Do it: 1. Pull the weight up by bending your elbow and drawing your upper arm back, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting."
+       "text": "Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up. Do it: 1. Pull the weight up by bending your elbow and driving it back toward your hip, like reaching for your back pocket, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Single-Arm Rows",
       "start": 2,
-      "startLine": "Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up.",
+      "startLine": "Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -949,17 +949,17 @@ window.CONTENT = {
       "ladder": "row",
       "name": "Single-Arm Rows",
       "amount": "8–15/side",
-      "show": "Works with: dumbbell, kettlebell, or wrist weight (strapped on your wrist instead of holding anything). Band: pick Bands under Using to see the Band Row. No equipment: Pull-Up Superman. Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up. Do it: 1. Pull the weight up by bending your elbow and drawing your upper arm back, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting.",
+      "show": "Works with: dumbbell, kettlebell, or wrist weight (strapped on your wrist instead of holding anything). Band: pick Bands under Using to see the Band Row. No equipment: Pull-Up Superman. Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up. Do it: 1. Pull the weight up by bending your elbow and driving it back toward your hip, like reaching for your back pocket, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting.",
       "see": "acefitness.org/resources/everyone/exercise-library/126/single-arm-row",
       "how": {
        "id": "how-row-2",
-       "text": "Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up. Do it: 1. Pull the weight up by bending your elbow and drawing your upper arm back, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting."
+       "text": "Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up. Do it: 1. Pull the weight up by bending your elbow and driving it back toward your hip, like reaching for your back pocket, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Single-Arm Rows",
       "start": 2,
-      "startLine": "Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up.",
+      "startLine": "Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -1020,17 +1020,17 @@ window.CONTENT = {
       "ladder": "press",
       "name": "Seated Overhead Press",
       "amount": "8–15",
-      "show": "Works with: dumbbells, kettlebells, or wrist weights. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop.",
+      "show": "Works with: dumbbells, kettlebells, or wrist weights. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop.",
       "see": "acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press",
       "how": {
        "id": "how-press-1",
-       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop."
+       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Seated Overhead Press",
       "start": 1,
-      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up.",
+      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -1040,17 +1040,17 @@ window.CONTENT = {
       "ladder": "press",
       "name": "Seated Overhead Press",
       "amount": "8–15",
-      "show": "Works with: dumbbells, kettlebells, or wrist weights. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop.",
+      "show": "Works with: dumbbells, kettlebells, or wrist weights. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop.",
       "see": "acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press",
       "how": {
        "id": "how-press-1",
-       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop."
+       "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop."
       },
       "easier": null,
       "easierSteps": [],
       "row": "Seated Overhead Press",
       "start": 1,
-      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up.",
+      "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -1346,15 +1346,19 @@ window.CONTENT = {
      "cue": {
       "id": "how-pushups-1",
       "text": "Set up: stand a few feet from the wall with your hands on it at about chest height, arms and legs straight. First move: toward the wall. Do it: 1. Slowly bend your elbows and lower your chest toward the wall, stopping when your chest and head get close. 2. Push through your hands to straighten your arms. One rep is: down and back up once. Keep: body straight, without your hips dipping toward the wall or popping up."
+     },
+     "say": {
+      "id": "say-pushups-1",
+      "text": "Hands on the wall at chest height, body straight. Bend your elbows and bring your chest toward the wall. Push back."
      }
     },
     {
      "n": 2,
      "name": "Counter Pushups",
-     "how": "Set up: hands on the counter, slightly wider than your shoulders. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders down and back, and hips in line, not sagging. A higher surface is easier, so move to a lower sturdy surface as you get stronger.",
+     "how": "Set up: hands on the counter, slightly wider than your shoulders, fingers pointing forward. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders away from your ears, and hips in line, not sagging. A higher surface is easier, so move to a lower sturdy surface as you get stronger.",
      "note": "Her start",
      "see": "nasm.org/resource-center/exercise-library/incline-push-up",
-     "startLine": "Set up: hands on the counter, slightly wider than your shoulders. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter.",
+     "startLine": "Set up: hands on the counter, slightly wider than your shoulders, fingers pointing forward. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter.",
      "first": {
       "id": "first-down-toward-the-counter",
       "text": "First move: down toward the counter."
@@ -1376,16 +1380,20 @@ window.CONTENT = {
      },
      "cue": {
       "id": "how-pushups-2",
-      "text": "Set up: hands on the counter, slightly wider than your shoulders. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders down and back, and hips in line, not sagging. A higher surface is easier, so move to a lower sturdy surface as you get stronger."
+      "text": "Set up: hands on the counter, slightly wider than your shoulders, fingers pointing forward. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders away from your ears, and hips in line, not sagging. A higher surface is easier, so move to a lower sturdy surface as you get stronger."
+     },
+     "say": {
+      "id": "say-pushups-2",
+      "text": "Hands on the counter, fingers forward, body straight. Elbows at about 45°, lower your chest to the counter. Press back up."
      }
     },
     {
      "n": 3,
      "name": "Knee Pushups",
-     "how": "Set up: in a plank on your knees, hands slightly wider than your shoulders, body straight from knees to head. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders down and back.",
+     "how": "Set up: in a plank on your knees, hands slightly wider than your shoulders, fingers pointing forward, body straight from knees to head. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders away from your ears.",
      "note": "—",
      "see": "nasm.org/resource-center/exercise-library/modified-push-up",
-     "startLine": "Set up: in a plank on your knees, hands slightly wider than your shoulders, body straight from knees to head. First move: down.",
+     "startLine": "Set up: in a plank on your knees, hands slightly wider than your shoulders, fingers pointing forward, body straight from knees to head. First move: down.",
      "first": {
       "id": "first-down",
       "text": "First move: down."
@@ -1407,16 +1415,20 @@ window.CONTENT = {
      },
      "cue": {
       "id": "how-pushups-3",
-      "text": "Set up: in a plank on your knees, hands slightly wider than your shoulders, body straight from knees to head. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders down and back."
+      "text": "Set up: in a plank on your knees, hands slightly wider than your shoulders, fingers pointing forward, body straight from knees to head. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders away from your ears."
+     },
+     "say": {
+      "id": "say-pushups-3",
+      "text": "On your knees, hands a bit wider than your shoulders, fingers forward. Elbows at about 45°, lower your chest. Press back up."
      }
     },
     {
      "n": 4,
      "name": "Floor Pushups",
-     "how": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging.",
+     "how": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, fingers pointing forward, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging.",
      "note": "His start. Strong",
      "see": "nasm.org/resource-center/exercise-library/push-up",
-     "startLine": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, feet together or hip-width apart, body in a straight line from head to heels. First move: down.",
+     "startLine": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, fingers pointing forward, feet together or hip-width apart, body in a straight line from head to heels. First move: down.",
      "first": {
       "id": "first-down",
       "text": "First move: down."
@@ -1438,7 +1450,11 @@ window.CONTENT = {
      },
      "cue": {
       "id": "how-pushups-4",
-      "text": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging."
+      "text": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, fingers pointing forward, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging."
+     },
+     "say": {
+      "id": "say-pushups-4",
+      "text": "Plank on your hands and toes, fingers forward, body straight. Elbows at about 45°, lower your chest. Press back up."
      }
     },
     {
@@ -1465,6 +1481,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-pushups-5",
       "text": "A floor pushup with your hands closer together, which gives your arms more work and prepares your elbows and shoulders for one-arm pushups. One rep is: down and back up once."
+     },
+     "say": {
+      "id": "say-pushups-5",
+      "text": "Floor pushup with your hands closer together. Lower your chest, then press back up."
      }
     },
     {
@@ -1495,6 +1515,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-pushups-6",
       "text": "On your toes, body straight from head to heels. Place one hand under your chest and the other out to the side, about two palm-lengths from your body. Lower straight down slowly until your chest gently touches the floor, pause 1 second, then push up. Finish one side, then switch. Start with your weaker arm. One rep is: down and back up once."
+     },
+     "say": {
+      "id": "say-pushups-6",
+      "text": "One hand under your chest, the other out to the side. Lower straight down, pause, push up. Weaker arm first."
      }
     },
     {
@@ -1525,6 +1549,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-pushups-7",
       "text": "The same move with your outside hand farther out. Your body should still move straight up and down; if you lean toward the outside hand, bring it back in. One rep is: down and back up once."
+     },
+     "say": {
+      "id": "say-pushups-7",
+      "text": "Same move, outside hand farther out. Move straight up and down, no leaning."
      }
     },
     {
@@ -1551,6 +1579,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-pushups-8",
       "text": "Hands about twice shoulder-width apart, body straight from head to heels. Keep one arm straight and lower toward the other hand until your chest lightly touches the floor, then press back up. Your body moves to the side, not straight down. Don't let your hips rotate. Finish one side, then switch. One rep is: down and back up once."
+     },
+     "say": {
+      "id": "say-pushups-8",
+      "text": "Hands wide. Keep one arm straight and lower toward the other hand. Press back up. Hips square."
      }
     },
     {
@@ -1585,6 +1617,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-pushups-9",
       "text": "One hand under your chest and the other out to the side, about twice shoulder-width away, feet together. Lower straight down until your chest lightly touches the floor, letting the outside hand slide farther out as needed so the hand under your chest does most of the work. Pause 1 second, press up, pause 1 second. Finish one side, then switch. One rep is: down and back up once."
+     },
+     "say": {
+      "id": "say-pushups-9",
+      "text": "One hand under your chest, the other far out. Lower straight down, sliding the outside hand out. Pause, press up."
      }
     },
     {
@@ -1615,6 +1651,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-pushups-10",
       "text": "Feet slightly wider than shoulder-width, one hand under your shoulder and the other hand at your side or on your thigh. Lower until your chest lightly touches the floor, keeping your shoulders parallel to the floor. Pause, then press up without twisting your body. One rep is: down and back up once."
+     },
+     "say": {
+      "id": "say-pushups-10",
+      "text": "Feet wide, one hand under your shoulder. Lower your chest, shoulders level. Press up without twisting."
      }
     },
     {
@@ -1641,6 +1681,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-pushups-11",
       "text": "Start in a regular pushup position with your heels touching. Move one hand to your thigh and lower on the other arm until your chest lightly touches the floor, then press up. Your waist and hips will turn slightly toward the working arm to keep your balance. One rep is: down and back up once."
+     },
+     "say": {
+      "id": "say-pushups-11",
+      "text": "Heels together, one hand on your thigh. Lower on the other arm, then press up."
      }
     }
    ],
@@ -1657,7 +1701,11 @@ window.CONTENT = {
      "how": "Start in an upside-down V: hands shoulder-width apart on the floor, hips high, and feet far back so the V is wide and shallow. Bend your elbows to lower your head toward the floor just in front of your hands, only as far as you can control, then press back up.",
      "note": "—",
      "see": null,
-     "tools": []
+     "tools": [],
+     "say": {
+      "id": "say-pike-1",
+      "text": "Upside-down V, feet far back. Lower your head toward the floor in front of your hands. Press back up."
+     }
     },
     {
      "n": 2,
@@ -1665,7 +1713,11 @@ window.CONTENT = {
      "how": "Move your feet closer to your hands for a deeper push.",
      "note": "—",
      "see": null,
-     "tools": []
+     "tools": [],
+     "say": {
+      "id": "say-pike-2",
+      "text": "Same V, feet closer to your hands. Lower your head, press back up."
+     }
     },
     {
      "n": 3,
@@ -1673,7 +1725,11 @@ window.CONTENT = {
      "how": "Feet on a stable step or bench. Keep your elbows slightly angled, not flared.",
      "note": "—",
      "see": null,
-     "tools": []
+     "tools": [],
+     "say": {
+      "id": "say-pike-3",
+      "text": "Feet on a step. Elbows slightly angled, not flared. Lower your head, press back up."
+     }
     },
     {
      "n": 4,
@@ -1681,7 +1737,11 @@ window.CONTENT = {
      "how": "Equipment: a pair of parallettes, shoulder-width apart. Lower your head diagonally forward between them, keeping your forearms close to vertical.",
      "note": "—",
      "see": null,
-     "tools": []
+     "tools": [],
+     "say": {
+      "id": "say-pike-4",
+      "text": "Hands on the parallettes. Lower your head forward between them, forearms upright. Press back up."
+     }
     },
     {
      "n": 5,
@@ -1689,7 +1749,11 @@ window.CONTENT = {
      "how": "From a pushup position with your feet against the base of a wall, walk your feet up the wall. Only go as far as you feel comfortable and in control.",
      "note": "—",
      "see": null,
-     "tools": []
+     "tools": [],
+     "say": {
+      "id": "say-pike-5",
+      "text": "From a pushup, walk your feet up the wall, only as far as you're in control."
+     }
     },
     {
      "n": 6,
@@ -1697,7 +1761,11 @@ window.CONTENT = {
      "how": "Facing the wall, a straight line from wrists to hips to heels. Use a spotter or a soft surface.",
      "note": "—",
      "see": null,
-     "tools": []
+     "tools": [],
+     "say": {
+      "id": "say-pike-6",
+      "text": "Facing the wall, wrists, hips and heels in one line. Hold."
+     }
     },
     {
      "n": 7,
@@ -1705,7 +1773,11 @@ window.CONTENT = {
      "how": "Facing the wall, hands a few inches from it, forming a triangle with your head, elbows tucked.",
      "note": "Ultimate",
      "see": null,
-     "tools": []
+     "tools": [],
+     "say": {
+      "id": "say-pike-7",
+      "text": "Facing the wall, hands near it, elbows tucked. Lower your head, press back up."
+     }
     }
    ],
    "prefix": []
@@ -1748,6 +1820,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-scap-1",
       "text": "Set up: stand facing the wall with your hands on it at shoulder height and your arms straight. First move: in (your chest sinks toward the wall). Do it: 1. Without bending your elbows, let your chest sink a little toward the wall as your shoulder blades squeeze together. 2. Push the wall away so your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move."
+     },
+     "say": {
+      "id": "say-scap-1",
+      "text": "Hands on the wall, arms straight. Let your chest sink as your shoulder blades squeeze. Push the wall away. Elbows stay straight."
      }
     },
     {
@@ -1774,15 +1850,19 @@ window.CONTENT = {
      "cue": {
       "id": "how-scap-2",
       "text": "The same shoulder-blade movement in a plank on your knees, body straight from knees to head. One rep is: chest sinks, then upper back rounds up, once."
+     },
+     "say": {
+      "id": "say-scap-2",
+      "text": "Plank on your knees, arms straight. Let your chest sink, then round your upper back up. Elbows stay straight."
      }
     },
     {
      "n": 3,
      "name": "From Your Toes",
-     "how": "Set up: in a plank on your hands and toes, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move.",
+     "how": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move.",
      "note": "His start. Strong. Ultimate",
      "see": null,
-     "startLine": "Set up: in a plank on your hands and toes, arms straight. First move: down (your chest sinks).",
+     "startLine": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks).",
      "first": {
       "id": "first-down-your-chest-sinks",
       "text": "First move: down (your chest sinks)."
@@ -1804,7 +1884,11 @@ window.CONTENT = {
      },
      "cue": {
       "id": "how-scap-3",
-      "text": "Set up: in a plank on your hands and toes, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move."
+      "text": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move."
+     },
+     "say": {
+      "id": "say-scap-3",
+      "text": "Plank on your toes, hands under your shoulders, fingers forward. Let your chest sink, then round your upper back up. Elbows stay straight."
      }
     }
    ],
@@ -1835,6 +1919,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-taps-1",
       "text": "Set up: in a plank on your hands and knees, hands under your shoulders, body straight from knees to head. Do it: 1. Lift one hand and touch the opposite shoulder, then put the hand back down. 2. Switch hands with every tap. One rep is: one tap. Count each side's taps separately. Keep: hips still, with no rocking side to side. Go slowly, about 2 seconds a tap."
+     },
+     "say": {
+      "id": "say-taps-1",
+      "text": "Plank on your knees, hands under your shoulders. Tap the opposite shoulder, switch hands every tap. Hips still."
      }
     },
     {
@@ -1851,6 +1939,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-taps-2",
       "text": "Set up: in a plank on your hands and toes, hands under your shoulders, body in a straight line from head to heels. Do it: 1. Lift one hand and touch the opposite shoulder, then put the hand back down. 2. Switch hands with every tap. One rep is: one tap. Count each side's taps separately. Keep: hips still, with no rocking side to side. Go slowly, about 2 seconds a tap."
+     },
+     "say": {
+      "id": "say-taps-2",
+      "text": "Plank on your toes, hands under your shoulders. Tap the opposite shoulder, switch hands every tap. Hips still."
      }
     }
    ],
@@ -1895,15 +1987,19 @@ window.CONTENT = {
      "cue": {
       "id": "how-row-1",
       "text": "Set up: lie face down, arms reaching straight out in front of you. First move: up. Do it: 1. Squeeze your back and glutes and lift your chest off the floor. 2. Pull your elbows back toward your sides, as if doing a pull-up. 3. Reach your arms forward again and lower your chest. One rep is: one pull and reach."
+     },
+     "say": {
+      "id": "say-row-1",
+      "text": "Face down, arms forward. Lift your chest, pull your elbows to your sides, then reach forward again."
      }
     },
     {
      "n": 2,
      "name": "Single-Arm Rows",
-     "how": "Works with: dumbbell, kettlebell, or wrist weight (strapped on your wrist instead of holding anything). Band: pick Bands under Using to see the Band Row. No equipment: Pull-Up Superman. Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up. Do it: 1. Pull the weight up by bending your elbow and drawing your upper arm back, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting.",
+     "how": "Works with: dumbbell, kettlebell, or wrist weight (strapped on your wrist instead of holding anything). Band: pick Bands under Using to see the Band Row. No equipment: Pull-Up Superman. Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up. Do it: 1. Pull the weight up by bending your elbow and driving it back toward your hip, like reaching for your back pocket, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting.",
      "note": "Both start (her 2–5 lb, his 10–20 lb)",
      "see": "acefitness.org/resources/everyone/exercise-library/126/single-arm-row",
-     "startLine": "Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up.",
+     "startLine": "Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up.",
      "first": {
       "id": "first-up",
       "text": "First move: up."
@@ -1930,7 +2026,11 @@ window.CONTENT = {
      },
      "cue": {
       "id": "how-row-2",
-      "text": "Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up. Do it: 1. Pull the weight up by bending your elbow and drawing your upper arm back, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting."
+      "text": "Set up: hold the weight in your right hand, palm facing your body. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Let your right arm hang straight toward the floor. Keep that shoulder level with the other one, not dropping toward the floor or shrugging up toward your ear. First move: up. Do it: 1. Pull the weight up by bending your elbow and driving it back toward your hip, like reaching for your back pocket, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting."
+     },
+     "say": {
+      "id": "say-row-2",
+      "text": "Knee and hand on the chair, back flat. Arm hangs down, palm in, shoulder level. Pull your elbow back toward your hip. Lower slowly."
      }
     }
    ],
@@ -1952,10 +2052,10 @@ window.CONTENT = {
     {
      "n": 1,
      "name": "Seated Overhead Press",
-     "how": "Works with: dumbbells, kettlebells, or wrist weights. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop.",
+     "how": "Works with: dumbbells, kettlebells, or wrist weights. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop.",
      "note": "Both start (her 2–5 lb, his 10–20 lb)",
      "see": "acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press",
-     "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up.",
+     "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up.",
      "first": {
       "id": "first-up",
       "text": "First move: up."
@@ -1981,7 +2081,11 @@ window.CONTENT = {
      },
      "cue": {
       "id": "how-press-1",
-      "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop."
+      "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Point your elbows slightly forward, not straight out to the sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop."
+     },
+     "say": {
+      "id": "say-press-1",
+      "text": "Sit tall, back on the chair. Weights at your shoulders, palms forward, elbows a little forward. Shoulders down. Press up until your arms are straight. Lower slowly."
      }
     }
    ],
@@ -1999,16 +2103,17 @@ window.CONTENT = {
     {
      "n": 1,
      "name": "Biceps Curls",
-     "how": "Works with: dumbbells. Band: pick Bands under Using to see the Band Biceps Curl. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Pull your shoulder blades down and back. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging.",
+     "how": "Works with: dumbbells or wrist weights. Band: pick Bands under Using to see the Band Biceps Curl. Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging.",
      "note": "Both start (her 2–5 lb, his 10–20 lb)",
      "see": "acefitness.org/resources/everyone/exercise-library/44/seated-biceps-curl",
-     "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Pull your shoulder blades down and back. First move: up.",
+     "startLine": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up.",
      "first": {
       "id": "first-up",
       "text": "First move: up."
      },
      "tools": [
       "dumbbell",
+      "wrist",
       "bands"
      ],
      "cfg": {
@@ -2027,7 +2132,11 @@ window.CONTENT = {
      },
      "cue": {
       "id": "how-bicep-1",
-      "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Pull your shoulder blades down and back. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging."
+      "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Sit tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging."
+     },
+     "say": {
+      "id": "say-bicep-1",
+      "text": "Sit tall, back on the chair, shoulders down. Palms forward, elbows by your sides. Curl the weights up. Lower slowly."
      }
     }
    ],
@@ -2045,16 +2154,17 @@ window.CONTENT = {
     {
      "n": 1,
      "name": "Lateral Raises",
-     "how": "Works with: dumbbells. Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and pull your shoulders down and back. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight.",
+     "how": "Works with: dumbbells or wrist weights. Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and stand tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. Keep your hands no higher than your elbows. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight.",
      "note": "Both start (her 2–5 lb, his 10–20 lb)",
      "see": "acefitness.org/resources/everyone/exercise-library/26/lateral-raise",
-     "startLine": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and pull your shoulders down and back. First move: up.",
+     "startLine": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and stand tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up.",
      "first": {
       "id": "first-up",
       "text": "First move: up."
      },
      "tools": [
-      "dumbbell"
+      "dumbbell",
+      "wrist"
      ],
      "cfg": {
       "kind": "reps",
@@ -2072,7 +2182,11 @@ window.CONTENT = {
      },
      "cue": {
       "id": "how-lateral-1",
-      "text": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and pull your shoulders down and back. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight."
+      "text": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and stand tall with your chest up. Keep your shoulders down, away from your ears, and slightly back, not rounded forward. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. Keep your hands no higher than your elbows. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight."
+     },
+     "say": {
+      "id": "say-lateral-1",
+      "text": "Stand tall, belly tight, shoulders down. Palms facing in, elbows slightly bent. Raise your arms out to shoulder height, hands no higher than your elbows. Lower slowly."
      }
     }
    ],
@@ -2120,6 +2234,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-calf-1",
       "text": "Set up: stand with your feet hip-width apart, one or both hands on the counter for balance. First move: up. Do it: 1. Push through the balls of your feet and lift your heels as high as is comfortable. 2. Pause, then lower your heels with control. One rep is: heels up and back down once."
+     },
+     "say": {
+      "id": "say-calf-1",
+      "text": "Hands on the counter. Lift your heels high, pause, lower slowly."
      }
     },
     {
@@ -2158,6 +2276,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-calf-2",
       "text": "Set up: stand on one foot, holding the counter for balance. First move: up. Do it: 1. Push through the ball of your foot and lift your heel as high as is comfortable. 2. Pause, then lower your heel with control. 3. Do every rep on that foot, then switch. One rep is: heels up and back down once."
+     },
+     "say": {
+      "id": "say-calf-2",
+      "text": "One foot, holding the counter. Lift your heel high, pause, lower slowly."
      }
     },
     {
@@ -2191,6 +2313,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-calf-3",
       "text": "Stand on one foot with the front half of that foot on a step and the heel hanging off, holding the rail or the wall. Push through the ball of your foot to lift your heel, pause, then lower with control. One rep is: heels up and back down once."
+     },
+     "say": {
+      "id": "say-calf-3",
+      "text": "One foot on the step, heel hanging off, hold the rail. Lift your heel, pause, lower slowly."
      }
     },
     {
@@ -2221,6 +2347,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-calf-4",
       "text": "The same move on the step, going up and down slowly and pausing at the top. One rep is: heels up and back down once."
+     },
+     "say": {
+      "id": "say-calf-4",
+      "text": "On the step, go up and down slowly. Pause at the top."
      }
     },
     {
@@ -2254,6 +2384,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-calf-5",
       "text": "Start with the lightest weight that lets you do 8–15 good reps. One rep is: heels up and back down once."
+     },
+     "say": {
+      "id": "say-calf-5",
+      "text": "Hold the weight in one hand. Lift your heels, pause, lower slowly."
      }
     }
    ],
@@ -2284,6 +2418,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-plank-1",
       "text": "Lie face down and prop yourself up on your forearms. Push through your knees and forearms to lift your hips until they're about level with your shoulders. Tighten your core and hold. One rep is: one hold for the full time."
+     },
+     "say": {
+      "id": "say-plank-1",
+      "text": "On your forearms and knees. Lift your hips level with your shoulders. Belly tight, hold."
      }
     },
     {
@@ -2300,6 +2438,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-plank-2",
       "text": "Set up: face down on your forearms and toes, elbows directly under your shoulders, forearms parallel. Do it: 1. Lift your body into a straight line from head to heels. 2. Hold, breathing steadily. One rep is: one hold for the full time. Keep: belly and glutes tight, neck in line with your back, eyes on the floor."
+     },
+     "say": {
+      "id": "say-plank-2",
+      "text": "Forearms and toes, elbows under your shoulders. Body in a straight line. Belly tight, eyes on the floor. Hold."
      }
     },
     {
@@ -2315,6 +2457,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-plank-3",
       "text": "Hold the plank and alternate lifting one foot or one hand."
+     },
+     "say": {
+      "id": "say-plank-3",
+      "text": "Hold the plank and lift one foot or one hand, taking turns."
      }
     }
    ],
@@ -2344,6 +2490,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-curl-1",
       "text": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch. Do it: 1. Breathe out and lift your head, shoulders, and chest off the floor together, just enough to feel your abs work. 2. Hold, then lower slowly. 3. When all your holds are done, switch which knee is bent and do them again. One rep is: one 10-second hold. Keep: lower back still. Don't tuck your chin or tilt your head back. To make it harder, raise the starting number of holds, keeping the count going down each set."
+     },
+     "say": {
+      "id": "say-curl-1",
+      "text": "On your back, one knee bent, hands under your lower back. Lift your head and shoulders a little. Hold, lower slowly."
      }
     }
    ],
@@ -2372,6 +2522,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-sideplank-1",
       "text": "Set up: lie on your side, propped on your forearm with your elbow under your shoulder, knees bent to 90°, free hand on your top hip. Do it: 1. Lift your hips until your body is straight from head to knees. 2. Hold, then lower slowly. 3. When all your holds are done, turn onto your other side and do them again. One rep is: one 10-second hold. Breathe: out as you lift your hips, in as you lower. Keep: hips steady, not turning. Gaze forward."
+     },
+     "say": {
+      "id": "say-sideplank-1",
+      "text": "On your side, elbow under your shoulder, knees bent. Lift your hips. Hold, hips steady."
      }
     },
     {
@@ -2389,6 +2543,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-sideplank-2",
       "text": "Legs straight, feet stacked, elbow under your shoulder. Push through your feet and forearm to lift your hips. Gaze forward, and don't let your hips turn. One rep is: one 10-second hold."
+     },
+     "say": {
+      "id": "say-sideplank-2",
+      "text": "Legs straight, feet stacked, elbow under your shoulder. Lift your hips. Hold, hips steady."
      }
     },
     {
@@ -2406,6 +2564,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-sideplank-3",
       "text": "From the side plank, lift your top arm or your top leg."
+     },
+     "say": {
+      "id": "say-sideplank-3",
+      "text": "Side plank, lift your top arm or top leg. Hold."
      }
     },
     {
@@ -2423,6 +2585,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-sideplank-4",
       "text": "A side plank while raising your top arm and leg."
+     },
+     "say": {
+      "id": "say-sideplank-4",
+      "text": "Side plank, raise your top arm and leg. Hold."
      }
     },
     {
@@ -2440,6 +2606,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-sideplank-5",
       "text": "Move your top arm and leg up and down a few times while you hold."
+     },
+     "say": {
+      "id": "say-sideplank-5",
+      "text": "Side star plank, move your top arm and leg up and down while you hold."
      }
     }
    ],
@@ -2482,6 +2652,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-hipraise-1",
       "text": "Set up: face down on your forearms and toes, elbows directly under your shoulders, body in a straight line from head to heels. First move: up. Do it: 1. Lift your hips up into an upside-down V. 2. Once your hips reach the highest point, lower back to the plank. One rep is: hips up and back down once. Keep: your muscles engaged the whole time."
+     },
+     "say": {
+      "id": "say-hipraise-1",
+      "text": "Forearms and toes, elbows under your shoulders. Lift your hips into an upside-down V. Lower back to the plank."
      }
     }
    ],
@@ -2511,6 +2685,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-bird-1",
       "text": "The full Bird Dog with your hands and knees set wider apart than usual, which makes balancing easier. One rep is: one 10-second hold."
+     },
+     "say": {
+      "id": "say-bird-1",
+      "text": "Hands and knees set wide. Reach one arm and the opposite leg out. Hold, back flat."
      }
     },
     {
@@ -2529,6 +2707,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-bird-2",
       "text": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat. Do it: 1. Reach one arm forward and the opposite leg straight back until both are level with the floor. 2. Hold, then return to your hands and knees. 3. Do all your holds on that side, then switch to the other arm and leg. One rep is: one 10-second hold. Keep: hips and shoulders level, eyes on the floor. Raise your arm and leg only as high as you can without your lower back sagging."
+     },
+     "say": {
+      "id": "say-bird-2",
+      "text": "Hands under your shoulders, knees under your hips, belly tight. Reach one arm forward and the opposite leg back. Hold, back flat."
      }
     },
     {
@@ -2546,6 +2728,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-bird-3",
       "text": "Bring your hands closer together, your knees closer together, or both. One rep is: one 10-second hold."
+     },
+     "say": {
+      "id": "say-bird-3",
+      "text": "Hands and knees closer together. Reach one arm and the opposite leg out. Hold, back flat."
      }
     },
     {
@@ -2563,6 +2749,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-bird-4",
       "text": "Lie face down, arms forward. Brace your abs, then lift your arms, chest, and legs a few inches. Look at the floor, squeeze your back and glutes, and hold."
+     },
+     "say": {
+      "id": "say-bird-4",
+      "text": "Face down, arms forward. Lift your arms, chest and legs a few inches. Eyes on the floor. Hold."
      }
     },
     {
@@ -2581,6 +2771,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-bird-5",
       "text": "Equipment: a looped resistance band just above your knees. Keep your knees slightly apart to hold tension on the band, and lift your arms, chest, and legs while keeping your legs apart."
+     },
+     "say": {
+      "id": "say-bird-5",
+      "text": "Band above your knees, knees apart. Lift your arms, chest and legs. Hold."
      }
     }
    ],
@@ -2625,6 +2819,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-squats-1",
       "text": "Sit on a sturdy chair that isn't on wheels, feet flat and apart, hands together in front of your chest. Push through your feet to stand up fully and pause. Sit down slowly, taking about 3 seconds to go down (no hold at the bottom). Use your hands only if needed. One rep is: down and back up once."
+     },
+     "say": {
+      "id": "say-squats-1",
+      "text": "Sit on the chair, feet flat, hands at your chest. Stand up fully. Sit down slowly."
      }
     },
     {
@@ -2656,6 +2854,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-squats-2",
       "text": "Set up: stand with your feet slightly wider than hip-width, toes turned slightly out, arms at your sides. First move: down. Do it: 1. Push your hips back, then bend your knees and lower until your thighs are about level with the floor. 2. Push through your heels to stand, with your hips and chest rising together. One rep is: down and back up once. Keep: heels flat, knees over your second toe, back flat, weight spread across your whole foot. Breathe in on the way down and out on the way up."
+     },
+     "say": {
+      "id": "say-squats-2",
+      "text": "Feet a bit wider than your hips, toes slightly out. Hips back, then bend your knees. Push through your heels to stand."
      }
     },
     {
@@ -2685,6 +2887,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-squats-3",
       "text": "Hold it upright in front of your chest, elbows close to your ribs. Lower into a squat, keeping your back straight and elbows in, then push both feet into the floor to stand. One rep is: down and back up once."
+     },
+     "say": {
+      "id": "say-squats-3",
+      "text": "Hold the weight upright at your chest, elbows in. Squat down, back straight. Push through your feet to stand."
      }
     },
     {
@@ -2716,6 +2922,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-squats-4",
       "text": "Set up: stand tall, then step one foot back into a split stance with the back heel lifted. First move: down. Do it: 1. Keeping your body upright, bend both knees and lower straight down until your back knee hovers just above the floor and both knees are about 90°. 2. Push through your front foot to rise, without fully straightening your legs. 3. Do every rep on that side, then switch. One rep is: down and back up once on one side. Keep: front knee over your ankle. Reverse Lunges work too: step one foot back, landing on the ball of that foot with the heel lifted, lower until your front knee is bent about 90°, then push through your front foot to return."
+     },
+     "say": {
+      "id": "say-squats-4",
+      "text": "One foot back, back heel up. Lower straight down, both knees about 90°. Push through your front foot to rise."
      }
     },
     {
@@ -2745,6 +2955,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-squats-5",
       "text": "The top of your rear foot rests on a chair, front foot about two shoulder-widths ahead. Lower until your front knee is about 90° and your back knee is 1–2 inches off the floor. Keep your front heel down and your front knee in line with your toes. To add weight, hold a dumbbell or kettlebell at each side. One rep is: down and back up once on one side."
+     },
+     "say": {
+      "id": "say-squats-5",
+      "text": "Back foot on the chair, front foot well ahead. Lower until your front knee is about 90°. Push back up, front heel down."
      }
     },
     {
@@ -2771,6 +2985,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-squats-6",
       "text": "Squat on one leg while holding a support."
+     },
+     "say": {
+      "id": "say-squats-6",
+      "text": "Hold a support and squat on one leg. Stand back up."
      }
     },
     {
@@ -2797,6 +3015,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-squats-7",
       "text": "A one-leg squat down to a chair seat, with no support."
+     },
+     "say": {
+      "id": "say-squats-7",
+      "text": "On one leg, squat down to the chair seat. Stand back up, no support."
      }
     },
     {
@@ -2823,6 +3045,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-squats-8",
       "text": "One leg, no chair, no support."
+     },
+     "say": {
+      "id": "say-squats-8",
+      "text": "Squat on one leg, no chair, no support. Stand back up."
      }
     }
    ],
@@ -2839,10 +3065,10 @@ window.CONTENT = {
     {
      "n": 1,
      "name": "Holding the Rail",
-     "how": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Pull your shoulders down and back. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging.",
+     "how": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Stand tall with your chest up and your shoulders down, away from your ears. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging.",
      "note": "Both start",
      "see": "acefitness.org/resources/everyone/exercise-library/28/step-up",
-     "startLine": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Pull your shoulders down and back. First move: up.",
+     "startLine": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Stand tall with your chest up and your shoulders down, away from your ears. First move: up.",
      "first": {
       "id": "first-up",
       "text": "First move: up."
@@ -2864,7 +3090,11 @@ window.CONTENT = {
      },
      "cue": {
       "id": "how-stepup-1",
-      "text": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Pull your shoulders down and back. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging."
+      "text": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Stand tall with your chest up and your shoulders down, away from your ears. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging."
+     },
+     "say": {
+      "id": "say-stepup-1",
+      "text": "Hand on the rail, stand tall, shoulders down. Step up, bring the other foot up. Step down. Knee over your second toe."
      }
     },
     {
@@ -2891,6 +3121,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-stepup-2",
       "text": "The same move with your arms at your sides. One rep is: up onto the step and back down once, leading with one leg."
+     },
+     "say": {
+      "id": "say-stepup-2",
+      "text": "Arms at your sides. Step up, bring the other foot up. Step down."
      }
     },
     {
@@ -2920,6 +3154,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-stepup-3",
       "text": "One rep is: up onto the step and back down once, leading with one leg."
+     },
+     "say": {
+      "id": "say-stepup-3",
+      "text": "Weights at your sides, palms in. Step up, bring the other foot up. Step down."
      }
     },
     {
@@ -2946,6 +3184,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-stepup-4",
       "text": "Step up and stand on the leading leg, without setting the other foot down, before stepping back down. One rep is: up onto the step and back down once, leading with one leg."
+     },
+     "say": {
+      "id": "say-stepup-4",
+      "text": "Step up and balance on the leading leg. Then step back down."
      }
     }
    ],
@@ -2993,6 +3235,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-rdl-1",
       "text": "Set up: stand on one leg beside the counter, holding it with the hand opposite your standing leg (standing on your right leg, the counter is on your left). Bend the standing knee slightly. First move: down. Do it: 1. Bend forward at the hips while your free leg reaches straight back, until your body and that leg form one straight line. 2. Push through the heel of your standing foot and squeeze your glutes to stand back up. 3. Do every rep on that side, then switch. One rep is: bend forward and stand back up once, on one leg. Keep: back straight, head in line, eyes on the floor a few feet ahead."
+     },
+     "say": {
+      "id": "say-rdl-1",
+      "text": "On one leg, hand on the counter, knee soft. Bend forward as your free leg goes back. Push through your heel to stand."
      }
     },
     {
@@ -3019,6 +3265,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-rdl-2",
       "text": "The same move, touching the counter with only your fingertips. Move to this once you can do 3 sets of 12 on each leg holding the counter. One rep is: bend forward and stand back up once, on one leg."
+     },
+     "say": {
+      "id": "say-rdl-2",
+      "text": "Same move, fingertips on the counter. Bend forward, then stand back up."
      }
     },
     {
@@ -3045,6 +3295,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-rdl-3",
       "text": "Standing knee soft, not locked. Hips square to the floor. Keep a straight line from head to heel, and bend forward only as far as the back of your thigh allows. One rep is: bend forward and stand back up once, on one leg."
+     },
+     "say": {
+      "id": "say-rdl-3",
+      "text": "On one leg, knee soft, hips square. Bend forward as far as the back of your thigh allows. Stand back up."
      }
     },
     {
@@ -3074,6 +3328,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-rdl-4",
       "text": "Stand on your left leg holding the weight in your right hand, arm straight. Lean forward from the left hip as your right leg reaches back, lowering the weight straight down in front of your left leg. Push your left foot into the floor to stand, and pause balanced before the next rep. One rep is: bend forward and stand back up once, on one leg."
+     },
+     "say": {
+      "id": "say-rdl-4",
+      "text": "Weight in the opposite hand, arm straight. Bend forward, lowering the weight in front of your leg. Push through your foot to stand."
      }
     },
     {
@@ -3100,6 +3358,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-rdl-5",
       "text": "Kneel on a soft surface with your feet held down by a partner or anchored. Keeping a straight line from head to knees, lower forward only as far as cushions placed in front of you. Use your hands to push back up."
+     },
+     "say": {
+      "id": "say-rdl-5",
+      "text": "Kneel, feet held down, body straight. Lower forward only to the cushions. Push back up with your hands."
      }
     },
     {
@@ -3126,6 +3388,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-rdl-6",
       "text": "The full lowering and rising, with no help from your hands."
+     },
+     "say": {
+      "id": "say-rdl-6",
+      "text": "Kneel, feet held down. Lower and rise with no help from your hands."
      }
     }
    ],
@@ -3179,6 +3445,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-glute-1",
       "text": "Set up: on your back, knees bent, feet flat and hip-width apart, directly under your knees, arms at your sides with palms down. First move: up. Do it: 1. Push through your feet to lift your hips until your body is in a straight line from knees to shoulders. 2. Squeeze your glutes, pause, then lower with control. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower. Keep: belly tight. Don't fully relax at the bottom."
+     },
+     "say": {
+      "id": "say-glute-1",
+      "text": "On your back, knees bent, feet under your knees. Push through your feet, lift your hips. Squeeze, then lower slowly."
      }
     },
     {
@@ -3210,6 +3480,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-glute-2",
       "text": "Equipment: a looped resistance band around your knees. Widen your feet and knees at the start to add tension. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower."
+     },
+     "say": {
+      "id": "say-glute-2",
+      "text": "Band around your knees, feet and knees wide. Lift your hips, squeeze, lower slowly."
      }
     },
     {
@@ -3241,6 +3515,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-glute-3",
       "text": "Set up: on your back with your knees bent and feet flat. Lift one knee toward your chest and hold the back of that thigh with both hands. Slide the other foot in toward the middle of your body. Set that heel about 6–8 inches from your glutes. First move: up. Do it: 1. Press that foot into the floor and lift your hips. 2. Lower slowly. 3. Do every rep on that side, then switch. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower. Keep: belly tight so your lower back stays flat. Don't push your hips too high. Push through your heel and squeeze your glutes. If the back of your thigh starts to cramp, finish the set with two-leg Glute Bridges."
+     },
+     "say": {
+      "id": "say-glute-3",
+      "text": "Hold one knee to your chest. Press the other foot down and lift your hips. Lower slowly."
      }
     },
     {
@@ -3274,6 +3552,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-glute-4",
       "text": "Rest your upper back and shoulders across the couch edge or a sturdy bench, feet flat and hip-width apart, a weight resting on each hip. Lower your tailbone toward the floor, then press both feet into the floor and squeeze your glutes to rise. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower."
+     },
+     "say": {
+      "id": "say-glute-4",
+      "text": "Upper back on the couch, a weight on each hip. Lower your hips, then press up and squeeze."
      }
     },
     {
@@ -3304,6 +3586,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-glute-5",
       "text": "Sit with your legs straight out and your palms by your hips. Push through your arms and squeeze your glutes until your body is a straight line from heels to shoulders. Pause 1 second, then lower slowly. Easier: bend your knees slightly. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower."
+     },
+     "say": {
+      "id": "say-glute-5",
+      "text": "Sit, legs straight, hands by your hips. Push up into a straight line. Pause, lower slowly."
      }
     },
     {
@@ -3334,6 +3620,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-glute-6",
       "text": "The same move with your heels on a chair, ottoman, or stool. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower."
+     },
+     "say": {
+      "id": "say-glute-6",
+      "text": "Same move with your heels on a chair. Push up, pause, lower slowly."
      }
     }
    ],
@@ -3376,6 +3666,10 @@ window.CONTENT = {
      "cue": {
       "id": "how-sllr-1",
       "text": "Set up: lie on your side, legs straight and feet together, bottom arm under your head and top hand on your top hip. Stack your hips and shoulders. First move: up. Do it: 1. Lift your top leg with the knee straight, kneecap pointing forward, not up. 2. Stop when your hips start to tilt or you feel your lower back or the side of your waist working, no higher than about 45°. 3. Lower slowly. 4. Do every rep on that side, then roll over and switch. One rep is: leg up and back down once. Breathe: out as you lift, in as you lower. Keep: hips stacked, without rolling back to get more height."
+     },
+     "say": {
+      "id": "say-sllr-1",
+      "text": "On your side, legs straight, hips stacked. Lift your top leg, knee forward. Stop before your hips tilt. Lower slowly."
      }
     }
    ],
@@ -3392,16 +3686,17 @@ window.CONTENT = {
     {
      "n": 1,
      "name": "Seated Reverse Fly",
-     "how": "Works with: dumbbells. Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent. First move: up. Do it: 1. Slowly raise the weights out to the sides until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back.",
+     "how": "Works with: dumbbells or wrist weights. Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent, palms facing each other. First move: up. Do it: 1. Slowly raise your upper arms, elbows and weights out to the sides together, keeping the same slight bend in your elbows, until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back.",
      "note": "Both start (her 2–5 lb, his 10–20 lb)",
      "see": "mayoclinic.org/healthy-lifestyle/fitness/multimedia/reverse-fly/vid-20084679",
-     "startLine": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent. First move: up.",
+     "startLine": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent, palms facing each other. First move: up.",
      "first": {
       "id": "first-up",
       "text": "First move: up."
      },
      "tools": [
-      "dumbbell"
+      "dumbbell",
+      "wrist"
      ],
      "cfg": {
       "kind": "reps",
@@ -3419,7 +3714,11 @@ window.CONTENT = {
      },
      "cue": {
       "id": "how-rfly-1",
-      "text": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent. First move: up. Do it: 1. Slowly raise the weights out to the sides until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back."
+      "text": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent, palms facing each other. First move: up. Do it: 1. Slowly raise your upper arms, elbows and weights out to the sides together, keeping the same slight bend in your elbows, until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back."
+     },
+     "say": {
+      "id": "say-rfly-1",
+      "text": "Sit on the chair edge, lean forward, back flat. Palms facing each other, elbows slightly bent. Raise your arms out to shoulder height, squeezing your shoulder blades. Lower slowly."
      }
     }
    ],
@@ -3463,10 +3762,16 @@ window.CONTENT = {
     "t": "Each set: ends when you could still do 2–3 more good reps."
    },
    {
-    "t": "Sets: choose 2, 3 or 4 before each workout; 3 is the default. Move up by adding reps, not sets."
+    "t": "Sets: start at 2. Choose your sets before each workout, and use that number for every move."
    },
    {
-    "t": "Moving up: move up one step when you can do 1–2 reps more than 15 on your last set, two workouts in a row."
+    "t": "Move-up point: you reach it on a move when you can do 1–2 reps more than 15 on your last set, two workouts in a row. Until then, add reps."
+   },
+   {
+    "t": "Adding a set: once at least half of that day's rep moves have reached the move-up point, do one more set at your next workout, up to 4 sets. A move that reaches it early keeps adding reps."
+   },
+   {
+    "t": "At 4 sets: when a move reaches the move-up point, go to its next step, or to a heavier weight once you own one."
    },
    {
     "t": "Moving down: if you can't do 8 good reps, go back one step."
@@ -3479,13 +3784,13 @@ window.CONTENT = {
    },
    {
     "his": "10-second holds (Curl-Ups, Side Planks, Bird Dogs): keep the pattern going down each set (5, 3, 1, then 1 in set 4). Stop at the number of sets you chose. You can raise the starting number, as long as each set has fewer holds than the one before. Move up a step once the move feels steady and strong.",
-    "her": "10-second holds (Curl-Ups, Bird Dogs): start at 3, 2, 1. When that feels steady, move to 4, 3, 2, then to 5, 3, 1. From there, you can raise the starting number. Each set has fewer holds than the one before, and set 4 is always 1. Stop at the number of sets you chose. Move up a step once the move feels steady and strong."
+    "her": "10-second holds (Curl-Ups, Bird Dogs): start at 3, 2, 1, 1. When that feels steady, move to 4, 3, 2, 1, then to 5, 3, 1, 1. From there, you can raise the starting number. Each set has fewer holds than the one before, and set 4 is always 1. Stop at the number of sets you chose. Move up a step once the move feels steady and strong."
    },
    {
-    "t": "Weights and bands: start with the lightest weight or band that lets you do 8–15 good reps. Her range: 2 to 5 lb. His range: 10 to 20 lb per hand. Choose your weight before each workout and keep it for the whole workout. Change your dumbbell plates only between workout days, never during a workout, and only once Single-Arm Rows and Seated Overhead Press have both reached the move-up point (1–2 reps more than 15 on your last set, two workouts in a row). Until then, keep adding reps on the move that got there first. Then move up one step: 1 lb for her, 2 lb for him."
+    "t": "Weights and bands: start with the lightest weight or band that lets you do 8–15 good reps. Her range: 2 to 5 lb. His range: 10 to 20 lb per hand. Choose your weight before each workout and keep it for the whole workout. Change your dumbbell plates only between workout days, never during a workout. Go up in weight only at 4 sets, once Single-Arm Rows and Seated Overhead Press have both reached the move-up point. Then move up one step: 1 lb for her, 2 lb for him."
    },
    {
-    "t": "Next step or more weight: on a move that uses weights, once you reach the move-up point, you can go to the next step or add weight. Either one counts as moving up."
+    "t": "Next step or more weight: at 4 sets, on a move that uses weights, you can go to the next step or add weight. Either one counts as moving up."
    },
    {
     "t": "Wrist weights: wear them only for the strength moves that list them. Never wear them on walks or during cardio."
@@ -3530,11 +3835,11 @@ window.CONTENT = {
    }
   ],
   "rules": [
-   "Weights and bands: start with the lightest weight or band that lets you do 8–15 good reps. Her range: 2 to 5 lb. His range: 10 to 20 lb per hand. Choose your weight before each workout and keep it for the whole workout. Change your dumbbell plates only between workout days, never during a workout, and only once Single-Arm Rows and Seated Overhead Press have both reached the move-up point (1–2 reps more than 15 on your last set, two workouts in a row). Until then, keep adding reps on the move that got there first. Then move up one step: 1 lb for her, 2 lb for him.",
+   "Weights and bands: start with the lightest weight or band that lets you do 8–15 good reps. Her range: 2 to 5 lb. His range: 10 to 20 lb per hand. Choose your weight before each workout and keep it for the whole workout. Change your dumbbell plates only between workout days, never during a workout. Go up in weight only at 4 sets, once Single-Arm Rows and Seated Overhead Press have both reached the move-up point. Then move up one step: 1 lb for her, 2 lb for him.",
    "Wrist weights: wear them only for the strength moves that list them. Never wear them on walks or during cardio."
   ],
   "bandRow": "Band Row (for Single-Arm Rows): sit with your legs out and knees slightly bent. Loop the band around your feet at the middle of your shoes. Keep your back straight, not rounded or arched. Pull the handles straight back with your elbows, as if rowing a boat, so your shoulder blades move toward each other. Return slowly.",
-  "bandCurl": "Band Biceps Curl: Stand on the band with one foot, or both feet for more resistance. Keep your elbows tucked in and curl your fists up to your shoulders, then lower slowly."
+  "bandCurl": "Band Biceps Curl: Stand on the band with one foot, or both feet for more resistance. Keep your elbows tucked in and curl your fists up to your shoulders, palms facing forward, then lower slowly."
  },
  "rows": {
   "Floor Pushups": {
@@ -4068,13 +4373,13 @@ window.CONTENT = {
    "key": "standing-chest-stretch",
    "name": "Standing Chest Stretch",
    "targets": "Chest, front of shoulders",
-   "how": "Set up: stand with your feet hip-width apart, toes forward, arms at your sides. Do it: 1. Pull your shoulder blades down and back without arching your lower back. 2. Breathe out and lift your chest slightly up and out as you turn your arms outward and draw your shoulder blades together. 3. Hold. Keep: belly tight and back in its natural line. Don't force your chest forward.",
+   "how": "Set up: stand with your feet hip-width apart, toes forward, arms at your sides. Do it: 1. Stand tall with your chest up and your shoulders down, away from your ears, without arching your lower back. 2. Breathe out and lift your chest slightly up and out as you turn your arms outward and draw your shoulder blades together. 3. Hold. Keep: belly tight and back in its natural line. Don't force your chest forward.",
    "kind": "once",
    "row": "Standing Chest Stretch",
    "cues": {
     "how": {
      "id": "stretch-standing-chest-stretch-how",
-     "text": "Set up: stand with your feet hip-width apart, toes forward, arms at your sides. Do it: 1. Pull your shoulder blades down and back without arching your lower back. 2. Breathe out and lift your chest slightly up and out as you turn your arms outward and draw your shoulder blades together. 3. Hold. Keep: belly tight and back in its natural line. Don't force your chest forward."
+     "text": "Set up: stand with your feet hip-width apart, toes forward, arms at your sides. Do it: 1. Stand tall with your chest up and your shoulders down, away from your ears, without arching your lower back. 2. Breathe out and lift your chest slightly up and out as you turn your arms outward and draw your shoulder blades together. 3. Hold. Keep: belly tight and back in its natural line. Don't force your chest forward."
     },
     "feel": {
      "id": "feel-standing-chest-stretch",
@@ -4083,6 +4388,10 @@ window.CONTENT = {
     "fix": {
      "id": "fix-standing-chest-stretch",
      "text": "Should not feel, or fix: Your lower back arching or your chest pushed forward. Keep your belly tight."
+    },
+    "say": {
+     "id": "say-stretch-standing-chest-stretch",
+     "text": "Stand tall, chest up, shoulders down. Turn your arms out and squeeze your shoulder blades. Hold."
     }
    },
    "startLine": "Set up: stand with your feet hip-width apart, toes forward, arms at your sides."
@@ -4106,6 +4415,10 @@ window.CONTENT = {
     "fix": {
      "id": "fix-cross-body-shoulder",
      "text": "Should not feel, or fix: If it hurts, you've stretched too far."
+    },
+    "say": {
+     "id": "say-stretch-cross-body-shoulder",
+     "text": "Bring one arm across your body and hold it with the other. Hold."
     }
    },
    "startLine": "Set up: stand tall."
@@ -4129,6 +4442,10 @@ window.CONTENT = {
     "fix": {
      "id": "fix-standing-quad",
      "text": "Should not feel, or fix: Stomach sagging. Tighten your abs and keep your knees together."
+    },
+    "say": {
+     "id": "say-stretch-standing-quad",
+     "text": "Hold the counter. Bend one knee and pull your heel back. Knees together. Hold."
     }
    },
    "startLine": "Set up: stand beside the counter, holding it for support."
@@ -4152,6 +4469,10 @@ window.CONTENT = {
     "fix": {
      "id": "fix-wall-calf-stretch",
      "text": "Should not feel, or fix: Back heel lifting or toes turning in or out. Press the heel down and point your toes forward."
+    },
+    "say": {
+     "id": "say-stretch-wall-calf-stretch",
+     "text": "Hands on the wall, one leg back. Bend your front knee and lean in, back heel down. Hold."
     }
    },
    "startLine": "Set up: stand facing the wall, an arm's length away, feet hip-width apart and toes forward. Put your palms on the wall slightly higher than your shoulders, then step one leg back, both feet flat."
@@ -4175,6 +4496,10 @@ window.CONTENT = {
     "fix": {
      "id": "fix-seated-hamstring",
      "text": "Should not feel, or fix: Pain. Bend your knee slightly."
+    },
+    "say": {
+     "id": "say-stretch-seated-hamstring",
+     "text": "Sit on the chair edge, one leg straight. Back straight, lean forward from your hips. Hold."
     }
    },
    "startLine": "Set up: sit on the edge of a chair, one leg straight with the heel on the floor."
@@ -4198,6 +4523,10 @@ window.CONTENT = {
     "fix": {
      "id": "fix-cross-body-shoulder",
      "text": "Should not feel, or fix: If it hurts, you've stretched too far."
+    },
+    "say": {
+     "id": "say-stretch-knee-to-chest",
+     "text": "On your back. Pull one knee gently toward your chest. Hold."
     }
    },
    "startLine": "Set up: lie on your back on a firm surface, knees bent and feet flat."
@@ -4223,6 +4552,10 @@ window.CONTENT = {
     "fix": {
      "id": "fix-butterfly-stretch",
      "text": "Should not feel, or fix: Your back rounding. Keep it straight as you lean."
+    },
+    "say": {
+     "id": "say-hip-butterfly-stretch",
+     "text": "Sit tall, soles together, knees out. Hold your feet and lean forward, back straight. Hold, no bouncing."
     }
    },
    "startLine": "Set up: sit on the floor with your back upright. Bring the soles of your feet together in front of you and let your knees fall out to the sides."
@@ -4231,13 +4564,13 @@ window.CONTENT = {
    "key": "kneeling-hip-flexor",
    "name": "Kneeling Hip Flexor",
    "targets": "Front of hip",
-   "how": "Set up: kneel on one knee on a folded towel, that knee under your hip. Put the other foot in front, with that knee over the ankle at 90°, and both hands on your front thigh. Do it: 1. Pull your shoulders down and back and tighten your belly. 2. Lean forward into your front hip, keeping your back knee on the floor, and squeeze the glute of your back leg. 3. Hold, then switch sides. Keep: hips level and lower back flat.",
+   "how": "Set up: kneel on one knee on a folded towel, that knee under your hip. Put the other foot in front, with that knee over the ankle at 90°, and both hands on your front thigh. Do it: 1. Keep your chest up and your shoulders down, away from your ears, and tighten your belly. 2. Lean forward into your front hip, keeping your back knee on the floor, and squeeze the glute of your back leg. 3. Hold, then switch sides. Keep: hips level and lower back flat.",
    "kind": "sides",
    "row": "Kneeling Hip Flexor",
    "cues": {
     "how": {
      "id": "hip-kneeling-hip-flexor-how",
-     "text": "Set up: kneel on one knee on a folded towel, that knee under your hip. Put the other foot in front, with that knee over the ankle at 90°, and both hands on your front thigh. Do it: 1. Pull your shoulders down and back and tighten your belly. 2. Lean forward into your front hip, keeping your back knee on the floor, and squeeze the glute of your back leg. 3. Hold, then switch sides. Keep: hips level and lower back flat."
+     "text": "Set up: kneel on one knee on a folded towel, that knee under your hip. Put the other foot in front, with that knee over the ankle at 90°, and both hands on your front thigh. Do it: 1. Keep your chest up and your shoulders down, away from your ears, and tighten your belly. 2. Lean forward into your front hip, keeping your back knee on the floor, and squeeze the glute of your back leg. 3. Hold, then switch sides. Keep: hips level and lower back flat."
     },
     "feel": {
      "id": "feel-kneeling-hip-flexor",
@@ -4246,6 +4579,10 @@ window.CONTENT = {
     "fix": {
      "id": "fix-kneeling-hip-flexor",
      "text": "Should not feel, or fix: Your lower back arching or the knee on the floor feeling sore. Tighten your belly, and add more padding under the knee."
+    },
+    "say": {
+     "id": "say-hip-kneeling-hip-flexor",
+     "text": "Kneel on one knee, chest up, shoulders down, belly tight. Lean into your front hip and squeeze your back glute. Hold."
     }
    },
    "startLine": "Set up: kneel on one knee on a folded towel, that knee under your hip. Put the other foot in front, with that knee over the ankle at 90°, and both hands on your front thigh."
@@ -4269,6 +4606,10 @@ window.CONTENT = {
     "fix": {
      "id": "fix-cross-body-shoulder",
      "text": "Should not feel, or fix: If it hurts, you've stretched too far."
+    },
+    "say": {
+     "id": "say-hip-seated-figure-4",
+     "text": "On a chair, cross one ankle over the other knee. Back straight, lean forward. Hold."
     }
    },
    "startLine": "Set up: sit on a chair."
@@ -4292,6 +4633,10 @@ window.CONTENT = {
     "fix": {
      "id": "fix-cross-body-shoulder",
      "text": "Should not feel, or fix: If it hurts, you've stretched too far."
+    },
+    "say": {
+     "id": "say-hip-standing-adductor-stretch",
+     "text": "Feet wide. Shift to one bent knee, other leg straight. Hold."
     }
    },
    "startLine": "Set up: stand with your feet wider than hip-width."
@@ -4315,6 +4660,10 @@ window.CONTENT = {
     "fix": {
      "id": "fix-cross-body-shoulder",
      "text": "Should not feel, or fix: If it hurts, you've stretched too far."
+    },
+    "say": {
+     "id": "say-hip-standing-it-band-stretch",
+     "text": "Hold the counter, cross one leg over the other. Reach the arm on that side overhead and across. Hold."
     }
    },
    "startLine": "Set up: stand beside the counter for support."
@@ -4868,9 +5217,513 @@ window.CONTENT = {
    "who": "Both"
   },
   {
-   "id": "how-pushups-1",
-   "text": "Set up: stand a few feet from the wall with your hands on it at about chest height, arms and legs straight. First move: toward the wall. Do it: 1. Slowly bend your elbows and lower your chest toward the wall, stopping when your chest and head get close. 2. Push through your hands to straighten your arms. One rep is: down and back up once. Keep: body straight, without your hips dipping toward the wall or popping up.",
-   "where": "Pushups ladder, step 1: how",
+   "id": "say-pushups-1",
+   "text": "Hands on the wall at chest height, body straight. Bend your elbows and bring your chest toward the wall. Push back.",
+   "where": "Pushups ladder, step 1: Wall Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pushups-2",
+   "text": "Hands on the counter, fingers forward, body straight. Elbows at about 45°, lower your chest to the counter. Press back up.",
+   "where": "Pushups ladder, step 2: Counter Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pushups-3",
+   "text": "On your knees, hands a bit wider than your shoulders, fingers forward. Elbows at about 45°, lower your chest. Press back up.",
+   "where": "Pushups ladder, step 3: Knee Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pushups-4",
+   "text": "Plank on your hands and toes, fingers forward, body straight. Elbows at about 45°, lower your chest. Press back up.",
+   "where": "Pushups ladder, step 4: Floor Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pushups-5",
+   "text": "Floor pushup with your hands closer together. Lower your chest, then press back up.",
+   "where": "Pushups ladder, step 5: Narrow Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pushups-6",
+   "text": "One hand under your chest, the other out to the side. Lower straight down, pause, push up. Weaker arm first.",
+   "where": "Pushups ladder, step 6: Side-Staggered Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pushups-7",
+   "text": "Same move, outside hand farther out. Move straight up and down, no leaning.",
+   "where": "Pushups ladder, step 7: Side-Staggered, wider, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pushups-8",
+   "text": "Hands wide. Keep one arm straight and lower toward the other hand. Press back up. Hips square.",
+   "where": "Pushups ladder, step 8: Archer Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pushups-9",
+   "text": "One hand under your chest, the other far out. Lower straight down, sliding the outside hand out. Pause, press up.",
+   "where": "Pushups ladder, step 9: Sliding One-Arm Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pushups-10",
+   "text": "Feet wide, one hand under your shoulder. Lower your chest, shoulders level. Press up without twisting.",
+   "where": "Pushups ladder, step 10: One-Arm Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pushups-11",
+   "text": "Heels together, one hand on your thigh. Lower on the other arm, then press up.",
+   "where": "Pushups ladder, step 11: Advanced One-Arm Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pike-1",
+   "text": "Upside-down V, feet far back. Lower your head toward the floor in front of your hands. Press back up.",
+   "where": "Pike Pushups (optional, once Floor Pushups reach Strong) ladder, step 1: Pike Pushups (feet far back), short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pike-2",
+   "text": "Same V, feet closer to your hands. Lower your head, press back up.",
+   "where": "Pike Pushups (optional, once Floor Pushups reach Strong) ladder, step 2: Pike Pushups (feet closer), short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pike-3",
+   "text": "Feet on a step. Elbows slightly angled, not flared. Lower your head, press back up.",
+   "where": "Pike Pushups (optional, once Floor Pushups reach Strong) ladder, step 3: Elevated Pike Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pike-4",
+   "text": "Hands on the parallettes. Lower your head forward between them, forearms upright. Press back up.",
+   "where": "Pike Pushups (optional, once Floor Pushups reach Strong) ladder, step 4: Elevated Pike Pushups on Parallettes, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pike-5",
+   "text": "From a pushup, walk your feet up the wall, only as far as you're in control.",
+   "where": "Pike Pushups (optional, once Floor Pushups reach Strong) ladder, step 5: Wall Walks, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pike-6",
+   "text": "Facing the wall, wrists, hips and heels in one line. Hold.",
+   "where": "Pike Pushups (optional, once Floor Pushups reach Strong) ladder, step 6: Wall Handstand Hold, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-pike-7",
+   "text": "Facing the wall, hands near it, elbows tucked. Lower your head, press back up.",
+   "where": "Pike Pushups (optional, once Floor Pushups reach Strong) ladder, step 7: Wall Handstand Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-scap-1",
+   "text": "Hands on the wall, arms straight. Let your chest sink as your shoulder blades squeeze. Push the wall away. Elbows stay straight.",
+   "where": "Scapular Pushups ladder, step 1: Wall Scapular Pushups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-scap-2",
+   "text": "Plank on your knees, arms straight. Let your chest sink, then round your upper back up. Elbows stay straight.",
+   "where": "Scapular Pushups ladder, step 2: From Your Knees, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-scap-3",
+   "text": "Plank on your toes, hands under your shoulders, fingers forward. Let your chest sink, then round your upper back up. Elbows stay straight.",
+   "where": "Scapular Pushups ladder, step 3: From Your Toes, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-taps-1",
+   "text": "Plank on your knees, hands under your shoulders. Tap the opposite shoulder, switch hands every tap. Hips still.",
+   "where": "Plank Shoulder Taps ladder, step 1: From Your Knees, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-taps-2",
+   "text": "Plank on your toes, hands under your shoulders. Tap the opposite shoulder, switch hands every tap. Hips still.",
+   "where": "Plank Shoulder Taps ladder, step 2: Plank Shoulder Taps, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-row-1",
+   "text": "Face down, arms forward. Lift your chest, pull your elbows to your sides, then reach forward again.",
+   "where": "Single-Arm Rows ladder, step 1: Pull-Up Superman, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-row-2",
+   "text": "Knee and hand on the chair, back flat. Arm hangs down, palm in, shoulder level. Pull your elbow back toward your hip. Lower slowly.",
+   "where": "Single-Arm Rows ladder, step 2: Single-Arm Rows, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-press-1",
+   "text": "Sit tall, back on the chair. Weights at your shoulders, palms forward, elbows a little forward. Shoulders down. Press up until your arms are straight. Lower slowly.",
+   "where": "Seated Overhead Press ladder, step 1: Seated Overhead Press, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-bicep-1",
+   "text": "Sit tall, back on the chair, shoulders down. Palms forward, elbows by your sides. Curl the weights up. Lower slowly.",
+   "where": "Biceps Curls ladder, step 1: Biceps Curls, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-lateral-1",
+   "text": "Stand tall, belly tight, shoulders down. Palms facing in, elbows slightly bent. Raise your arms out to shoulder height, hands no higher than your elbows. Lower slowly.",
+   "where": "Lateral Raises ladder, step 1: Lateral Raises, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-rfly-1",
+   "text": "Sit on the chair edge, lean forward, back flat. Palms facing each other, elbows slightly bent. Raise your arms out to shoulder height, squeezing your shoulder blades. Lower slowly.",
+   "where": "Seated Reverse Fly ladder, step 1: Seated Reverse Fly, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-calf-1",
+   "text": "Hands on the counter. Lift your heels high, pause, lower slowly.",
+   "where": "Calf Raises ladder, step 1: Calf Raises, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-calf-2",
+   "text": "One foot, holding the counter. Lift your heel high, pause, lower slowly.",
+   "where": "Calf Raises ladder, step 2: Single-Leg Calf Raises, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-calf-3",
+   "text": "One foot on the step, heel hanging off, hold the rail. Lift your heel, pause, lower slowly.",
+   "where": "Calf Raises ladder, step 3: Heel Off a Step, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-calf-4",
+   "text": "On the step, go up and down slowly. Pause at the top.",
+   "where": "Calf Raises ladder, step 4: Slow and Paused, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-calf-5",
+   "text": "Hold the weight in one hand. Lift your heels, pause, lower slowly.",
+   "where": "Calf Raises ladder, step 5: With a Dumbbell, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-plank-1",
+   "text": "On your forearms and knees. Lift your hips level with your shoulders. Belly tight, hold.",
+   "where": "Floor Plank ladder, step 1: Knees-Down Plank, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-plank-2",
+   "text": "Forearms and toes, elbows under your shoulders. Body in a straight line. Belly tight, eyes on the floor. Hold.",
+   "where": "Floor Plank ladder, step 2: Floor Plank, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-plank-3",
+   "text": "Hold the plank and lift one foot or one hand, taking turns.",
+   "where": "Floor Plank ladder, step 3: Plank with Lifts, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-curl-1",
+   "text": "On your back, one knee bent, hands under your lower back. Lift your head and shoulders a little. Hold, lower slowly.",
+   "where": "Curl-Ups ladder, step 1: Curl-Ups, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-hipraise-1",
+   "text": "Forearms and toes, elbows under your shoulders. Lift your hips into an upside-down V. Lower back to the plank.",
+   "where": "Plank Hip Raises ladder, step 1: Plank Hip Raises, short line",
+   "who": "Hers"
+  },
+  {
+   "id": "say-sideplank-1",
+   "text": "On your side, elbow under your shoulder, knees bent. Lift your hips. Hold, hips steady.",
+   "where": "Side Plank ladder, step 1: Side Plank (knees), short line",
+   "who": "His"
+  },
+  {
+   "id": "say-sideplank-2",
+   "text": "Legs straight, feet stacked, elbow under your shoulder. Lift your hips. Hold, hips steady.",
+   "where": "Side Plank ladder, step 2: Side Plank (feet), short line",
+   "who": "His"
+  },
+  {
+   "id": "say-sideplank-3",
+   "text": "Side plank, lift your top arm or top leg. Hold.",
+   "where": "Side Plank ladder, step 3: Side Plank with a Lift, short line",
+   "who": "His"
+  },
+  {
+   "id": "say-sideplank-4",
+   "text": "Side plank, raise your top arm and leg. Hold.",
+   "where": "Side Plank ladder, step 4: Side Star Plank, short line",
+   "who": "His"
+  },
+  {
+   "id": "say-sideplank-5",
+   "text": "Side star plank, move your top arm and leg up and down while you hold.",
+   "where": "Side Plank ladder, step 5: Side Star Plank with Movement, short line",
+   "who": "His"
+  },
+  {
+   "id": "say-bird-1",
+   "text": "Hands and knees set wide. Reach one arm and the opposite leg out. Hold, back flat.",
+   "where": "Bird Dog ladder, step 1: Wider Base, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-bird-2",
+   "text": "Hands under your shoulders, knees under your hips, belly tight. Reach one arm forward and the opposite leg back. Hold, back flat.",
+   "where": "Bird Dog ladder, step 2: Bird Dog, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-bird-3",
+   "text": "Hands and knees closer together. Reach one arm and the opposite leg out. Hold, back flat.",
+   "where": "Bird Dog ladder, step 3: Narrow Base, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-bird-4",
+   "text": "Face down, arms forward. Lift your arms, chest and legs a few inches. Eyes on the floor. Hold.",
+   "where": "Bird Dog ladder, step 4: Superman Hold, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-bird-5",
+   "text": "Band above your knees, knees apart. Lift your arms, chest and legs. Hold.",
+   "where": "Bird Dog ladder, step 5: Banded Superman, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-squats-1",
+   "text": "Sit on the chair, feet flat, hands at your chest. Stand up fully. Sit down slowly.",
+   "where": "Squats ladder, step 1: Chair Sit-to-Stands, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-squats-2",
+   "text": "Feet a bit wider than your hips, toes slightly out. Hips back, then bend your knees. Push through your heels to stand.",
+   "where": "Squats ladder, step 2: Squats, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-squats-3",
+   "text": "Hold the weight upright at your chest, elbows in. Squat down, back straight. Push through your feet to stand.",
+   "where": "Squats ladder, step 3: Goblet Squat, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-squats-4",
+   "text": "One foot back, back heel up. Lower straight down, both knees about 90°. Push through your front foot to rise.",
+   "where": "Squats ladder, step 4: Split Squats, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-squats-5",
+   "text": "Back foot on the chair, front foot well ahead. Lower until your front knee is about 90°. Push back up, front heel down.",
+   "where": "Squats ladder, step 5: Bulgarian Split Squats, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-squats-6",
+   "text": "Hold a support and squat on one leg. Stand back up.",
+   "where": "Squats ladder, step 6: Assisted One-Leg Squats, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-squats-7",
+   "text": "On one leg, squat down to the chair seat. Stand back up, no support.",
+   "where": "Squats ladder, step 7: One-Leg Chair Squats, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-squats-8",
+   "text": "Squat on one leg, no chair, no support. Stand back up.",
+   "where": "Squats ladder, step 8: One-Leg Squats, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-stepup-1",
+   "text": "Hand on the rail, stand tall, shoulders down. Step up, bring the other foot up. Step down. Knee over your second toe.",
+   "where": "Step-Ups ladder, step 1: Holding the Rail, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-stepup-2",
+   "text": "Arms at your sides. Step up, bring the other foot up. Step down.",
+   "where": "Step-Ups ladder, step 2: No Hand Support, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-stepup-3",
+   "text": "Weights at your sides, palms in. Step up, bring the other foot up. Step down.",
+   "where": "Step-Ups ladder, step 3: Holding Weights, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-stepup-4",
+   "text": "Step up and balance on the leading leg. Then step back down.",
+   "where": "Step-Ups ladder, step 4: Stand on One Leg at the Top, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-rdl-1",
+   "text": "On one leg, hand on the counter, knee soft. Bend forward as your free leg goes back. Push through your heel to stand.",
+   "where": "Single-Leg Romanian Deadlift ladder, step 1: Holding the Counter, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-rdl-2",
+   "text": "Same move, fingertips on the counter. Bend forward, then stand back up.",
+   "where": "Single-Leg Romanian Deadlift ladder, step 2: Fingertip Support, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-rdl-3",
+   "text": "On one leg, knee soft, hips square. Bend forward as far as the back of your thigh allows. Stand back up.",
+   "where": "Single-Leg Romanian Deadlift ladder, step 3: No Support, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-rdl-4",
+   "text": "Weight in the opposite hand, arm straight. Bend forward, lowering the weight in front of your leg. Push through your foot to stand.",
+   "where": "Single-Leg Romanian Deadlift ladder, step 4: With a Weight, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-rdl-5",
+   "text": "Kneel, feet held down, body straight. Lower forward only to the cushions. Push back up with your hands.",
+   "where": "Single-Leg Romanian Deadlift ladder, step 5: Partial Nordic Curls, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-rdl-6",
+   "text": "Kneel, feet held down. Lower and rise with no help from your hands.",
+   "where": "Single-Leg Romanian Deadlift ladder, step 6: Full Nordic Curls, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-glute-1",
+   "text": "On your back, knees bent, feet under your knees. Push through your feet, lift your hips. Squeeze, then lower slowly.",
+   "where": "Glute Bridges ladder, step 1: Glute Bridges, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-glute-2",
+   "text": "Band around your knees, feet and knees wide. Lift your hips, squeeze, lower slowly.",
+   "where": "Glute Bridges ladder, step 2: Banded Glute Bridges, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-glute-3",
+   "text": "Hold one knee to your chest. Press the other foot down and lift your hips. Lower slowly.",
+   "where": "Glute Bridges ladder, step 3: Single-Leg Glute Bridges, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-glute-4",
+   "text": "Upper back on the couch, a weight on each hip. Lower your hips, then press up and squeeze.",
+   "where": "Glute Bridges ladder, step 4: Elevated Glute Bridge with Weight, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-glute-5",
+   "text": "Sit, legs straight, hands by your hips. Push up into a straight line. Pause, lower slowly.",
+   "where": "Glute Bridges ladder, step 5: Straight Bridges, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-glute-6",
+   "text": "Same move with your heels on a chair. Push up, pause, lower slowly.",
+   "where": "Glute Bridges ladder, step 6: Straight Bridges, heels raised, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-sllr-1",
+   "text": "On your side, legs straight, hips stacked. Lift your top leg, knee forward. Stop before your hips tilt. Lower slowly.",
+   "where": "Side-Lying Leg Raises ladder, step 1: Side-Lying Leg Raises, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-stretch-standing-chest-stretch",
+   "text": "Stand tall, chest up, shoulders down. Turn your arms out and squeeze your shoulder blades. Hold.",
+   "where": "Standing Chest Stretch: short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-stretch-cross-body-shoulder",
+   "text": "Bring one arm across your body and hold it with the other. Hold.",
+   "where": "Cross-Body Shoulder: short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-stretch-standing-quad",
+   "text": "Hold the counter. Bend one knee and pull your heel back. Knees together. Hold.",
+   "where": "Standing Quad: short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-stretch-wall-calf-stretch",
+   "text": "Hands on the wall, one leg back. Bend your front knee and lean in, back heel down. Hold.",
+   "where": "Wall Calf Stretch: short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-stretch-seated-hamstring",
+   "text": "Sit on the chair edge, one leg straight. Back straight, lean forward from your hips. Hold.",
+   "where": "Seated Hamstring: short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-stretch-knee-to-chest",
+   "text": "On your back. Pull one knee gently toward your chest. Hold.",
+   "where": "Knee-to-Chest: short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-hip-butterfly-stretch",
+   "text": "Sit tall, soles together, knees out. Hold your feet and lean forward, back straight. Hold, no bouncing.",
+   "where": "Butterfly Stretch: short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-hip-kneeling-hip-flexor",
+   "text": "Kneel on one knee, chest up, shoulders down, belly tight. Lean into your front hip and squeeze your back glute. Hold.",
+   "where": "Kneeling Hip Flexor: short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-hip-seated-figure-4",
+   "text": "On a chair, cross one ankle over the other knee. Back straight, lean forward. Hold.",
+   "where": "Seated Figure-4: short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-hip-standing-adductor-stretch",
+   "text": "Feet wide. Shift to one bent knee, other leg straight. Hold.",
+   "where": "Standing Adductor Stretch: short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-hip-standing-it-band-stretch",
+   "text": "Hold the counter, cross one leg over the other. Reach the arm on that side overhead and across. Hold.",
+   "where": "Standing IT Band Stretch: short line",
    "who": "Both"
   },
   {
@@ -4880,69 +5733,9 @@ window.CONTENT = {
    "who": "Both"
   },
   {
-   "id": "how-pushups-2",
-   "text": "Set up: hands on the counter, slightly wider than your shoulders. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders down and back, and hips in line, not sagging. A higher surface is easier, so move to a lower sturdy surface as you get stronger.",
-   "where": "Pushups ladder, step 2: how",
-   "who": "Both"
-  },
-  {
    "id": "first-down",
    "text": "First move: down.",
    "where": "Sets 2 and up: the first move of a move",
-   "who": "Both"
-  },
-  {
-   "id": "how-pushups-3",
-   "text": "Set up: in a plank on your knees, hands slightly wider than your shoulders, body straight from knees to head. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders down and back.",
-   "where": "Pushups ladder, step 3: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-pushups-4",
-   "text": "Set up: in a plank on your hands and toes, hands slightly wider than your shoulders, feet together or hip-width apart, body in a straight line from head to heels. First move: down. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the floor. 2. Press back up to the plank without locking your elbows. One rep is: down and back up once. Keep: belly tight and hips level, not sagging.",
-   "where": "Pushups ladder, step 4: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-pushups-5",
-   "text": "A floor pushup with your hands closer together, which gives your arms more work and prepares your elbows and shoulders for one-arm pushups. One rep is: down and back up once.",
-   "where": "Pushups ladder, step 5: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-pushups-6",
-   "text": "On your toes, body straight from head to heels. Place one hand under your chest and the other out to the side, about two palm-lengths from your body. Lower straight down slowly until your chest gently touches the floor, pause 1 second, then push up. Finish one side, then switch. Start with your weaker arm. One rep is: down and back up once.",
-   "where": "Pushups ladder, step 6: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-pushups-7",
-   "text": "The same move with your outside hand farther out. Your body should still move straight up and down; if you lean toward the outside hand, bring it back in. One rep is: down and back up once.",
-   "where": "Pushups ladder, step 7: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-pushups-8",
-   "text": "Hands about twice shoulder-width apart, body straight from head to heels. Keep one arm straight and lower toward the other hand until your chest lightly touches the floor, then press back up. Your body moves to the side, not straight down. Don't let your hips rotate. Finish one side, then switch. One rep is: down and back up once.",
-   "where": "Pushups ladder, step 8: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-pushups-9",
-   "text": "One hand under your chest and the other out to the side, about twice shoulder-width away, feet together. Lower straight down until your chest lightly touches the floor, letting the outside hand slide farther out as needed so the hand under your chest does most of the work. Pause 1 second, press up, pause 1 second. Finish one side, then switch. One rep is: down and back up once.",
-   "where": "Pushups ladder, step 9: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-pushups-10",
-   "text": "Feet slightly wider than shoulder-width, one hand under your shoulder and the other hand at your side or on your thigh. Lower until your chest lightly touches the floor, keeping your shoulders parallel to the floor. Pause, then press up without twisting your body. One rep is: down and back up once.",
-   "where": "Pushups ladder, step 10: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-pushups-11",
-   "text": "Start in a regular pushup position with your heels touching. Move one hand to your thigh and lower on the other arm until your chest lightly touches the floor, then press up. Your waist and hips will turn slightly toward the working arm to keep your balance. One rep is: down and back up once.",
-   "where": "Pushups ladder, step 11: how",
    "who": "Both"
   },
   {
@@ -4952,351 +5745,15 @@ window.CONTENT = {
    "who": "Both"
   },
   {
-   "id": "how-scap-1",
-   "text": "Set up: stand facing the wall with your hands on it at shoulder height and your arms straight. First move: in (your chest sinks toward the wall). Do it: 1. Without bending your elbows, let your chest sink a little toward the wall as your shoulder blades squeeze together. 2. Push the wall away so your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move.",
-   "where": "Scapular Pushups ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-scap-2",
-   "text": "The same shoulder-blade movement in a plank on your knees, body straight from knees to head. One rep is: chest sinks, then upper back rounds up, once.",
-   "where": "Scapular Pushups ladder, step 2: how",
-   "who": "Both"
-  },
-  {
    "id": "first-down-your-chest-sinks",
    "text": "First move: down (your chest sinks).",
    "where": "Sets 2 and up: the first move of a move",
    "who": "Both"
   },
   {
-   "id": "how-scap-3",
-   "text": "Set up: in a plank on your hands and toes, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move.",
-   "where": "Scapular Pushups ladder, step 3: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-taps-1",
-   "text": "Set up: in a plank on your hands and knees, hands under your shoulders, body straight from knees to head. Do it: 1. Lift one hand and touch the opposite shoulder, then put the hand back down. 2. Switch hands with every tap. One rep is: one tap. Count each side's taps separately. Keep: hips still, with no rocking side to side. Go slowly, about 2 seconds a tap.",
-   "where": "Plank Shoulder Taps ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-taps-2",
-   "text": "Set up: in a plank on your hands and toes, hands under your shoulders, body in a straight line from head to heels. Do it: 1. Lift one hand and touch the opposite shoulder, then put the hand back down. 2. Switch hands with every tap. One rep is: one tap. Count each side's taps separately. Keep: hips still, with no rocking side to side. Go slowly, about 2 seconds a tap.",
-   "where": "Plank Shoulder Taps ladder, step 2: how",
-   "who": "Both"
-  },
-  {
    "id": "first-up",
    "text": "First move: up.",
    "where": "Sets 2 and up: the first move of a move",
-   "who": "Both"
-  },
-  {
-   "id": "how-row-1",
-   "text": "Set up: lie face down, arms reaching straight out in front of you. First move: up. Do it: 1. Squeeze your back and glutes and lift your chest off the floor. 2. Pull your elbows back toward your sides, as if doing a pull-up. 3. Reach your arms forward again and lower your chest. One rep is: one pull and reach.",
-   "where": "Single-Arm Rows ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-row-2",
-   "text": "Set up: hold the weight in your right hand. Put your left knee and left hand on the seat of a sturdy chair, hand under your shoulder and knee under your hip. Brace your belly, keep your back flat and your head in line with your back. Pull your shoulder blade down and back, and let your right arm hang straight toward the floor. First move: up. Do it: 1. Pull the weight up by bending your elbow and drawing your upper arm back, elbow close to your side. Stop when you can't go higher without twisting. 2. Lower slowly back to the start. 3. Do every rep on that side, then switch. One rep is: weight up and back down once, on one side. Breathe: out as you pull, in as you lower. Keep: back flat and shoulders level, with no twisting.",
-   "where": "Single-Arm Rows ladder, step 2: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-press-1",
-   "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold the weights at shoulder height, palms forward, about shoulder-width apart, wrists straight. Pull your shoulder blades down and back. First move: up. Do it: 1. Press the weights overhead until your arms are straight, elbows slightly in front of you. 2. Lower slowly back to shoulder height. One rep is: weights up and back down once. Breathe: out as you press, in as you lower. Keep: lower back against the chair, without arching. Lower the weights with control, never letting them drop.",
-   "where": "Seated Overhead Press ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-bicep-1",
-   "text": "Set up: sit on a sturdy chair with your back against the chair back and your feet flat. Hold a dumbbell in each hand, palms facing forward, arms hanging close to your sides. Pull your shoulder blades down and back. First move: up. Do it: 1. Bend both elbows and bring the weights up toward your chest. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you curl, in as you lower. Keep: back against the chair, elbows by your sides, wrists straight. No shrugging.",
-   "where": "Biceps Curls ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-lateral-1",
-   "text": "Set up: stand with your feet slightly wider than hip-width, a dumbbell in each hand beside your thighs, palms facing your body, elbows slightly bent. Tighten your belly and pull your shoulders down and back. First move: up. Do it: 1. Slowly raise the weights out to your sides, elbows leading slightly, until your arms are level with your shoulders. About two-thirds of the way up, tip the front of each dumbbell slightly upward. 2. Lower slowly back to the start, tipping the dumbbells back as you pass the same point. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: body upright and still, lower back not arching, wrists straight.",
-   "where": "Lateral Raises ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-calf-1",
-   "text": "Set up: stand with your feet hip-width apart, one or both hands on the counter for balance. First move: up. Do it: 1. Push through the balls of your feet and lift your heels as high as is comfortable. 2. Pause, then lower your heels with control. One rep is: heels up and back down once.",
-   "where": "Calf Raises ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-calf-2",
-   "text": "Set up: stand on one foot, holding the counter for balance. First move: up. Do it: 1. Push through the ball of your foot and lift your heel as high as is comfortable. 2. Pause, then lower your heel with control. 3. Do every rep on that foot, then switch. One rep is: heels up and back down once.",
-   "where": "Calf Raises ladder, step 2: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-calf-3",
-   "text": "Stand on one foot with the front half of that foot on a step and the heel hanging off, holding the rail or the wall. Push through the ball of your foot to lift your heel, pause, then lower with control. One rep is: heels up and back down once.",
-   "where": "Calf Raises ladder, step 3: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-calf-4",
-   "text": "The same move on the step, going up and down slowly and pausing at the top. One rep is: heels up and back down once.",
-   "where": "Calf Raises ladder, step 4: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-calf-5",
-   "text": "Start with the lightest weight that lets you do 8–15 good reps. One rep is: heels up and back down once.",
-   "where": "Calf Raises ladder, step 5: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-plank-1",
-   "text": "Lie face down and prop yourself up on your forearms. Push through your knees and forearms to lift your hips until they're about level with your shoulders. Tighten your core and hold. One rep is: one hold for the full time.",
-   "where": "Floor Plank ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-plank-2",
-   "text": "Set up: face down on your forearms and toes, elbows directly under your shoulders, forearms parallel. Do it: 1. Lift your body into a straight line from head to heels. 2. Hold, breathing steadily. One rep is: one hold for the full time. Keep: belly and glutes tight, neck in line with your back, eyes on the floor.",
-   "where": "Floor Plank ladder, step 2: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-plank-3",
-   "text": "Hold the plank and alternate lifting one foot or one hand.",
-   "where": "Floor Plank ladder, step 3: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-curl-1",
-   "text": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch. Do it: 1. Breathe out and lift your head, shoulders, and chest off the floor together, just enough to feel your abs work. 2. Hold, then lower slowly. 3. When all your holds are done, switch which knee is bent and do them again. One rep is: one 10-second hold. Keep: lower back still. Don't tuck your chin or tilt your head back. To make it harder, raise the starting number of holds, keeping the count going down each set.",
-   "where": "Curl-Ups ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-sideplank-1",
-   "text": "Set up: lie on your side, propped on your forearm with your elbow under your shoulder, knees bent to 90°, free hand on your top hip. Do it: 1. Lift your hips until your body is straight from head to knees. 2. Hold, then lower slowly. 3. When all your holds are done, turn onto your other side and do them again. One rep is: one 10-second hold. Breathe: out as you lift your hips, in as you lower. Keep: hips steady, not turning. Gaze forward.",
-   "where": "Side Plank ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-sideplank-2",
-   "text": "Legs straight, feet stacked, elbow under your shoulder. Push through your feet and forearm to lift your hips. Gaze forward, and don't let your hips turn. One rep is: one 10-second hold.",
-   "where": "Side Plank ladder, step 2: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-sideplank-3",
-   "text": "From the side plank, lift your top arm or your top leg.",
-   "where": "Side Plank ladder, step 3: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-sideplank-4",
-   "text": "A side plank while raising your top arm and leg.",
-   "where": "Side Plank ladder, step 4: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-sideplank-5",
-   "text": "Move your top arm and leg up and down a few times while you hold.",
-   "where": "Side Plank ladder, step 5: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-hipraise-1",
-   "text": "Set up: face down on your forearms and toes, elbows directly under your shoulders, body in a straight line from head to heels. First move: up. Do it: 1. Lift your hips up into an upside-down V. 2. Once your hips reach the highest point, lower back to the plank. One rep is: hips up and back down once. Keep: your muscles engaged the whole time.",
-   "where": "Plank Hip Raises ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-bird-1",
-   "text": "The full Bird Dog with your hands and knees set wider apart than usual, which makes balancing easier. One rep is: one 10-second hold.",
-   "where": "Bird Dog ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-bird-2",
-   "text": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat. Do it: 1. Reach one arm forward and the opposite leg straight back until both are level with the floor. 2. Hold, then return to your hands and knees. 3. Do all your holds on that side, then switch to the other arm and leg. One rep is: one 10-second hold. Keep: hips and shoulders level, eyes on the floor. Raise your arm and leg only as high as you can without your lower back sagging.",
-   "where": "Bird Dog ladder, step 2: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-bird-3",
-   "text": "Bring your hands closer together, your knees closer together, or both. One rep is: one 10-second hold.",
-   "where": "Bird Dog ladder, step 3: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-bird-4",
-   "text": "Lie face down, arms forward. Brace your abs, then lift your arms, chest, and legs a few inches. Look at the floor, squeeze your back and glutes, and hold.",
-   "where": "Bird Dog ladder, step 4: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-bird-5",
-   "text": "Equipment: a looped resistance band just above your knees. Keep your knees slightly apart to hold tension on the band, and lift your arms, chest, and legs while keeping your legs apart.",
-   "where": "Bird Dog ladder, step 5: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-squats-1",
-   "text": "Sit on a sturdy chair that isn't on wheels, feet flat and apart, hands together in front of your chest. Push through your feet to stand up fully and pause. Sit down slowly, taking about 3 seconds to go down (no hold at the bottom). Use your hands only if needed. One rep is: down and back up once.",
-   "where": "Squats ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-squats-2",
-   "text": "Set up: stand with your feet slightly wider than hip-width, toes turned slightly out, arms at your sides. First move: down. Do it: 1. Push your hips back, then bend your knees and lower until your thighs are about level with the floor. 2. Push through your heels to stand, with your hips and chest rising together. One rep is: down and back up once. Keep: heels flat, knees over your second toe, back flat, weight spread across your whole foot. Breathe in on the way down and out on the way up.",
-   "where": "Squats ladder, step 2: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-squats-3",
-   "text": "Hold it upright in front of your chest, elbows close to your ribs. Lower into a squat, keeping your back straight and elbows in, then push both feet into the floor to stand. One rep is: down and back up once.",
-   "where": "Squats ladder, step 3: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-squats-4",
-   "text": "Set up: stand tall, then step one foot back into a split stance with the back heel lifted. First move: down. Do it: 1. Keeping your body upright, bend both knees and lower straight down until your back knee hovers just above the floor and both knees are about 90°. 2. Push through your front foot to rise, without fully straightening your legs. 3. Do every rep on that side, then switch. One rep is: down and back up once on one side. Keep: front knee over your ankle. Reverse Lunges work too: step one foot back, landing on the ball of that foot with the heel lifted, lower until your front knee is bent about 90°, then push through your front foot to return.",
-   "where": "Squats ladder, step 4: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-squats-5",
-   "text": "The top of your rear foot rests on a chair, front foot about two shoulder-widths ahead. Lower until your front knee is about 90° and your back knee is 1–2 inches off the floor. Keep your front heel down and your front knee in line with your toes. To add weight, hold a dumbbell or kettlebell at each side. One rep is: down and back up once on one side.",
-   "where": "Squats ladder, step 5: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-squats-6",
-   "text": "Squat on one leg while holding a support.",
-   "where": "Squats ladder, step 6: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-squats-7",
-   "text": "A one-leg squat down to a chair seat, with no support.",
-   "where": "Squats ladder, step 7: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-squats-8",
-   "text": "One leg, no chair, no support.",
-   "where": "Squats ladder, step 8: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-stepup-1",
-   "text": "Set up: stand facing the bottom stair, feet hip-width apart, one hand on the rail or wall. Pull your shoulders down and back. First move: up. Do it: 1. Step your right foot onto the stair, keeping your body upright and your knee over your second toe. 2. Push through that foot and bring your left foot up beside it. 3. Step down with your left foot, then your right. 4. Do every rep leading with that leg, then switch. One rep is: up onto the step and back down once, leading with one leg. Keep: knee over your second toe, and your foot and ankle not rolling in or out. No shrugging.",
-   "where": "Step-Ups ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-stepup-2",
-   "text": "The same move with your arms at your sides. One rep is: up onto the step and back down once, leading with one leg.",
-   "where": "Step-Ups ladder, step 2: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-stepup-3",
-   "text": "One rep is: up onto the step and back down once, leading with one leg.",
-   "where": "Step-Ups ladder, step 3: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-stepup-4",
-   "text": "Step up and stand on the leading leg, without setting the other foot down, before stepping back down. One rep is: up onto the step and back down once, leading with one leg.",
-   "where": "Step-Ups ladder, step 4: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-rdl-1",
-   "text": "Set up: stand on one leg beside the counter, holding it with the hand opposite your standing leg (standing on your right leg, the counter is on your left). Bend the standing knee slightly. First move: down. Do it: 1. Bend forward at the hips while your free leg reaches straight back, until your body and that leg form one straight line. 2. Push through the heel of your standing foot and squeeze your glutes to stand back up. 3. Do every rep on that side, then switch. One rep is: bend forward and stand back up once, on one leg. Keep: back straight, head in line, eyes on the floor a few feet ahead.",
-   "where": "Single-Leg Romanian Deadlift ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-rdl-2",
-   "text": "The same move, touching the counter with only your fingertips. Move to this once you can do 3 sets of 12 on each leg holding the counter. One rep is: bend forward and stand back up once, on one leg.",
-   "where": "Single-Leg Romanian Deadlift ladder, step 2: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-rdl-3",
-   "text": "Standing knee soft, not locked. Hips square to the floor. Keep a straight line from head to heel, and bend forward only as far as the back of your thigh allows. One rep is: bend forward and stand back up once, on one leg.",
-   "where": "Single-Leg Romanian Deadlift ladder, step 3: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-rdl-4",
-   "text": "Stand on your left leg holding the weight in your right hand, arm straight. Lean forward from the left hip as your right leg reaches back, lowering the weight straight down in front of your left leg. Push your left foot into the floor to stand, and pause balanced before the next rep. One rep is: bend forward and stand back up once, on one leg.",
-   "where": "Single-Leg Romanian Deadlift ladder, step 4: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-rdl-5",
-   "text": "Kneel on a soft surface with your feet held down by a partner or anchored. Keeping a straight line from head to knees, lower forward only as far as cushions placed in front of you. Use your hands to push back up.",
-   "where": "Single-Leg Romanian Deadlift ladder, step 5: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-rdl-6",
-   "text": "The full lowering and rising, with no help from your hands.",
-   "where": "Single-Leg Romanian Deadlift ladder, step 6: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-glute-1",
-   "text": "Set up: on your back, knees bent, feet flat and hip-width apart, directly under your knees, arms at your sides with palms down. First move: up. Do it: 1. Push through your feet to lift your hips until your body is in a straight line from knees to shoulders. 2. Squeeze your glutes, pause, then lower with control. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower. Keep: belly tight. Don't fully relax at the bottom.",
-   "where": "Glute Bridges ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-glute-2",
-   "text": "Equipment: a looped resistance band around your knees. Widen your feet and knees at the start to add tension. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower.",
-   "where": "Glute Bridges ladder, step 2: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-glute-3",
-   "text": "Set up: on your back with your knees bent and feet flat. Lift one knee toward your chest and hold the back of that thigh with both hands. Slide the other foot in toward the middle of your body. Set that heel about 6–8 inches from your glutes. First move: up. Do it: 1. Press that foot into the floor and lift your hips. 2. Lower slowly. 3. Do every rep on that side, then switch. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower. Keep: belly tight so your lower back stays flat. Don't push your hips too high. Push through your heel and squeeze your glutes. If the back of your thigh starts to cramp, finish the set with two-leg Glute Bridges.",
-   "where": "Glute Bridges ladder, step 3: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-glute-4",
-   "text": "Rest your upper back and shoulders across the couch edge or a sturdy bench, feet flat and hip-width apart, a weight resting on each hip. Lower your tailbone toward the floor, then press both feet into the floor and squeeze your glutes to rise. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower.",
-   "where": "Glute Bridges ladder, step 4: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-glute-5",
-   "text": "Sit with your legs straight out and your palms by your hips. Push through your arms and squeeze your glutes until your body is a straight line from heels to shoulders. Pause 1 second, then lower slowly. Easier: bend your knees slightly. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower.",
-   "where": "Glute Bridges ladder, step 5: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-glute-6",
-   "text": "The same move with your heels on a chair, ottoman, or stool. One rep is: hips up and back down once. Breathe: out as you lift your hips, in as you lower.",
-   "where": "Glute Bridges ladder, step 6: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-sllr-1",
-   "text": "Set up: lie on your side, legs straight and feet together, bottom arm under your head and top hand on your top hip. Stack your hips and shoulders. First move: up. Do it: 1. Lift your top leg with the knee straight, kneecap pointing forward, not up. 2. Stop when your hips start to tilt or you feel your lower back or the side of your waist working, no higher than about 45°. 3. Lower slowly. 4. Do every rep on that side, then roll over and switch. One rep is: leg up and back down once. Breathe: out as you lift, in as you lower. Keep: hips stacked, without rolling back to get more height.",
-   "where": "Side-Lying Leg Raises ladder, step 1: how",
-   "who": "Both"
-  },
-  {
-   "id": "how-rfly-1",
-   "text": "Set up: sit on the edge of a sturdy chair, feet flat, a dumbbell in each hand. Lean forward from your hips with your back flat, arms hanging down near your calves, elbows slightly bent. First move: up. Do it: 1. Slowly raise the weights out to the sides until your elbows are level with your shoulders, squeezing your shoulder blades together. 2. Lower slowly back to the start. One rep is: weights up and back down once. Breathe: out as you raise, in as you lower. Keep: back flat, not arched or hunched. No swinging; lift with your upper back.",
-   "where": "Seated Reverse Fly ladder, step 1: how",
    "who": "Both"
   },
   {
@@ -5660,90 +6117,6 @@ window.CONTENT = {
    "who": "Both"
   },
   {
-   "id": "daya-m1-her-how",
-   "text": "Set up: hands on the counter, slightly wider than your shoulders. Walk your feet back until your body is in a straight line from head to heels. First move: down toward the counter. Do it: 1. Bend your elbows, about 45° from your body, and lower until your chest nearly touches the counter. 2. Press back up without locking your elbows. One rep is: down and back up once. Keep: shoulders down and back, and hips in line, not sagging.",
-   "where": "Day A move 1: how",
-   "who": "Hers"
-  },
-  {
-   "id": "daya-m8-her-how",
-   "text": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch. Do it: 1. Breathe out and lift your head, shoulders, and chest off the floor together, just enough to feel your abs work. 2. Hold, then lower slowly. 3. When all your holds are done, switch which knee is bent and do them again. One rep is: one 10-second hold. Keep: lower back still. Don't tuck your chin or tilt your head back.",
-   "where": "Day A move 8: how",
-   "who": "Both"
-  },
-  {
-   "id": "dayb-m1-his-how",
-   "text": "Set up: stand tall, then step one foot back into a split stance with the back heel lifted. First move: down. Do it: 1. Keeping your body upright, bend both knees and lower straight down until your back knee hovers just above the floor and both knees are about 90°. 2. Push through your front foot to rise, without fully straightening your legs. 3. Do every rep on that side, then switch. One rep is: down and back up once on one side. Keep: front knee over your ankle.",
-   "where": "Day B move 1: how",
-   "who": "His"
-  },
-  {
-   "id": "stretch-standing-chest-stretch-how",
-   "text": "Set up: stand with your feet hip-width apart, toes forward, arms at your sides. Do it: 1. Pull your shoulder blades down and back without arching your lower back. 2. Breathe out and lift your chest slightly up and out as you turn your arms outward and draw your shoulder blades together. 3. Hold. Keep: belly tight and back in its natural line. Don't force your chest forward.",
-   "where": "Standing Chest Stretch: how",
-   "who": "Both"
-  },
-  {
-   "id": "stretch-cross-body-shoulder-how",
-   "text": "Set up: stand tall. Do it: 1. Bring one arm across your body. 2. Hold it with your other arm, above or below the elbow. 3. Hold, then switch arms.",
-   "where": "Cross-Body Shoulder: how",
-   "who": "Both"
-  },
-  {
-   "id": "stretch-standing-quad-how",
-   "text": "Set up: stand beside the counter, holding it for support. Do it: 1. Bend one knee, take hold of that ankle, and gently pull your heel up and back. If you can't reach your ankle, loop a towel around it. 2. Hold, then switch legs. Keep: belly tight and knees close together.",
-   "where": "Standing Quad: how",
-   "who": "Both"
-  },
-  {
-   "id": "stretch-wall-calf-stretch-how",
-   "text": "Set up: stand facing the wall, an arm's length away, feet hip-width apart and toes forward. Put your palms on the wall slightly higher than your shoulders, then step one leg back, both feet flat. Do it: 1. Bend your front knee and move your body toward the wall, keeping your back leg straight and pressing that heel into the floor. 2. Hold, then switch legs. Keep: both heels down and toes pointing forward.",
-   "where": "Wall Calf Stretch: how",
-   "who": "Both"
-  },
-  {
-   "id": "stretch-seated-hamstring-how",
-   "text": "Set up: sit on the edge of a chair, one leg straight with the heel on the floor. Do it: 1. Keep your back straight and lean forward from the hips. 2. Hold, then switch legs.",
-   "where": "Seated Hamstring: how",
-   "who": "Both"
-  },
-  {
-   "id": "stretch-knee-to-chest-how",
-   "text": "Set up: lie on your back on a firm surface, knees bent and feet flat. Do it: 1. Hold the back of one thigh and gently pull that knee toward your chest, as close as is comfortable. 2. Keep the other leg relaxed, bent or straight. 3. Hold, then switch legs.",
-   "where": "Knee-to-Chest: how",
-   "who": "Both"
-  },
-  {
-   "id": "hip-butterfly-stretch-how",
-   "text": "Set up: sit on the floor with your back upright. Bring the soles of your feet together in front of you and let your knees fall out to the sides. Do it: 1. Hold your ankles or the tops of your feet. 2. Gently lean your body forward, keeping your back straight. 3. Hold. Keep: breathe deeply, with no bouncing.",
-   "where": "Butterfly Stretch: how",
-   "who": "Both"
-  },
-  {
-   "id": "hip-kneeling-hip-flexor-how",
-   "text": "Set up: kneel on one knee on a folded towel, that knee under your hip. Put the other foot in front, with that knee over the ankle at 90°, and both hands on your front thigh. Do it: 1. Pull your shoulders down and back and tighten your belly. 2. Lean forward into your front hip, keeping your back knee on the floor, and squeeze the glute of your back leg. 3. Hold, then switch sides. Keep: hips level and lower back flat.",
-   "where": "Kneeling Hip Flexor: how",
-   "who": "Both"
-  },
-  {
-   "id": "hip-seated-figure-4-how",
-   "text": "Set up: sit on a chair. Do it: 1. Cross one ankle over the other knee. 2. Keep your back straight and lean forward. 3. Hold, then switch sides.",
-   "where": "Seated Figure-4: how",
-   "who": "Both"
-  },
-  {
-   "id": "hip-standing-adductor-stretch-how",
-   "text": "Set up: stand with your feet wider than hip-width. Do it: 1. Shift your weight to one leg, bending that knee slightly, and keep the other leg straight. 2. Lower until you feel a stretch along the inner thigh of the straight leg. 3. Hold, then switch sides.",
-   "where": "Standing Adductor Stretch: how",
-   "who": "Both"
-  },
-  {
-   "id": "hip-standing-it-band-stretch-how",
-   "text": "Set up: stand beside the counter for support. Do it: 1. Cross one leg over the other at the ankle. 2. Raise the arm on the side of the crossed leg overhead and reach toward the other side. 3. Hold, then switch sides.",
-   "where": "Standing IT Band Stretch: how",
-   "who": "Both"
-  },
-  {
    "id": "circuit-jacks",
    "text": "Jumping-Jack Arms.",
    "where": "Circuit: Jumping-Jack Arms",
@@ -6011,7 +6384,7 @@ window.CONTENT = {
    3,
    4
   ],
-  "setsDefault": 3,
+  "setsDefault": 2,
   "stretchRounds": 2,
   "weights": {
    "her": [
@@ -6030,9 +6403,10 @@ window.CONTENT = {
    ]
   },
   "weightDefault": {
-   "her": 2,
+   "her": 5,
    "his": 10
-  }
+  },
+  "setsNote": "Start at 2 sets, and go up one set at a time, up to 4, as When to Move Up or Down says. If 2 sets are too hard, do 1."
  },
  "cardio": {
   "mins": [
@@ -6256,7 +6630,7 @@ window.CONTENT = {
   }
  },
  "plan": {
-  "start": "2026-10-26",
+  "start": "2026-12-07",
   "bracket": 4
  }
 };

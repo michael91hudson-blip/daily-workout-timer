@@ -220,3 +220,5 @@ h1{font-size:26px;margin:4px 0 2px}
 .eqnote{font-size:15px;color:var(--muted)}
 .seeit{margin:8px 0 0;font-size:16px}
 .seeit a{color:var(--btn);font-weight:700}
+.startline.doit{font-size:17px;margin-top:6px}
+.feelfix p{margin:0 0 6px}.feelfix p:last-child{margin:0}

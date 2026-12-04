@@ -55,8 +55,10 @@
     pace: store.get('pace', N.paceDefault),
     repspeed: store.get('repspeed', N.paceDefault),
     talk: store.get('talk', 1),
+    ff: store.get('ff', 'off'),
     rounds: store.get('rounds', N.roundsDefault)
   };
+  var BUILD = '20261205';
   /* week 1 starts on plan.start; weeks keep counting after week 4 (Next Phase) */
   function planWeek(dt) {
     var P = C.plan, a = P.start.split('-'), d = dt || new Date();
@@ -113,6 +115,14 @@
     store.set('resume', null);
     store.set('reset_nov20', 1);
   }
+  /* Dec 7: the Round 10 documents start everyone at 2 sets and go up as When to Move Up or Down says.
+     Both people go to 2 sets once and an old unfinished workout is dropped. Steps, reps, holds and Past sessions stay. */
+  if (store.get('reset_dec7', 0) !== 1) {
+    S.setsHer = N.setsDefault; S.setsHis = N.setsDefault;
+    store.set('her_sets', S.setsHer); store.set('his_sets', S.setsHis);
+    store.set('resume', null);
+    store.set('reset_dec7', 1);
+  }
   var WEEK = planWeek();
   var RATES = [0.7, 0.85, 1, 1.2, 1.4];
   var SPEEDNAMES = ['Slowest', 'Slow', 'Normal', 'Fast', 'Faster'];
@@ -124,6 +134,9 @@
   if (!(S.pace >= 0 && S.pace < N.paceNames.length)) S.pace = N.paceDefault;
   if (!(S.repspeed >= 0 && S.repspeed < N.paceNames.length)) S.repspeed = N.paceDefault;
   if (S.talk !== 0 && S.talk !== 1) S.talk = 1;
+  if (['both', 'feel', 'fix', 'off'].indexOf(S.ff) < 0) S.ff = 'off';
+  /* what the voice says about feel and fix: both, feel only, fix only, or nothing */
+  function ffTypes() { return S.ff === 'both' ? ['feel', 'fix'] : (S.ff === 'feel' ? ['feel'] : (S.ff === 'fix' ? ['fix'] : [])); }
   if (N.rounds.indexOf(S.rounds) < 0) S.rounds = N.roundsDefault;
 
   function named(pid) { return S[pid].name.trim() !== ''; }
@@ -387,6 +400,13 @@
     return a.join(', ');
   }
   function howText(st, pid) { return (pid === 'her' && st.howHer) ? st.howHer : st.how; }
+  /* the "Do it" steps of a move's text: from "Do it:" up to "One rep is:", "Breathe:" or "Keep:"; a step with no "Do it" shows its whole text */
+  function doitOf(t) {
+    var a = t.indexOf('Do it:');
+    if (a < 0) return { text: t, has: false };
+    var rest = t.slice(a), e = rest.search(/ (One rep is:|Breathe:|Keep:)/);
+    return { text: e < 0 ? rest : rest.slice(0, e), has: true };
+  }
   function resolve(m, pid) {
     var slot = m[pid];
     if (!slot) return null;
@@ -395,18 +415,21 @@
     R.name = atStart ? slot.name : (lad.prefix.indexOf(n) >= 0 ? lad.short + ': ' + st.name : st.name);
     R.how = atStart ? slot.how : ((pid === 'her' && st.cueHer) ? st.cueHer : st.cue);
     R.row = atStart ? C.rows[slot.row] : rowFor(st.name, slot.row);
-    R.cues = { how: R.how, feel: R.row.cues.feel, fix: R.row.cues.fix };
+    R.cues = { say: st.say, how: R.how, feel: R.row.cues.feel, fix: R.row.cues.fix };
     R.reps = (cfg.kind === 'reps' || cfg.kind === 'taps') ? repsOf(pid, slot.ladder) : null;
     R.startLine = atStart ? slot.startLine : st.startLine;
     R.first = atStart ? slot.first : st.first;
     R.show = atStart ? slot.show : howText(st, pid);
     R.see = atStart ? slot.see : st.see;
     R.tool = eqOf(pid, slot.ladder, n);
-    R.weightLb = ((S.day === 'A' || S.day === 'C') && (R.tool === 'dumbbell' || R.tool === 'wrist')) ? wtOf(pid) : null;
+    /* dumbbells show the picked pounds; wrist weights show no pounds */
+    R.weightLb = ((S.day === 'A' || S.day === 'C') && R.tool === 'dumbbell') ? wtOf(pid) : null;
     R.using = R.tool === 'body' ? null : 'Using: ' + TOOLBY[R.tool].name + (R.weightLb ? ' \u00b7 ' + R.weightLb + ' lb' : '');
     if (st.need) R.using = 'Needs: a looped resistance band';
-    if (R.tool === 'bands' && slot.ladder === 'row') R.show += ' ' + C.equipment.bandRow;
-    if (R.tool === 'bands' && slot.ladder === 'bicep') R.show += ' ' + C.equipment.bandCurl;
+    var dz = doitOf(R.show);
+    R.doit = dz.text; R.hasDoit = dz.has;
+    if (R.tool === 'bands' && slot.ladder === 'row') { R.show += ' ' + C.equipment.bandRow; R.doit += ' ' + C.equipment.bandRow; }
+    if (R.tool === 'bands' && slot.ladder === 'bicep') { R.show += ' ' + C.equipment.bandCurl; R.doit += ' ' + C.equipment.bandCurl; }
     R.startShow = R.startLine || R.show;
     if (cfg.kind === 'reps') R.amount = N.repsMin + '–' + N.repsMax + (R.side ? '/side' : '');
     else if (cfg.kind === 'plank') R.amount = plankOf(pid) + ' sec';
@@ -490,6 +513,8 @@
     c.amt = h('div', { class: 'amt' }, o.amt || '');
     c.using = o.using ? h('div', { class: 'using' }, o.using) : null;
     c.startLine = o.startLine ? h('div', { class: 'startline' }, o.startLine) : null;
+    c.doit = o.doit ? h('div', { class: 'startline doit' }, o.doit) : null;
+    c.feelfix = (o.feel || o.fix) ? h('div', { class: 'howbox feelfix' }, o.feel ? h('p', {}, o.feel) : null, o.fix ? h('p', {}, o.fix) : null) : null;
     c.repsTxt = o.repsLabel ? h('div', { class: 'amt reps' }, o.repsLabel) : null;
     c.big = h('div', { class: 'big' }, '');
     c.st = h('div', { class: 'st' }, '');
@@ -513,7 +538,7 @@
       c.howBox = hb;
       if (!o.howOpen) c.btns.appendChild(h('button', { class: 'btn alt small', type: 'button', onclick: function () { hb.hidden = !hb.hidden; } }, 'How to do it'));
     }
-    c.root = h('div', { class: 'card' }, c.who, c.mv, c.amt, c.using, c.startLine, c.repsTxt, c.big, c.st, c.bar, c.btns, c.strip, c.howBox, c.easierBox);
+    c.root = h('div', { class: 'card' }, c.who, c.mv, c.amt, c.using, c.startLine, c.doit, c.repsTxt, c.big, c.st, c.bar, c.btns, c.strip, c.feelfix, c.howBox, c.easierBox);
     G.ui.cards.appendChild(c.root);
     return c;
   }
@@ -854,7 +879,7 @@
       namedList().forEach(function (pid) {
         var on = act.indexOf(pid) >= 0, R = resolve(m, pid);
         if (on) res[pid] = R;
-        var card = makeCard({ who: shownName(pid), mv: R.name, amt: R.amount, using: on ? R.using : null, see: on ? R.see : null, startLine: on ? R.startShow : null, howText: on ? R.show : null, easier: on ? R.easier : null, rep: on && R.kind === 'reps', repsLabel: on ? repsLabel(R) : null });
+        var card = makeCard({ who: shownName(pid), mv: R.name, amt: R.amount, using: on ? R.using : null, see: on ? R.see : null, startLine: (on && R.hasDoit) ? R.startShow : null, doit: on ? R.doit : null, howText: on ? R.show : null, easier: on ? R.easier : null, rep: on && R.kind === 'reps', repsLabel: on ? repsLabel(R) : null });
         if (!on) card.root.className += ' dim';
         s.cardsList.push({ card: card, on: on });
       });
@@ -874,7 +899,9 @@
           up.push(CUEBY['using-' + res[pid].tool]);
           Voice.say(up, { blocking: s.listen });
         });
-        if (S.talk) ['how', 'feel', 'fix'].forEach(function (typ) {
+        /* the short spoken line (Spoken instructions), then feel and fix (Spoken feel and fix) */
+        if (S.talk) queueCueGroups(act, function (pid) { return res[pid].cues.say; }, ['say'], { blocking: true });
+        ffTypes().forEach(function (typ) {
           queueCueGroups(act, function (pid, t2) { return res[pid].cues[t2]; }, [typ], { blocking: true });
         });
       }
@@ -892,8 +919,9 @@
       s.cardsList.push({ card: c2, on: true });
       if (!s.single && s.k === 0 && s.round === 1) Voice.say([CUEBY[hip ? 'section-hip' : 'section-cooldown']], { blocking: s.listen });
       if (!s.single && s.k === 0 && s.round === 2) Voice.say([CUEBY['round-2']], { blocking: s.listen });
-      if (s.round === 1 && S.talk) {
-        ['how', 'feel', 'fix'].forEach(function (typ) { Voice.say([s.st.cues[typ]], { blocking: true }); });
+      if (s.round === 1) {
+        if (S.talk) Voice.say([s.st.cues.say], { blocking: true });
+        ffTypes().forEach(function (typ) { Voice.say([s.st.cues[typ]], { blocking: true }); });
       }
     }
     ui.phase.textContent = s.listen ? 'Listen' : 'Get ready';
@@ -934,7 +962,7 @@
       var on = act.indexOf(pid) >= 0, t = null, card, R = resolve(m, pid);
       if (on) {
         t = mkTrack(pid, m, s.set); res[pid] = R;
-        card = makeCard({ who: shownName(pid), mv: R.name, amt: R.amount, using: R.using, see: R.see, howText: R.show, easier: R.easier, rep: true, repsLabel: repsLabel(R),
+        card = makeCard({ who: shownName(pid), mv: R.name, amt: R.amount, using: R.using, see: R.see, doit: R.doit, feel: R.cues.feel.text, fix: R.cues.fix.text, howText: R.show, easier: R.easier, rep: true, repsLabel: repsLabel(R),
           done: (R.kind === 'reps' || R.kind === 'taps') ? function () { trackDone(s, t); } : null });
         s.tracks.push(t);
       } else {
@@ -946,7 +974,7 @@
     ui.phase.textContent = 'Go';
     setUpDownMode(s);
     startCues(s);
-    if (s.set !== 1 && S.talk) queueCueGroups(act, function (pid, typ) { return res[pid].cues[typ]; }, ['feel', 'fix'], { fits: function (it) { return fitCheck(s, it); } });
+    if (s.set !== 1 && ffTypes().length) queueCueGroups(act, function (pid, typ) { return res[pid].cues[typ]; }, ffTypes(), { fits: function (it) { return fitCheck(s, it); } });
   };
   stepTick.move = function (s, dt) {
     s.age += dt;
@@ -992,8 +1020,8 @@
     ui.phase.textContent = 'Go';
     setUpDownMode(s);
     startCues(s);
-    if (s.round !== 1 && S.talk) [s.st.cues.feel, s.st.cues.fix].forEach(function (c) {
-      Voice.say([c], { fits: function (it) { return fitCheck(s, it); } });
+    if (s.round !== 1) ffTypes().forEach(function (typ) {
+      Voice.say([s.st.cues[typ]], { fits: function (it) { return fitCheck(s, it); } });
     });
   };
   stepTick.stretch = stepTick.move;
@@ -1279,14 +1307,17 @@
     G.i = at;
     enter(G.plan[at]);
   }
-  /* the choices made before a workout: sets, weight, and dumbbells or bands for the moves that have a band version */
-  function bandMoves(pid) {
+  /* the choices made before a workout: sets, weight, and what you are using on each move that lists wrist weights
+     (Dumbbells or Wrist weights, and Bands on a move that has a band version once Bands is switched on) */
+  function toolMoves(pid) {
     var out = [], seen = {};
-    if (!owns('bands')) return out;
     curMoves().forEach(function (m) {
       var sl = m[pid]; if (!sl || seen[sl.ladder]) return;
       var n = stepFor(pid, sl), st = C.ladders[sl.ladder].steps[n - 1];
-      if (st.tools.indexOf('bands') >= 0) { seen[sl.ladder] = 1; out.push({ slot: sl, name: resolve(m, pid).name }); }
+      if (st.tools.indexOf('wrist') < 0) return;
+      var opts = ['dumbbell', 'wrist', 'bands'].filter(function (k) { return st.tools.indexOf(k) >= 0 && owns(k); });
+      if (!opts.length) return;
+      seen[sl.ladder] = 1; out.push({ slot: sl, name: resolve(m, pid).name, opts: opts });
     });
     return out;
   }
@@ -1294,23 +1325,26 @@
     appEl.textContent = '';
     var kids = [h('h1', {}, 'Before you start'), h('p', { class: 'sub' }, 'Choose these now. They stay the same for the whole workout.')];
     var pids = namedList(), withWeight = (S.day === 'A' || S.day === 'C');
+    /* the weight starts on today's weights each time (his 10 lb, hers 5 lb); any weight in the range can be picked for this workout */
+    if (withWeight) pids.forEach(function (pid) { setWtOf(pid, N.weightDefault[pid]); });
     pids.forEach(function (pid) {
       var label = shownName(pid), box = h('div', { class: 'slot' }, h('h2', {}, label));
       box.appendChild(h('label', {}, 'Sets'));
       box.appendChild(segOf(N.sets.map(function (v) { return { t: v + ' sets', v: v }; }),
         function () { return maxSetsFor(pid); },
         function (v) { if (pid === 'her') { S.setsHer = v; store.set('her_sets', v); } else { S.setsHis = v; store.set('his_sets', v); } }, 'setseg'));
-      box.appendChild(h('p', { class: 'sub' }, 'Choose 2, 3 or 4 sets; 3 is the default. If 2 sets are too hard, do 1.'));
+      box.appendChild(h('p', { class: 'sub' }, N.setsNote));
       if (withWeight) {
         box.appendChild(h('label', {}, 'Weight (pounds)'));
         box.appendChild(segOf(N.weights[pid].map(function (v) { return { t: String(v), v: v }; }), function () { return wtOf(pid); }, function (v) { setWtOf(pid, v); }, 'setseg'));
         box.appendChild(h('p', { class: 'sub' }, 'Choose your weight before you start. Keep one weight for the whole workout.'));
-        bandMoves(pid).forEach(function (bm) {
-          var lk = bm.slot.ladder, lad = C.ladders[lk];
-          box.appendChild(h('label', {}, bm.name + ': dumbbells or bands'));
-          box.appendChild(segOf([{ t: 'Dumbbells', v: 'dumbbell' }, { t: 'Bands', v: 'bands' }],
-            function () { var t = eqOf(pid, lk, stepFor(pid, bm.slot)); return t === 'bands' ? 'bands' : (t === 'dumbbell' ? 'dumbbell' : null); },
-            function (v) { if (lad.pair) setStepFor(pid, bm.slot, lad.pair.tool); setEq(pid, lk, v); }, 'eqseg'));
+        toolMoves(pid).forEach(function (tm) {
+          var lk = tm.slot.ladder, lad = C.ladders[lk];
+          var names = tm.opts.map(function (k) { return TOOLBY[k].name; });
+          box.appendChild(h('label', {}, tm.name + ': ' + (names.length > 1 ? names.slice(0, -1).join(', ') + ' or ' + names[names.length - 1] : names[0])));
+          box.appendChild(segOf(tm.opts.map(function (k) { return { t: TOOLBY[k].name, v: k }; }),
+            function () { var t = eqOf(pid, lk, stepFor(pid, tm.slot)); return tm.opts.indexOf(t) >= 0 ? t : null; },
+            function (v) { if (lad.pair) setStepFor(pid, tm.slot, lad.pair.tool); setEq(pid, lk, v); }, 'eqseg'));
         });
       }
       kids.push(box);
@@ -1547,6 +1581,8 @@
       h('label', {}, 'Speed'), speedRow,
       h('label', {}, 'Spoken instructions (how to do each move)'),
       segOf([{ t: 'On', v: 1 }, { t: 'Off', v: 0 }], function () { return S.talk; }, function (v) { S.talk = v; store.set('talk', v); }),
+      h('label', {}, 'Spoken feel and fix (what you should feel, and what to fix)'),
+      segOf([{ t: 'Both', v: 'both' }, { t: 'Feel only', v: 'feel' }, { t: 'Fix only', v: 'fix' }, { t: 'Off', v: 'off' }], function () { return S.ff; }, function (v) { S.ff = v; store.set('ff', v); }),
       h('div', { class: 'vtest' }, test));
   }
   function settingsBox() {
@@ -1689,7 +1725,8 @@
     appEl.appendChild(h('div', { class: 'screen' }, h('h1', {}, 'Settings'),
       h('div', { class: 'slots' }, slotBox('her'), slotBox('his')),
       settingsBox(), equipmentBox(), voiceBox(),
-      h('button', { class: 'btn start', type: 'button', onclick: renderHome }, 'Back')));
+      h('button', { class: 'btn start', type: 'button', onclick: renderHome }, 'Back'),
+      h('p', { class: 'sub build' }, 'Build ' + BUILD)));
   }
 
   function renderHome() {
@@ -1759,6 +1796,23 @@
     if (isNaN(d.getTime())) return '';
     return MON[d.getMonth()] + ' ' + d.getDate() + (withYear ? ', ' + d.getFullYear() : '');
   }
+  /* each move of a full workout, for each person: Her/His, move, reps (or holds or plank seconds), and what was used. No names. */
+  function usedText(R) {
+    if (C.ladders[R.ladder].steps[R.step - 1].need) return 'Looped band';
+    if (R.tool === 'body') return 'Bodyweight';
+    return R.weightLb ? TOOLBY[R.tool].name + ' ' + R.weightLb + ' lb' : TOOLBY[R.tool].name;
+  }
+  function movesRecord() {
+    var out = [];
+    curMoves().forEach(function (m) {
+      namedList().forEach(function (pid) {
+        var R = resolve(m, pid); if (!R) return;
+        var amt = R.reps ? R.reps + ' reps' + ((R.side || R.kind === 'taps') ? ' per side' : '') : R.amount;
+        out.push([pid === 'her' ? 'Her' : 'His', R.name, amt, usedText(R)]);
+      });
+    });
+    return out;
+  }
   /* a full day counts once the last set is done; the walk and the cool-down are added to the same entry if done */
   function recordSession(cool) {
     try {
@@ -1770,6 +1824,7 @@
         e = { d: now, sid: G.sid, day: S.day };
         if (named('her')) e.her = S.setsHer;
         if (named('his')) e.his = S.setsHis;
+        e.mv = movesRecord();
         l.unshift(e);
         var c = histCounts(), k = c[S.day] || { n: 0, last: '' };
         c[S.day] = { n: (k.n || 0) + 1, last: now };
@@ -1804,7 +1859,14 @@
       if (e.cool) bits.push('Cool-down done');
       if (e.her) bits.push('Her ' + e.her + (e.her === 1 ? ' set' : ' sets'));
       if (e.his) bits.push('His ' + e.his + (e.his === 1 ? ' set' : ' sets'));
-      rows.appendChild(h('div', { class: 'row hrow' }, h('span', { class: 't' }, bits.join(' \u00b7 '))));
+      var kids = [h('span', { class: 't' }, bits.join(' \u00b7 '))];
+      if (Array.isArray(e.mv) && e.mv.length) {
+        var list = h('div', { class: 'howbox', hidden: true }, e.mv.map(function (x) { return h('p', {}, x[0] + ': ' + x[1] + ' \u00b7 ' + x[2] + ' \u00b7 ' + x[3]); }));
+        var tg = h('button', { class: 'btn alt small', type: 'button', 'aria-expanded': 'false' }, 'Show moves');
+        tg.onclick = function () { list.hidden = !list.hidden; tg.setAttribute('aria-expanded', list.hidden ? 'false' : 'true'); tg.textContent = list.hidden ? 'Show moves' : 'Hide moves'; };
+        kids.push(tg, list);
+      }
+      rows.appendChild(h('div', { class: 'row hrow' }, kids));
     });
     var clr = h('button', { class: 'btn alt', type: 'button' }, 'Clear history');
     clr.onclick = function () {
