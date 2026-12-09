@@ -60,7 +60,7 @@
     voicepick: store.get('voicepick', 'auto'),
     rounds: store.get('rounds', N.roundsDefault)
   };
-  var BUILD = 'Version 1.0 \u00b7 Dec 4, 2026 \u00b7 5:24 PM CST';
+  var BUILD = 'Version 1.1 \u00b7 Dec 8, 2026 \u00b7 7:33 PM CST';
   /* week 1 starts on plan.start; weeks keep counting after week 4 (Next Phase) */
   function planWeek(dt) {
     var P = C.plan, a = P.start.split('-'), d = dt || new Date();
@@ -125,6 +125,11 @@
     store.set('resume', null);
     store.set('reset_dec7', 1);
   }
+  /* Dec 8 (Version 1.1): new moves and ladders. An old unfinished workout is dropped once. Steps, reps, holds and Past sessions stay. */
+  if (store.get('reset_v11', 0) !== 1) {
+    store.set('resume', null);
+    store.set('reset_v11', 1);
+  }
   var WEEK = planWeek();
   var RATES = [0.7, 0.85, 1, 1.2, 1.4];
   var SPEEDNAMES = ['Slowest', 'Slow', 'Normal', 'Fast', 'Faster'];
@@ -167,6 +172,7 @@
   function totalSets() { return Math.max.apply(null, namedList().map(maxSetsFor)); }
   function joinNames(pids, fn) { return pids.map(fn).join(' and '); }
   var CUEBY = {};
+  C.mobility.moves.forEach(function (m) { m.mob = true; });
   C.cues.forEach(function (c) { CUEBY[c.id] = { id: c.id, text: c.text }; });
 
   /* ---------- picks saved per person: ladder step, reps, plank seconds, starting holds ---------- */
@@ -177,6 +183,10 @@
   function setRepsOf(pid, lk, v) { store.set('reps_' + pid + '_' + lk, Math.max(N.repsMin, Math.min(N.repsMax, v))); }
   function plankOf(pid) { return clampInt(store.get('plank_' + pid, N.plankDefault), N.plankMin, N.plankMax, N.plankDefault); }
   function setPlankOf(pid, v) { store.set('plank_' + pid, Math.max(N.plankMin, Math.min(N.plankMax, v))); }
+  /* timed moves (carries, balance, hollow holds): seconds saved per person per ladder */
+  function timedCfg(lk) { var L = C.ladders[lk], i; for (i = 0; i < L.steps.length; i++) if (L.steps[i].cfg.kind === 'timed') return L.steps[i].cfg; return null; }
+  function timedOf(pid, lk, cfg) { var c = cfg || timedCfg(lk); return clampInt(store.get('ts_' + pid + '_' + lk, c.min), c.min, c.max, c.min); }
+  function setTimedOf(pid, lk, cfg, v) { store.set('ts_' + pid + '_' + lk, Math.max(cfg.min, Math.min(cfg.max, v))); }
   function holdPatOf(pid, lk) { return clampInt(store.get('hp_' + pid + '_' + lk, N.holdDefault[pid]), 0, N.holdPatterns.length - 1, N.holdDefault[pid]); }
   /* the weight picked before a workout: one per person, kept until changed (pounds, from the documents' ranges) */
   function wtOf(pid) { var v = store.get('wt_' + pid, N.weightDefault[pid]); return N.weights[pid].indexOf(v) >= 0 ? v : N.weightDefault[pid]; }
@@ -431,7 +441,7 @@
     var slot = m[pid];
     if (!slot) return null;
     var lad = C.ladders[slot.ladder], n = stepFor(pid, slot), st = lad.steps[n - 1], atStart = (n === slot.start), cfg = st.cfg;
-    var R = { slot: slot, ladder: slot.ladder, step: n, atStart: atStart, cfg: cfg, kind: cfg.kind, side: cfg.kind === 'reps' && !!cfg.side };
+    var R = { slot: slot, ladder: slot.ladder, step: n, atStart: atStart, cfg: cfg, kind: cfg.kind, side: cfg.kind === 'reps' && !!cfg.side, alt: cfg.kind === 'reps' && !!cfg.alt };
     R.name = atStart ? slot.name : (lad.prefix.indexOf(n) >= 0 ? lad.short + ': ' + st.name : st.name);
     R.how = atStart ? slot.how : ((pid === 'her' && st.cueHer) ? st.cueHer : st.cue);
     R.row = atStart ? C.rows[slot.row] : rowFor(st.name, slot.row);
@@ -443,7 +453,7 @@
     R.see = atStart ? slot.see : st.see;
     R.tool = eqOf(pid, slot.ladder, n);
     /* dumbbells show the picked pounds; wrist weights show no pounds */
-    R.weightLb = ((S.day === 'A' || S.day === 'C') && R.tool === 'dumbbell') ? wtOf(pid) : null;
+    R.weightLb = (R.tool === 'dumbbell') ? wtOf(pid) : null;
     R.using = R.tool === 'body' ? null : 'Using: ' + TOOLBY[R.tool].name + (R.weightLb ? ' \u00b7 ' + R.weightLb + ' lb' : '');
     if (st.need) R.using = 'Needs: a looped resistance band';
     var dz = doitOf(R.show);
@@ -451,7 +461,11 @@
     if (R.tool === 'bands' && slot.ladder === 'row') { R.show += ' ' + C.equipment.bandRow; R.doit += ' ' + C.equipment.bandRow; }
     if (R.tool === 'bands' && slot.ladder === 'bicep') { R.show += ' ' + C.equipment.bandCurl; R.doit += ' ' + C.equipment.bandCurl; }
     R.startShow = R.startLine || R.show;
-    if (cfg.kind === 'reps') R.amount = N.repsMin + '–' + N.repsMax + (R.side ? '/side' : '');
+    if (cfg.kind === 'timed') {
+      R.secs = timedOf(pid, slot.ladder, cfg);
+      R.amount = R.secs + ' sec' + (cfg.sides === 'legs' ? '/side' : (cfg.sides === 'hands' ? '/hand' : (cfg.sides === 'weights' ? '/side' : '')));
+    }
+    else if (cfg.kind === 'reps') R.amount = N.repsMin + '–' + N.repsMax + ((R.side || R.alt) ? '/side' : '');
     else if (cfg.kind === 'plank') R.amount = plankOf(pid) + ' sec';
     else if (cfg.kind === 'taps') R.amount = N.repsMin + '–' + N.repsMax + '/side';
     else R.amount = cfg.sec + '-sec holds: ' + holdPattern(holdPatOf(pid, slot.ladder), maxSetsFor(pid)) + (cfg.sides === 'legs' ? ' on each leg' : (cfg.sides === 'none' ? '' : ' per side'));
@@ -463,7 +477,7 @@
     } else R.easier = null;
     return R;
   }
-  function repsLabel(R) { return R.reps ? 'Reps: ' + R.reps + (R.side || R.kind === 'taps' ? ' per side' : '') : null; }
+  function repsLabel(R) { return R.reps ? 'Reps: ' + R.reps + (R.side || R.alt || R.kind === 'taps' ? ' per side' : '') : null; }
 
   function buildDay(walk) {
     var p = [{ t: 'warmup' }, { t: 'practice' }];
@@ -477,6 +491,7 @@
     p.push({ t: 'finish', msg: curDay().title.split(':')[0] + ' complete', voice: true });
     return p;
   }
+  function secNameOf(grp) { return grp === 'hip' ? 'Hip Flexibility' : (grp === 'mobility' ? 'Mobility Routine' : 'Cool-down'); }
   function addStretches(p, grp) {
     var L = grp === 'hip' ? C.hip : C.stretches, r;
     for (r = 1; r <= S.rounds; r++) {
@@ -593,18 +608,30 @@
   }
   function mkTrack(pid, m, set) {
     var R = resolve(m, pid), c = R.cfg, ph = [];
-    function rep(label, n) { var seq = scaleSeq(c.seq), rs = seqSum(seq); return { k: 'reps', n: n, repSec: rs, dur: n * rs, label: label, done: true, seq: seq, words: c.words || '' }; }
+    function rep(label, n, alt) { var seq = scaleSeq(c.seq), rs = seqSum(seq); return { k: 'reps', n: alt ? n * 2 : n, perSide: alt ? n : 0, repSec: rs, dur: (alt ? n * 2 : n) * rs, label: label, done: true, seq: seq, words: c.words || '' }; }
+    function tph(label, strip) { return { k: 'hold', dur: R.secs, beep: true, label: label, strip: strip, cls: 'hold', say: (c.label === 'Hold') ? CUE.hold : null }; }
     function taps(n) { var seq = scaleSeq([['TAP', N.tapSec]]), rs = seqSum(seq); return { k: 'reps', n: n, repSec: rs, dur: n * rs, label: '', done: true, seq: seq, unit: 'Tap' }; }
-    if (c.kind === 'plank') ph.push({ k: 'hold', dur: plankOf(pid), beep: true, label: 'Hold' });
+    if (c.kind === 'timed') {
+      if (c.sides === 'legs') ph.push(tph('Leg 1', 'HOLD'), switchPh(CUE.legs, 'Switch legs'), tph('Leg 2', 'HOLD'));
+      else if (c.sides === 'hands') ph.push(tph('Hand 1', 'CARRY'), switchPh(CUEBY['switch-hands'], 'Switch hands'), tph('Hand 2', 'CARRY'));
+      else if (c.sides === 'weights') ph.push(tph('Carry 1', 'CARRY'), switchPh(CUEBY['swap-weights'], 'Swap the weights'), tph('Carry 2', 'CARRY'));
+      else ph.push(tph(c.label, c.label === 'Hold' ? 'HOLD' : 'CARRY'));
+    }
+    else if (c.kind === 'plank') ph.push({ k: 'hold', dur: plankOf(pid), beep: true, label: 'Hold' });
     else if (c.kind === 'taps') ph.push(taps(R.reps * 2));
     else if (c.kind === 'holds') ph = holdPhases(pid, R, set);
     else if (c.side) ph.push(rep('Side 1', R.reps), switchPh(CUE.sides, 'Switch sides'), rep('Side 2', R.reps));
-    else ph.push(rep('', R.reps));
+    else ph.push(rep('', R.reps, R.alt));
     return { pid: pid, ph: ph, pi: 0, el: 0, fin: false, repIdx: -1, upSaid: false, downSaid: false, R: R };
   }
   function mkStretchTrack(st) {
     var ph = [];
-    if (st.kind === 'once') ph.push({ k: 'hold', dur: N.hold, beep: true, label: 'Hold' });
+    if (st.mob) {
+      var seq = scaleSeq([['REP', C.mobility.repSec]]), rs = seqSum(seq), mr = C.mobility.reps;
+      ph.push({ k: 'reps', n: mr, repSec: rs, dur: mr * rs, label: 'Side 1', done: true, seq: null });
+      ph.push({ k: 'pause', dur: breakSec(), beep: true, label: 'Switch sides', strip: 'SWITCH', cls: 'wswitch', say: CUE.sides });
+      ph.push({ k: 'reps', n: mr, repSec: rs, dur: mr * rs, label: 'Side 2', done: true, seq: null });
+    } else if (st.kind === 'once') ph.push({ k: 'hold', dur: N.hold, beep: true, label: 'Hold' });
     else ph.push({ k: 'hold', dur: N.hold, beep: true, label: 'Side 1' }, { k: 'pause', dur: breakSec(), beep: true, label: 'Switch sides', say: CUE.sides }, { k: 'hold', dur: N.hold, beep: true, label: 'Side 2' });
     return { pid: null, ph: ph, pi: 0, el: 0, fin: false, repIdx: -1, upSaid: false, downSaid: false };
   }
@@ -687,7 +714,8 @@
     var p = t.ph[t.pi], frac;
     if (p.k === 'reps') {
       var ri = Math.max(0, Math.min(Math.floor(t.el / p.repSec), p.n - 1));
-      var repTxt = (p.unit || 'Rep') + ' ' + (ri + 1) + ' of ' + p.n;
+      var shown = p.perSide ? Math.floor(ri / 2) + 1 : ri + 1, total = p.perSide || p.n;
+      var repTxt = (p.unit || 'Rep') + ' ' + shown + ' of ' + total + (p.perSide ? ' per side' : '');
       var lab = p.label ? p.label + ' · ' : '';
       var inRep = t.el - ri * p.repSec;
       if (p.seq) {
@@ -700,7 +728,7 @@
         c.strip.textContent = shownWord + ' \u00b7 ' + Math.max(1, Math.ceil(left - 0.001)) + ' sec';
         c.strip.className = 'strip ' + word.toLowerCase();
       } else { clearStrip(c); }
-      c.big.textContent = (ri + 1) + ' / ' + p.n;
+      c.big.textContent = shown + ' / ' + total;
       c.st.textContent = lab + repTxt;
       frac = (t.el - ri * p.repSec) / p.repSec;
     } else {
@@ -932,12 +960,12 @@
       if (wr) Voice.say([CUEBY['wrist-off']], {});
       Voice.say([CUEBY['walk-go']], {});
     } else {
-      var hip = s.grp === 'hip', secName = hip ? 'Hip Flexibility' : 'Cool-down';
+      var hip = s.grp === 'hip', mob = s.grp === 'mobility', secName = secNameOf(s.grp);
       ui = scaffold('cool', secName, 'Stretch ' + (s.k + 1) + ' of ' + s.total + ((s.rounds > 1 && !s.single) ? ' · Round ' + s.round + ' of ' + s.rounds : ''));
       s.listen = (s.round === 1);
       var c2 = makeCard({ who: namedList().map(shownName).join(' & '), mv: s.st.name, amt: s.st.targets, startLine: s.st.startLine, howText: s.st.how });
       s.cardsList.push({ card: c2, on: true });
-      if (!s.single && s.k === 0 && s.round === 1) Voice.say([CUEBY[hip ? 'section-hip' : 'section-cooldown']], { blocking: s.listen });
+      if ((!s.single || mob) && s.k === 0 && s.round === 1) Voice.say([CUEBY[mob ? 'section-mobility' : (hip ? 'section-hip' : 'section-cooldown')]], { blocking: s.listen });
       if (!s.single && s.k === 0 && s.round === 2) Voice.say([CUEBY['round-2']], { blocking: s.listen });
       if (s.round === 1) {
         if (S.talk) Voice.say([s.st.cues.say], { blocking: true });
@@ -1032,7 +1060,7 @@
 
   /* ---------- step: a stretch (cool-down or Hip Flexibility) ---------- */
   stepEnter.stretch = function (s) {
-    var ui = scaffold('cool', s.grp === 'hip' ? 'Hip Flexibility' : 'Cool-down', 'Stretch ' + (s.k + 1) + ' of ' + s.total + ((s.rounds > 1 && !s.single) ? ' · Round ' + s.round + ' of ' + s.rounds : ''));
+    var ui = scaffold('cool', secNameOf(s.grp), (s.grp === 'mobility' ? 'Move ' : 'Stretch ') + (s.k + 1) + ' of ' + s.total + ((s.rounds > 1 && !s.single) ? ' · Round ' + s.round + ' of ' + s.rounds : ''));
     var t = mkStretchTrack(s.st);
     s.age = 0; s.frozen = 0; s.tracks = [t]; s.activeCount = namedList().length;
     var card = makeCard({ who: namedList().map(shownName).join(' & '), mv: s.st.name, amt: s.st.targets, howText: s.st.how, howOpen: true });
@@ -1047,7 +1075,7 @@
   stepTick.stretch = stepTick.move;
 
   /* ---------- step: walk, treadmill, VR combat or circuit timer ---------- */
-  var KINDNAME = { walk: 'Walk', tread: 'Treadmill', vr: 'VR combat', circuit: 'No-Treadmill Circuit' };
+  var KINDNAME = { walk: 'Walk', tread: 'Treadmill', vr: 'VR combat', circuit: 'No-Treadmill Circuit', speed: 'Speed Intervals' };
   function perText(s) {
     if (!s.per) return s.mins + ' min';
     var vals = s.pids.map(function (p) { return s.per[p]; });
@@ -1068,16 +1096,28 @@
     parts.push(CUEBY.go);
     Voice.say(parts, { urgent: true });
   }
+  /* Speed Intervals: the pattern for the plan week, repeated; leftover time at the fill speed */
+  function speedSegs(totalSec, week) {
+    var sp = C.cardio.speed, g = Math.min(3, Math.floor((week - 1) / C.plan.bracket)), pat = sp.phases[g], cyc = 0, segs = [], t = 0;
+    pat.forEach(function (q) { cyc += q[1]; });
+    while (t + cyc <= totalSec) { pat.forEach(function (q) { segs.push({ w: q[0], sec: q[1] }); }); t += cyc; }
+    if (t < totalSec) segs.push({ w: sp.fill[g], sec: totalSec - t });
+    return segs;
+  }
+  var SPEEDCUE = { moderate: 'speed-moderate', brisk: 'speed-brisk', easy: 'speed-easy', fast: 'speed-fast' };
+  var SPEEDCLS = { moderate: 'hold', brisk: 'up', easy: 'pause', fast: 'up' };
   stepEnter.timer = function (s) {
     var label = KINDNAME[s.kind], isCirc = s.kind === 'circuit';
     s.pids = s.pids || namedList();
     var ui = scaffold(s.kind === 'walk' ? 'warm' : 'work', s.kind === 'walk' ? 'Walk' : 'Cardio', label + ' · ' + perText(s));
     ui.noPlus = true; ui.plus.disabled = true;
     s.total = s.mins * 60; s.el = 0; s.age = 0; s.fin = {};
+    if (s.kind === 'speed') { s.segs = speedSegs(s.total, planWeek()); s.si = -1; }
     ui.phase.textContent = 'Go';
     if (!isCirc) {
       s.card = makeCard({ who: s.pids.map(shownName).join(' & '), mv: label, amt: perText(s), rep: true, startLine: (s.kind !== 'vr' && wristNow()) ? CUEBY['wrist-off'].text : null });
       if (s.kind === 'walk') Voice.say([CUEBY['walk-start']], { urgent: true });
+      else if (s.kind === 'speed') Voice.say([CUEBY['speed-start']], { urgent: true });
       else Voice.say([CUEBY.start], { urgent: true, nocap: true });
     } else {
       s.cards = {};
@@ -1132,6 +1172,18 @@
       if (s.pel >= s.opts.jog) { s.mi++; s.phase = 'move'; s.pel = 0; circuitBegin(s); }
     }
   }
+  function speedTick(s, before, card, left) {
+    var acc = 0, i = 0, seg, segEnd, segStart;
+    while (i < s.segs.length - 1 && s.el >= acc + s.segs[i].sec) { acc += s.segs[i].sec; i++; }
+    seg = s.segs[i]; segStart = acc; segEnd = acc + seg.sec;
+    if (i !== s.si) { s.si = i; Voice.say([CUEBY[SPEEDCUE[seg.w]]], { urgent: true, nocap: true }); }
+    var nm = C.cardio.speed.names[seg.w], segLeft = Math.max(0, segEnd - s.el);
+    beepCross(Math.max(0, segEnd - before), segLeft);
+    card.big.textContent = fmtClock(segLeft);
+    card.barFill.style.width = Math.min(1, (s.el - segStart) / seg.sec) * 100 + '%';
+    card.st.textContent = nm + ' \u00b7 ' + fmtClock(left) + ' left';
+    card.strip.textContent = nm.toUpperCase(); card.strip.className = 'strip ' + SPEEDCLS[seg.w];
+  }
   stepTick.timer = function (s, dt) {
     s.age += dt;
     var before = s.el, card = s.card;
@@ -1144,11 +1196,12 @@
       if (pm < s.total && !s.fin[pid] && s.el >= pm) { s.fin[pid] = true; Voice.say([{ text: sayName(pid) + ', your cardio is done.' }], { urgent: true }); }
     });
     if (s.kind !== 'circuit') {
-      beepCross(s.total - before, left);
+      if (s.kind !== 'speed') beepCross(s.total - before, left);
       card.big.textContent = fmtClock(left);
       card.barFill.style.width = Math.min(1, s.el / s.total) * 100 + '%';
       card.st.textContent = s.kind === 'walk' ? 'Keep walking' : KINDNAME[s.kind];
-      card.strip.textContent = s.kind === 'walk' ? 'WALK' : (s.kind === 'vr' ? 'VR COMBAT' : 'TREADMILL'); card.strip.className = 'strip hold';
+      card.strip.textContent = s.kind === 'walk' ? 'WALK' : (s.kind === 'vr' ? 'VR COMBAT' : (s.kind === 'speed' ? '' : 'TREADMILL')); card.strip.className = 'strip hold';
+      if (s.kind === 'speed') speedTick(s, before, card, left);
     } else circuitTick(s, dt, left);
     if (s.el >= s.total) {
       G.finishSay = true;
@@ -1351,7 +1404,7 @@
   function renderPre(next) {
     appEl.textContent = '';
     var kids = [h('h1', {}, 'Before you start'), h('p', { class: 'sub' }, 'Choose these now. They stay the same for the whole workout.')];
-    var pids = namedList(), withWeight = (S.day === 'A' || S.day === 'C');
+    var pids = namedList(), withWeight = true;
     /* the weight starts on today's weights each time (his 10 lb, hers 5 lb); any weight in the range can be picked for this workout */
     if (withWeight) pids.forEach(function (pid) { setWtOf(pid, N.weightDefault[pid]); });
     pids.forEach(function (pid) {
@@ -1397,6 +1450,15 @@
   function startHip() {
     var p = [];
     addStretches(p, 'hip'); p.push({ t: 'finish', msg: 'Done' });
+    startPlan(p, 'single');
+  }
+  function startMobility() {
+    var p = [], L = C.mobility.moves;
+    L.forEach(function (st, k) {
+      p.push({ t: 'ready', what: 'stretch', st: st, k: k, total: L.length, round: 1, rounds: 1, grp: 'mobility' });
+      p.push({ t: 'stretch', st: st, k: k, total: L.length, round: 1, rounds: 1, grp: 'mobility' });
+    });
+    p.push({ t: 'finish', msg: 'Done' });
     startPlan(p, 'single');
   }
   function startSingle(kind, a) {
@@ -1580,6 +1642,7 @@
       var pick = null, pick2 = null;
       if (R.kind === 'reps') pick = stepperOf('Reps:', function () { return repsOf(pid, slot.ladder); }, function (v) { setRepsOf(pid, slot.ladder, v); }, String, label + ' reps');
       else if (R.kind === 'taps') pick = stepperOf('Reps per side:', function () { return repsOf(pid, slot.ladder); }, function (v) { setRepsOf(pid, slot.ladder, v); }, String, label + ' reps');
+      else if (R.kind === 'timed') pick = stepperOf((R.cfg.sides === 'legs' ? 'Seconds per leg:' : (R.cfg.sides ? 'Seconds per hand or side:' : 'Seconds:')), function () { return timedOf(pid, slot.ladder, R.cfg); }, function (v) { setTimedOf(pid, slot.ladder, R.cfg, v); renderRows(); }, function (v) { return v + ' sec'; }, label + ' seconds', R.cfg.step);
       else if (R.kind === 'plank') pick = stepperOf('Plank:', function () { return plankOf(pid); }, function (v) { setPlankOf(pid, v); }, function (v) { return v + ' sec'; }, label + ' plank seconds', N.plankStep);
       else pick = stepperOf('Holds:', function () { return holdPatOf(pid, slot.ladder); }, function (v) { setHoldPatOf(pid, slot.ladder, v); renderRows(); }, function (v) { return N.holdPatterns[v].join('-'); }, label + ' holds pattern');
       wrap.appendChild(h('div', { class: 'ctlrow' }, line, pick, pick2));
@@ -1730,6 +1793,24 @@
       kids.push(h('label', { class: 'sub' }, who.length ? shownName(pid) + ': minutes' : 'Minutes'));
       kids.push(segOf([{ t: 'Rest', v: 0 }].concat(cc.mins.map(function (v) { return { t: v + ' min', v: v }; })), function () { return picks[pid]; }, function (v) { picks[pid] = v; cmsg.hidden = true; }, 'wrap'));
     });
+    var mob = C.mobility, sp = cc.speed, isTue = (wd === 2);
+    kids.push(h('h2', {}, mob.title));
+    kids.push(h('p', { class: 'sub' }, mob.blurb));
+    kids.push(h('p', { class: 'sub' }, mob.text));
+    kids.push(h('ul', { class: 'sub circbul' }, mob.moves.map(function (m) { return h('li', {}, m.name + ': ' + m.how); })));
+    kids.push(h('button', { class: 'btn start', type: 'button', onclick: startMobility }, 'Start ' + mob.title));
+    if (isTue) {
+      kids.push(h('h2', {}, sp.title));
+      kids.push(h('p', { class: 'sub' }, sp.blurb));
+      kids.push(h('p', { class: 'sub' }, sp.text));
+      kids.push(h('ul', { class: 'sub circbul' }, sp.patterns.map(function (q) { return h('li', {}, 'Weeks ' + q.weeks + ': ' + q.text); })));
+      kids.push(h('p', { class: 'sub' }, sp.quick));
+      kids.push(h('button', { class: 'btn start', type: 'button', onclick: function () { go('speed'); } }, 'Start ' + sp.title));
+      kids.push(h('button', { class: 'btn alt start', type: 'button', onclick: renderHome }, 'Back'));
+      appEl.textContent = '';
+      appEl.appendChild(h('div', { class: 'screen' }, kids));
+      return;
+    }
     kids.push(h('h2', {}, circ.title));
     kids.push(h('p', { class: 'sub' }, circ.intro[1]));
     kids.push(h('ul', { class: 'sub circbul' }, circ.bullets.map(function (b) { return h('li', {}, b); })));
@@ -1895,7 +1976,7 @@
     curMoves().forEach(function (m) {
       namedList().forEach(function (pid) {
         var R = resolve(m, pid); if (!R) return;
-        var amt = R.reps ? R.reps + ' reps' + ((R.side || R.kind === 'taps') ? ' per side' : '') : R.amount;
+        var amt = R.reps ? R.reps + ' reps' + ((R.side || R.alt || R.kind === 'taps') ? ' per side' : '') : R.amount;
         out.push([pid === 'her' ? 'Her' : 'His', R.name, amt, usedText(R)]);
       });
     });
@@ -1924,7 +2005,7 @@
       store.set('hist', l.slice(0, 90));
     } catch (e2) { /* ignore */ }
   }
-  var KIND = { walk: 'Walk', tread: 'Treadmill', circuit: 'No-Treadmill Circuit', vr: 'VR combat' };
+  var KIND = { walk: 'Walk', tread: 'Treadmill', circuit: 'No-Treadmill Circuit', vr: 'VR combat', speed: 'Speed Intervals' };
   function recordTimer(s) {
     try {
       var l = histList(); l.unshift({ d: new Date().toISOString(), t: s.kind, min: s.mins }); store.set('hist', l.slice(0, 90));
@@ -1996,8 +2077,8 @@
     var kids = [h('h1', {}, 'When to Move Up or Down'), h('p', { class: 'sub' }, M.intro)];
     M.lines.forEach(function (l) {
       if (l.t) kids.push(h('p', { class: 'sub' }, l.t));
-      else if (both) { kids.push(h('p', { class: 'sub' }, 'His: ' + l.his)); kids.push(h('p', { class: 'sub' }, 'Hers: ' + l.her)); }
-      else kids.push(h('p', { class: 'sub' }, l[only]));
+      else if (both) { if (l.his) kids.push(h('p', { class: 'sub' }, 'His: ' + l.his)); if (l.her) kids.push(h('p', { class: 'sub' }, 'Hers: ' + l.her)); }
+      else if (l[only]) kids.push(h('p', { class: 'sub' }, l[only]));
     });
     kids.push(h('button', { class: 'btn start', type: 'button', onclick: renderHome }, 'Back'));
     appEl.appendChild(h('div', { class: 'screen' }, kids));
@@ -2111,6 +2192,6 @@
   }
 
   /* ---------- go ---------- */
-  if (TEST) window.__app = { mkTrack: mkTrack, mkStretchTrack: mkStretchTrack, curMoves: curMoves, S: S, G: G, Voice: Voice, Snd: Snd, N: N, C: C, startDay: startDay, resolve: resolve, histLine: histLine, togglePause: togglePause, startSingle: startSingle, startTimer: startTimer, startCardio: startCardio, startHip: startHip, repeatStep: repeatStep, planWeek: planWeek, bracket: bracket, histList: histList, renderHome: renderHome, renderSettings: renderSettings, renderProgress: renderProgress, renderWeek: renderWeek, renderMoveUp: renderMoveUp, renderBackup: renderBackup, backupData: backupData, renderPre: renderPre, progressDue: progressDue, eqOf: eqOf, setEq: setEq, wristNow: wristNow, doResume: doResume, getResume: getResume, renderCardio: renderCardio, isRestDay: isRestDay, holdPatOf: holdPatOf, wtOf: wtOf, setWtOf: setWtOf, advance: advance, store: store, windowLeft: windowLeft, cyclePace: cyclePace, cardioDefault: cardioDefault, walkDefault: walkDefault, buildDay: buildDay };
+  if (TEST) window.__app = { mkTrack: mkTrack, mkStretchTrack: mkStretchTrack, curMoves: curMoves, S: S, G: G, Voice: Voice, Snd: Snd, N: N, C: C, startDay: startDay, resolve: resolve, histLine: histLine, togglePause: togglePause, startSingle: startSingle, startTimer: startTimer, startCardio: startCardio, startHip: startHip, repeatStep: repeatStep, planWeek: planWeek, bracket: bracket, histList: histList, renderHome: renderHome, renderSettings: renderSettings, renderProgress: renderProgress, renderWeek: renderWeek, renderMoveUp: renderMoveUp, renderBackup: renderBackup, backupData: backupData, renderPre: renderPre, progressDue: progressDue, eqOf: eqOf, setEq: setEq, wristNow: wristNow, doResume: doResume, getResume: getResume, renderCardio: renderCardio, isRestDay: isRestDay, holdPatOf: holdPatOf, wtOf: wtOf, setWtOf: setWtOf, advance: advance, store: store, windowLeft: windowLeft, cyclePace: cyclePace, cardioDefault: cardioDefault, walkDefault: walkDefault, buildDay: buildDay, startMobility: startMobility, speedSegs: speedSegs, timedOf: timedOf, setTimedOf: setTimedOf };
   if (store.get('safety_ok', false)) renderHome(); else renderSafety();
 })();

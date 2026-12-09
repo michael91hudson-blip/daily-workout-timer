@@ -1,10 +1,10 @@
-/* All words and numbers for the app. Text copied from the workout documents (Dec 7, 2026 – Jan 3, 2027, saved Dec 4); the documents win if they differ. */
+/* All words and numbers for the app. Text copied from the workout documents (Dec 7, 2026 – Jan 3, 2027, saved Dec 8); the documents win if they differ. */
 window.CONTENT = {
  "days": [
   {
    "key": "A",
    "title": "Day A: Upper Body",
-   "subtitle": "Works chest, shoulders, arms, upper back, abs, and lower back.",
+   "subtitle": "Works chest, shoulders, arms, upper back, abs, and grip.",
    "box": [
     "Workout: Do the moves in order, top to bottom. Each number lines up with the same number in her workout, so you can do them at the same time.",
     "Sets: start at 2. Choose 2, 3 or 4 before you start, going up as When to Move Up or Down says. Rest: 1–2 min between sets.",
@@ -14,7 +14,7 @@ window.CONTENT = {
     "Breathing: breathe steadily through every move and never hold your breath. Where a move gives its own breathing cue, follow it.",
     "Weights: you each use your own. Choose your weight before you start. Her: 2 to 5 lb. His: 10 to 20 lb per hand. Keep one weight for the whole workout. Today: his dumbbells are 10 lb and hers are 5 lb. If 5 lb is too heavy for 8 good reps on a move, she uses the 2 lb wrist weights for that move.",
     "Tool: before you start, choose dumbbells or bands for Single-Arm Rows and Biceps Curls, the moves that have a band version. Every other move stays as listed. Choose bands only once you own them.",
-    "10-second holds: Curl-Ups, Side Planks, and Bird Dogs use 10-second holds: 5 in set 1, 3 in set 2, 1 in set 3, and 1 in set 4. Stop at the number of sets you chose. Rest about 3 seconds between holds.",
+    "10-second holds: Side Planks use 10-second holds: 5 in set 1, 3 in set 2, 1 in set 3, and 1 in set 4. Stop at the number of sets you chose. Rest about 3 seconds between holds.",
     "Timing: take about 10 seconds to get into position before each move. When you finish all your reps or holds on one side, take about 10 seconds to switch sides. Moves that switch sides on every rep need no switch time.",
     "Common mistakes and how to fix them are in What You Should Feel."
    ],
@@ -27,7 +27,6 @@ window.CONTENT = {
     "Breathing: breathe steadily through every move and never hold your breath. Where a move gives its own breathing cue, follow it.",
     "Weights: you each use your own. Choose your weight before you start. Her: 2 to 5 lb. His: 10 to 20 lb per hand. Keep one weight for the whole workout. Today: his dumbbells are 10 lb and hers are 5 lb. If 5 lb is too heavy for 8 good reps on a move, she uses the 2 lb wrist weights for that move.",
     "Tool: before you start, choose dumbbells or bands for Single-Arm Rows and Biceps Curls, the moves that have a band version. Every other move stays as listed. Choose bands only once you own them.",
-    "10-second holds: Curl-Ups and Bird Dogs use 10-second holds. Start with 3 in set 1, 2 in set 2, and 1 in sets 3 and 4. Stop at the number of sets you chose. When that feels steady, move to 4, 3, 2, 1, then to 5, 3, 1, 1. Rest about 3 seconds between holds.",
     "Timing: take about 10 seconds to get into position before each move. When you finish all your reps or holds on one side, take about 10 seconds to switch sides. Moves that switch sides on every rep need no switch time.",
     "Common mistakes and how to fix them are in What You Should Feel."
    ],
@@ -264,49 +263,46 @@ window.CONTENT = {
     {
      "n": 6,
      "her": {
-      "ladder": "scap",
-      "name": "Wall Scapular Pushups",
-      "amount": "8–15",
-      "show": "Set up: stand facing the wall with your hands on it at shoulder height and your arms straight. First move: in (your chest sinks toward the wall). Do it: 1. Without bending your elbows, let your chest sink a little toward the wall as your shoulder blades squeeze together. 2. Push the wall away so your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move.",
+      "ladder": "farmer",
+      "name": "Farmer's Carry",
+      "amount": "20 sec",
+      "show": "Works with: dumbbells, one in each hand. Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging.",
       "see": null,
       "how": {
-       "id": "how-scap-1",
-       "text": "Set up: stand facing the wall with your hands on it at shoulder height and your arms straight. First move: in (your chest sinks toward the wall). Do it: 1. Without bending your elbows, let your chest sink a little toward the wall as your shoulder blades squeeze together. 2. Push the wall away so your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move."
+       "id": "how-farmer-2",
+       "text": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging."
       },
-      "easier": null,
-      "easierSteps": [],
-      "row": "Wall Scapular Pushups",
-      "start": 1,
-      "startLine": "Set up: stand facing the wall with your hands on it at shoulder height and your arms straight. First move: in (your chest sinks toward the wall).",
-      "first": {
-       "id": "first-in-your-chest-sinks-toward-the-wall",
-       "text": "First move: in (your chest sinks toward the wall)."
-      }
-     },
-     "his": {
-      "ladder": "scap",
-      "name": "Scapular Pushups",
-      "amount": "8–15",
-      "show": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move.",
-      "see": null,
-      "how": {
-       "id": "how-scap-3",
-       "text": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move."
-      },
-      "easier": "From your knees",
+      "easier": "Farmer's Hold",
       "easierSteps": [
        {
-        "ladder": "scap",
-        "n": 2
+        "ladder": "farmer",
+        "n": 1
        }
       ],
-      "row": "Scapular Pushups",
-      "start": 3,
-      "startLine": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks).",
-      "first": {
-       "id": "first-down-your-chest-sinks",
-       "text": "First move: down (your chest sinks)."
-      }
+      "row": "Farmer's Carry",
+      "start": 2,
+      "startLine": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back."
+     },
+     "his": {
+      "ladder": "farmer",
+      "name": "Farmer's Carry",
+      "amount": "20 sec",
+      "show": "Works with: dumbbells, one in each hand. Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging.",
+      "see": null,
+      "how": {
+       "id": "how-farmer-2",
+       "text": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging."
+      },
+      "easier": "Farmer's Hold",
+      "easierSteps": [
+       {
+        "ladder": "farmer",
+        "n": 1
+       }
+      ],
+      "row": "Farmer's Carry",
+      "start": 2,
+      "startLine": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back."
      }
     },
     {
@@ -355,36 +351,44 @@ window.CONTENT = {
     {
      "n": 8,
      "her": {
-      "ladder": "curl",
-      "name": "Curl-Ups",
-      "amount": "10-sec holds: 3, 2, 1 on each leg",
-      "show": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch. Do it: 1. Breathe out and lift your head, shoulders, and chest off the floor together, just enough to feel your abs work. 2. Hold, then lower slowly. 3. When all your holds are done, switch which knee is bent and do them again. One rep is: one 10-second hold. Keep: lower back still. Don't tuck your chin or tilt your head back.",
-      "see": "health.harvard.edu/staying-healthy/three-moves-for-better-spine-health",
+      "ladder": "crunch",
+      "name": "Crunch",
+      "amount": "8–15",
+      "show": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up. Do it: 1. Breathe out, brace your belly, and tuck your chin slightly. 2. Curl up by drawing your ribs toward your pelvis until your upper back lifts off the floor. Hold briefly. 3. Breathe in and slowly uncurl. One rep is: up and back down once. Keep: feet, tailbone and lower back on the floor. Move slowly, don't pull on your head, and don't let your hip flexors do the lifting.",
+      "see": null,
       "how": {
-       "id": "daya-m8-her-how",
-       "text": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch. Do it: 1. Breathe out and lift your head, shoulders, and chest off the floor together, just enough to feel your abs work. 2. Hold, then lower slowly. 3. When all your holds are done, switch which knee is bent and do them again. One rep is: one 10-second hold. Keep: lower back still. Don't tuck your chin or tilt your head back."
+       "id": "how-crunch-1",
+       "text": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up. Do it: 1. Breathe out, brace your belly, and tuck your chin slightly. 2. Curl up by drawing your ribs toward your pelvis until your upper back lifts off the floor. Hold briefly. 3. Breathe in and slowly uncurl. One rep is: up and back down once. Keep: feet, tailbone and lower back on the floor. Move slowly, don't pull on your head, and don't let your hip flexors do the lifting."
       },
       "easier": null,
       "easierSteps": [],
-      "row": "Curl-Ups",
+      "row": "Crunch",
       "start": 1,
-      "startLine": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch."
+      "startLine": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up.",
+      "first": {
+       "id": "first-up",
+       "text": "First move: up."
+      }
      },
      "his": {
-      "ladder": "curl",
-      "name": "Curl-Ups",
-      "amount": "10-sec holds: 5, 3, 1 on each leg",
-      "show": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch. Do it: 1. Breathe out and lift your head, shoulders, and chest off the floor together, just enough to feel your abs work. 2. Hold, then lower slowly. 3. When all your holds are done, switch which knee is bent and do them again. One rep is: one 10-second hold. Keep: lower back still. Don't tuck your chin or tilt your head back.",
-      "see": "health.harvard.edu/staying-healthy/three-moves-for-better-spine-health",
+      "ladder": "crunch",
+      "name": "Crunch",
+      "amount": "8–15",
+      "show": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up. Do it: 1. Breathe out, brace your belly, and tuck your chin slightly. 2. Curl up by drawing your ribs toward your pelvis until your upper back lifts off the floor. Hold briefly. 3. Breathe in and slowly uncurl. One rep is: up and back down once. Keep: feet, tailbone and lower back on the floor. Move slowly, don't pull on your head, and don't let your hip flexors do the lifting.",
+      "see": null,
       "how": {
-       "id": "daya-m8-her-how",
-       "text": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch. Do it: 1. Breathe out and lift your head, shoulders, and chest off the floor together, just enough to feel your abs work. 2. Hold, then lower slowly. 3. When all your holds are done, switch which knee is bent and do them again. One rep is: one 10-second hold. Keep: lower back still. Don't tuck your chin or tilt your head back."
+       "id": "how-crunch-1",
+       "text": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up. Do it: 1. Breathe out, brace your belly, and tuck your chin slightly. 2. Curl up by drawing your ribs toward your pelvis until your upper back lifts off the floor. Hold briefly. 3. Breathe in and slowly uncurl. One rep is: up and back down once. Keep: feet, tailbone and lower back on the floor. Move slowly, don't pull on your head, and don't let your hip flexors do the lifting."
       },
       "easier": null,
       "easierSteps": [],
-      "row": "Curl-Ups",
+      "row": "Crunch",
       "start": 1,
-      "startLine": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch."
+      "startLine": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up.",
+      "first": {
+       "id": "first-up",
+       "text": "First move: up."
+      }
      }
     },
     {
@@ -429,46 +433,49 @@ window.CONTENT = {
     {
      "n": 10,
      "her": {
-      "ladder": "bird",
-      "name": "Bird Dog",
-      "amount": "10-sec holds: 3, 2, 1 per side",
-      "show": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat. Do it: 1. Reach one arm forward and the opposite leg straight back until both are level with the floor. 2. Hold, then return to your hands and knees. 3. Do all your holds on that side, then switch to the other arm and leg. One rep is: one 10-second hold. Keep: hips and shoulders level, eyes on the floor. Raise your arm and leg only as high as you can without your lower back sagging.",
-      "see": "acefitness.org/resources/everyone/exercise-library/14/bird-dog",
+      "ladder": "deadbug",
+      "name": "Toe Taps",
+      "amount": "8–15/side",
+      "show": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower one foot until your toes tap the floor, keeping that knee bent 90°. 2. Breathe in and lift it back to the start. 3. Switch legs with every rep. One rep is: one tap. Count each leg's taps separately. Keep: lower back flat and ribs down. Reach the foot down from the hip without bending the knee more.",
+      "see": null,
       "how": {
-       "id": "how-bird-2",
-       "text": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat. Do it: 1. Reach one arm forward and the opposite leg straight back until both are level with the floor. 2. Hold, then return to your hands and knees. 3. Do all your holds on that side, then switch to the other arm and leg. One rep is: one 10-second hold. Keep: hips and shoulders level, eyes on the floor. Raise your arm and leg only as high as you can without your lower back sagging."
+       "id": "how-deadbug-1",
+       "text": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower one foot until your toes tap the floor, keeping that knee bent 90°. 2. Breathe in and lift it back to the start. 3. Switch legs with every rep. One rep is: one tap. Count each leg's taps separately. Keep: lower back flat and ribs down. Reach the foot down from the hip without bending the knee more."
       },
-      "easier": "Wider base",
-      "easierSteps": [
-       {
-        "ladder": "bird",
-        "n": 1
-       }
-      ],
-      "row": "Bird Dog",
-      "start": 2,
-      "startLine": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat."
+      "easier": null,
+      "easierSteps": [],
+      "row": "Toe Taps",
+      "start": 1,
+      "startLine": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down.",
+      "first": {
+       "id": "first-down",
+       "text": "First move: down."
+      }
      },
      "his": {
-      "ladder": "bird",
-      "name": "Bird Dog",
-      "amount": "10-sec holds: 5, 3, 1 per side",
-      "show": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat. Do it: 1. Reach one arm forward and the opposite leg straight back until both are level with the floor. 2. Hold, then return to your hands and knees. 3. Do all your holds on that side, then switch to the other arm and leg. One rep is: one 10-second hold. Keep: hips and shoulders level, eyes on the floor. Raise your arm and leg only as high as you can without your lower back sagging.",
-      "see": "acefitness.org/resources/everyone/exercise-library/14/bird-dog",
+      "ladder": "deadbug",
+      "name": "Double Toe Taps",
+      "amount": "8–15",
+      "show": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower both feet together until your toes tap the floor, keeping your knees bent 90°. 2. Breathe in and lift both back to the start. One rep is: both feet down and back up once. Keep: lower back flat. If it lifts, lower your feet only part of the way.",
+      "see": null,
       "how": {
-       "id": "how-bird-2",
-       "text": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat. Do it: 1. Reach one arm forward and the opposite leg straight back until both are level with the floor. 2. Hold, then return to your hands and knees. 3. Do all your holds on that side, then switch to the other arm and leg. One rep is: one 10-second hold. Keep: hips and shoulders level, eyes on the floor. Raise your arm and leg only as high as you can without your lower back sagging."
+       "id": "how-deadbug-2",
+       "text": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower both feet together until your toes tap the floor, keeping your knees bent 90°. 2. Breathe in and lift both back to the start. One rep is: both feet down and back up once. Keep: lower back flat. If it lifts, lower your feet only part of the way."
       },
-      "easier": "Wider base",
+      "easier": "Toe Taps",
       "easierSteps": [
        {
-        "ladder": "bird",
+        "ladder": "deadbug",
         "n": 1
        }
       ],
-      "row": "Bird Dog",
+      "row": "Double Toe Taps",
       "start": 2,
-      "startLine": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat."
+      "startLine": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down.",
+      "first": {
+       "id": "first-down",
+       "text": "First move: down."
+      }
      }
     }
    ]
@@ -484,6 +491,7 @@ window.CONTENT = {
     "Effort: end each set when you could still do 2–3 more good reps.",
     "Speed: take about 1 second to lift and about 3 seconds to lower. Where a move says to pause, pause about 1 second.",
     "Breathing: breathe steadily through every move and never hold your breath. Where a move gives its own breathing cue, follow it.",
+    "Weights: the Cross-Body Dumbbell Pickup uses your own dumbbells, her 2 to 5 lb and his 10 to 20 lb per hand.",
     "Timing: take about 10 seconds to get into position before each move. When you finish all your reps or holds on one side, take about 10 seconds to switch sides. Moves that switch sides on every rep need no switch time.",
     "Common mistakes and how to fix them are in What You Should Feel."
    ],
@@ -494,6 +502,7 @@ window.CONTENT = {
     "Effort: end each set when you could still do 2–3 more good reps.",
     "Speed: take about 1 second to lift and about 3 seconds to lower. Where a move says to pause, pause about 1 second.",
     "Breathing: breathe steadily through every move and never hold your breath. Where a move gives its own breathing cue, follow it.",
+    "Weights: the Cross-Body Dumbbell Pickup uses your own dumbbells, her 2 to 5 lb and his 10 to 20 lb per hand.",
     "Timing: take about 10 seconds to get into position before each move. When you finish all your reps or holds on one side, take about 10 seconds to switch sides. Moves that switch sides on every rep need no switch time.",
     "Common mistakes and how to fix them are in What You Should Feel."
    ],
@@ -779,13 +788,56 @@ window.CONTENT = {
       "row": "Heel Off a Step",
       "start": 3
      }
+    },
+    {
+     "n": 7,
+     "her": {
+      "ladder": "xbody",
+      "name": "Cross-Body Dumbbell Pickup",
+      "amount": "8–15/side",
+      "show": "Set up: stand with your feet about hip-width apart and a light dumbbell on the floor outside each foot. Brace your belly. First move: down. Do it: 1. Push your hips back and hinge forward with a flat back and soft knees. 2. Reach your right hand across your body to the dumbbell outside your left foot and pick it up. 3. Stand up, turning your chest toward the dumbbell and keeping it close to your body. 4. In the same motion, set it back down where you picked it up. 5. Repeat with your left hand and the right dumbbell, and alternate sides with every rep. One rep is: one pickup and put-down. Count each side separately. Keep: back flat and the turn coming from your mid-back. Keep the dumbbell close, and don't round or twist your lower back.",
+      "see": null,
+      "how": {
+       "id": "how-xbody-1",
+       "text": "Set up: stand with your feet about hip-width apart and a light dumbbell on the floor outside each foot. Brace your belly. First move: down. Do it: 1. Push your hips back and hinge forward with a flat back and soft knees. 2. Reach your right hand across your body to the dumbbell outside your left foot and pick it up. 3. Stand up, turning your chest toward the dumbbell and keeping it close to your body. 4. In the same motion, set it back down where you picked it up. 5. Repeat with your left hand and the right dumbbell, and alternate sides with every rep. One rep is: one pickup and put-down. Count each side separately. Keep: back flat and the turn coming from your mid-back. Keep the dumbbell close, and don't round or twist your lower back."
+      },
+      "easier": null,
+      "easierSteps": [],
+      "row": "Cross-Body Dumbbell Pickup",
+      "start": 1,
+      "startLine": "Set up: stand with your feet about hip-width apart and a light dumbbell on the floor outside each foot. Brace your belly. First move: down.",
+      "first": {
+       "id": "first-down",
+       "text": "First move: down."
+      }
+     },
+     "his": {
+      "ladder": "xbody",
+      "name": "Cross-Body Dumbbell Pickup",
+      "amount": "8–15/side",
+      "show": "Set up: stand with your feet about hip-width apart and a light dumbbell on the floor outside each foot. Brace your belly. First move: down. Do it: 1. Push your hips back and hinge forward with a flat back and soft knees. 2. Reach your right hand across your body to the dumbbell outside your left foot and pick it up. 3. Stand up, turning your chest toward the dumbbell and keeping it close to your body. 4. In the same motion, set it back down where you picked it up. 5. Repeat with your left hand and the right dumbbell, and alternate sides with every rep. One rep is: one pickup and put-down. Count each side separately. Keep: back flat and the turn coming from your mid-back. Keep the dumbbell close, and don't round or twist your lower back.",
+      "see": null,
+      "how": {
+       "id": "how-xbody-1",
+       "text": "Set up: stand with your feet about hip-width apart and a light dumbbell on the floor outside each foot. Brace your belly. First move: down. Do it: 1. Push your hips back and hinge forward with a flat back and soft knees. 2. Reach your right hand across your body to the dumbbell outside your left foot and pick it up. 3. Stand up, turning your chest toward the dumbbell and keeping it close to your body. 4. In the same motion, set it back down where you picked it up. 5. Repeat with your left hand and the right dumbbell, and alternate sides with every rep. One rep is: one pickup and put-down. Count each side separately. Keep: back flat and the turn coming from your mid-back. Keep the dumbbell close, and don't round or twist your lower back."
+      },
+      "easier": null,
+      "easierSteps": [],
+      "row": "Cross-Body Dumbbell Pickup",
+      "start": 1,
+      "startLine": "Set up: stand with your feet about hip-width apart and a light dumbbell on the floor outside each foot. Brace your belly. First move: down.",
+      "first": {
+       "id": "first-down",
+       "text": "First move: down."
+      }
+     }
     }
    ]
   },
   {
    "key": "C",
    "title": "Day C: Full Body",
-   "subtitle": "Works chest, shoulders, arms, upper back, thighs, glutes, calves, and abs.",
+   "subtitle": "Works chest, shoulders, arms, upper back, thighs, glutes, abs, and balance.",
    "box": [
     "Workout: Do the moves in order, top to bottom. Each number lines up with the same number in her workout, so you can do them at the same time.",
     "Sets: start at 2. Choose 2, 3 or 4 before you start, going up as When to Move Up or Down says. Rest: 1–2 min between sets.",
@@ -808,7 +860,6 @@ window.CONTENT = {
     "Breathing: breathe steadily through every move and never hold your breath. Where a move gives its own breathing cue, follow it.",
     "Weights: you each use your own. Choose your weight before you start. Her: 2 to 5 lb. His: 10 to 20 lb per hand. Keep one weight for the whole workout. Today: his dumbbells are 10 lb and hers are 5 lb. If 5 lb is too heavy for 8 good reps on a move, she uses the 2 lb wrist weights for that move.",
     "Tool: before you start, choose dumbbells or bands for Single-Arm Rows, the move that has a band version. Every other move stays as listed. Choose bands only once you own them.",
-    "10-second holds: Bird Dogs use 10-second holds. Start with 3 in set 1, 2 in set 2, and 1 in sets 3 and 4. Stop at the number of sets you chose. When that feels steady, move to 4, 3, 2, 1, then to 5, 3, 1, 1. Rest about 3 seconds between holds.",
     "Timing: take about 10 seconds to get into position before each move. When you finish all your reps or holds on one side, take about 10 seconds to switch sides. Moves that switch sides on every rep need no switch time.",
     "Common mistakes and how to fix them are in What You Should Feel."
    ],
@@ -1060,94 +1111,84 @@ window.CONTENT = {
     {
      "n": 6,
      "her": {
-      "ladder": "bird",
-      "name": "Bird Dog",
-      "amount": "10-sec holds: 3, 2, 1 per side",
-      "show": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat. Do it: 1. Reach one arm forward and the opposite leg straight back until both are level with the floor. 2. Hold, then return to your hands and knees. 3. Do all your holds on that side, then switch to the other arm and leg. One rep is: one 10-second hold. Keep: hips and shoulders level, eyes on the floor. Raise your arm and leg only as high as you can without your lower back sagging.",
-      "see": "acefitness.org/resources/everyone/exercise-library/14/bird-dog",
-      "how": {
-       "id": "how-bird-2",
-       "text": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat. Do it: 1. Reach one arm forward and the opposite leg straight back until both are level with the floor. 2. Hold, then return to your hands and knees. 3. Do all your holds on that side, then switch to the other arm and leg. One rep is: one 10-second hold. Keep: hips and shoulders level, eyes on the floor. Raise your arm and leg only as high as you can without your lower back sagging."
-      },
-      "easier": "Wider base",
-      "easierSteps": [
-       {
-        "ladder": "bird",
-        "n": 1
-       }
-      ],
-      "row": "Bird Dog",
-      "start": 2,
-      "startLine": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat."
-     },
-     "his": {
-      "ladder": "taps",
-      "name": "Plank Shoulder Taps",
+      "ladder": "deadbug",
+      "name": "Toe Taps",
       "amount": "8–15/side",
-      "show": "Set up: in a plank on your hands and toes, hands under your shoulders, body in a straight line from head to heels. Do it: 1. Lift one hand and touch the opposite shoulder, then put the hand back down. 2. Switch hands with every tap. One rep is: one tap. Count each side's taps separately. Keep: hips still, with no rocking side to side. Go slowly, about 2 seconds a tap.",
+      "show": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower one foot until your toes tap the floor, keeping that knee bent 90°. 2. Breathe in and lift it back to the start. 3. Switch legs with every rep. One rep is: one tap. Count each leg's taps separately. Keep: lower back flat and ribs down. Reach the foot down from the hip without bending the knee more.",
       "see": null,
       "how": {
-       "id": "how-taps-2",
-       "text": "Set up: in a plank on your hands and toes, hands under your shoulders, body in a straight line from head to heels. Do it: 1. Lift one hand and touch the opposite shoulder, then put the hand back down. 2. Switch hands with every tap. One rep is: one tap. Count each side's taps separately. Keep: hips still, with no rocking side to side. Go slowly, about 2 seconds a tap."
+       "id": "how-deadbug-1",
+       "text": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower one foot until your toes tap the floor, keeping that knee bent 90°. 2. Breathe in and lift it back to the start. 3. Switch legs with every rep. One rep is: one tap. Count each leg's taps separately. Keep: lower back flat and ribs down. Reach the foot down from the hip without bending the knee more."
       },
-      "easier": "From your knees",
+      "easier": null,
+      "easierSteps": [],
+      "row": "Toe Taps",
+      "start": 1,
+      "startLine": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down.",
+      "first": {
+       "id": "first-down",
+       "text": "First move: down."
+      }
+     },
+     "his": {
+      "ladder": "deadbug",
+      "name": "Double Toe Taps",
+      "amount": "8–15",
+      "show": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower both feet together until your toes tap the floor, keeping your knees bent 90°. 2. Breathe in and lift both back to the start. One rep is: both feet down and back up once. Keep: lower back flat. If it lifts, lower your feet only part of the way.",
+      "see": null,
+      "how": {
+       "id": "how-deadbug-2",
+       "text": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower both feet together until your toes tap the floor, keeping your knees bent 90°. 2. Breathe in and lift both back to the start. One rep is: both feet down and back up once. Keep: lower back flat. If it lifts, lower your feet only part of the way."
+      },
+      "easier": "Toe Taps",
       "easierSteps": [
        {
-        "ladder": "taps",
+        "ladder": "deadbug",
         "n": 1
        }
       ],
-      "row": "Plank Shoulder Taps",
+      "row": "Double Toe Taps",
       "start": 2,
-      "startLine": "Set up: in a plank on your hands and toes, hands under your shoulders, body in a straight line from head to heels."
+      "startLine": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down.",
+      "first": {
+       "id": "first-down",
+       "text": "First move: down."
+      }
      }
     },
     {
      "n": 7,
      "her": {
-      "ladder": "calf",
-      "name": "Single-Leg Calf Raises",
-      "amount": "8–15/side",
-      "show": "Works with (optional): a dumbbell or kettlebell held in your free hand. Start with the lightest weight that lets you do 8–15 good reps. Set up: stand on one foot, holding the counter for balance. First move: up. Do it: 1. Push through the ball of your foot and lift your heel as high as is comfortable. 2. Pause, then lower your heel with control. 3. Do every rep on that foot, then switch. One rep is: heels up and back down once.",
+      "ladder": "balance",
+      "name": "Single-Leg Balance",
+      "amount": "20 sec/side",
+      "show": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor. Do it: 1. Hold. 2. Switch legs. One rep is: one hold for the full time, per leg. Keep: standing hip level, back tall.",
       "see": null,
       "how": {
-       "id": "how-calf-2",
-       "text": "Set up: stand on one foot, holding the counter for balance. First move: up. Do it: 1. Push through the ball of your foot and lift your heel as high as is comfortable. 2. Pause, then lower your heel with control. 3. Do every rep on that foot, then switch. One rep is: heels up and back down once."
+       "id": "how-balance-1",
+       "text": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor. Do it: 1. Hold. 2. Switch legs. One rep is: one hold for the full time, per leg. Keep: standing hip level, back tall."
       },
-      "easier": "Two-leg calf raise",
-      "easierSteps": [
-       {
-        "ladder": "calf",
-        "n": 1
-       }
-      ],
-      "row": "Single-Leg Calf Raises",
-      "start": 2,
-      "startLine": "Set up: stand on one foot, holding the counter for balance. First move: up.",
-      "first": {
-       "id": "first-up",
-       "text": "First move: up."
-      }
+      "easier": null,
+      "easierSteps": [],
+      "row": "Single-Leg Balance",
+      "start": 1,
+      "startLine": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor."
      },
      "his": {
-      "ladder": "calf",
-      "name": "Heel Off a Step",
-      "amount": "8–15/side",
-      "show": "Works with (optional): a dumbbell or kettlebell held in your free hand. Start with the lightest weight that lets you do 8–15 good reps. Stand on one foot with the front half of that foot on a step and the heel hanging off, holding the rail or the wall. Push through the ball of your foot to lift your heel, pause, then lower with control. One rep is: heels up and back down once.",
+      "ladder": "balance",
+      "name": "Single-Leg Balance",
+      "amount": "20 sec/side",
+      "show": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor. Do it: 1. Hold. 2. Switch legs. One rep is: one hold for the full time, per leg. Keep: standing hip level, back tall.",
       "see": null,
       "how": {
-       "id": "how-calf-3",
-       "text": "Stand on one foot with the front half of that foot on a step and the heel hanging off, holding the rail or the wall. Push through the ball of your foot to lift your heel, pause, then lower with control. One rep is: heels up and back down once."
+       "id": "how-balance-1",
+       "text": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor. Do it: 1. Hold. 2. Switch legs. One rep is: one hold for the full time, per leg. Keep: standing hip level, back tall."
       },
-      "easier": "Single-leg calf raise on the floor",
-      "easierSteps": [
-       {
-        "ladder": "calf",
-        "n": 2
-       }
-      ],
-      "row": "Heel Off a Step",
-      "start": 3
+      "easier": null,
+      "easierSteps": [],
+      "row": "Single-Leg Balance",
+      "start": 1,
+      "startLine": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor."
      }
     },
     {
@@ -1782,173 +1823,122 @@ window.CONTENT = {
    ],
    "prefix": []
   },
-  "scap": {
-   "title": "Scapular Pushups",
-   "short": "Scapular Pushups",
+  "farmer": {
+   "title": "Farmer's Carry",
+   "short": "Farmer's Carry",
    "start": {
-    "her": 1,
-    "his": 3
-   },
-   "steps": [
-    {
-     "n": 1,
-     "name": "Wall Scapular Pushups",
-     "how": "Set up: stand facing the wall with your hands on it at shoulder height and your arms straight. First move: in (your chest sinks toward the wall). Do it: 1. Without bending your elbows, let your chest sink a little toward the wall as your shoulder blades squeeze together. 2. Push the wall away so your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move.",
-     "note": "Her start",
-     "see": null,
-     "startLine": "Set up: stand facing the wall with your hands on it at shoulder height and your arms straight. First move: in (your chest sinks toward the wall).",
-     "first": {
-      "id": "first-in-your-chest-sinks-toward-the-wall",
-      "text": "First move: in (your chest sinks toward the wall)."
-     },
-     "tools": [],
-     "cfg": {
-      "kind": "reps",
-      "seq": [
-       [
-        "DOWN",
-        3
-       ],
-       [
-        "UP",
-        1
-       ]
-      ],
-      "side": false,
-      "words": "wall"
-     },
-     "cue": {
-      "id": "how-scap-1",
-      "text": "Set up: stand facing the wall with your hands on it at shoulder height and your arms straight. First move: in (your chest sinks toward the wall). Do it: 1. Without bending your elbows, let your chest sink a little toward the wall as your shoulder blades squeeze together. 2. Push the wall away so your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move."
-     },
-     "say": {
-      "id": "say-scap-1",
-      "text": "Hands on the wall, arms straight. Let your chest sink as your shoulder blades squeeze. Push the wall away. Elbows stay straight."
-     }
-    },
-    {
-     "n": 2,
-     "name": "From Your Knees",
-     "how": "The same shoulder-blade movement in a plank on your knees, body straight from knees to head. One rep is: chest sinks, then upper back rounds up, once.",
-     "note": "—",
-     "see": null,
-     "tools": [],
-     "cfg": {
-      "kind": "reps",
-      "seq": [
-       [
-        "DOWN",
-        3
-       ],
-       [
-        "UP",
-        1
-       ]
-      ],
-      "side": false
-     },
-     "cue": {
-      "id": "how-scap-2",
-      "text": "The same shoulder-blade movement in a plank on your knees, body straight from knees to head. One rep is: chest sinks, then upper back rounds up, once."
-     },
-     "say": {
-      "id": "say-scap-2",
-      "text": "Plank on your knees, arms straight. Let your chest sink, then round your upper back up. Elbows stay straight."
-     }
-    },
-    {
-     "n": 3,
-     "name": "From Your Toes",
-     "how": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move.",
-     "note": "His start. Strong. Ultimate",
-     "see": null,
-     "startLine": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks).",
-     "first": {
-      "id": "first-down-your-chest-sinks",
-      "text": "First move: down (your chest sinks)."
-     },
-     "tools": [],
-     "cfg": {
-      "kind": "reps",
-      "seq": [
-       [
-        "DOWN",
-        3
-       ],
-       [
-        "UP",
-        1
-       ]
-      ],
-      "side": false
-     },
-     "cue": {
-      "id": "how-scap-3",
-      "text": "Set up: in a plank on your hands and toes, hands under your shoulders, fingers pointing forward, arms straight. First move: down (your chest sinks). Do it: 1. Without bending your elbows, let your chest sink a little toward the floor as your shoulder blades squeeze together. 2. Press into your hands so your upper back rounds up toward the ceiling and your shoulder blades spread apart. One rep is: chest sinks, then upper back rounds up, once. Keep: elbows straight the whole time. Only your shoulder blades move."
-     },
-     "say": {
-      "id": "say-scap-3",
-      "text": "Plank on your toes, hands under your shoulders, fingers forward. Let your chest sink, then round your upper back up. Elbows stay straight."
-     }
-    }
-   ],
-   "prefix": [
-    2,
-    3
-   ]
-  },
-  "taps": {
-   "title": "Plank Shoulder Taps",
-   "short": "Plank Shoulder Taps",
-   "start": {
-    "her": 1,
+    "her": 2,
     "his": 2
    },
    "steps": [
     {
      "n": 1,
-     "name": "From Your Knees",
-     "how": "Set up: in a plank on your hands and knees, hands under your shoulders, body straight from knees to head. Do it: 1. Lift one hand and touch the opposite shoulder, then put the hand back down. 2. Switch hands with every tap. One rep is: one tap. Count each side's taps separately. Keep: hips still, with no rocking side to side. Go slowly, about 2 seconds a tap.",
-     "note": "Her start",
+     "name": "Farmer's Hold",
+     "how": "Hold a dumbbell in each hand at your sides, arms resting by your hips, back straight. Stand tall and hold for the full time. One rep is: one hold for the full time.",
+     "note": "—",
      "see": null,
-     "startLine": "Set up: in a plank on your hands and knees, hands under your shoulders, body straight from knees to head.",
-     "tools": [],
+     "tools": [
+      "dumbbell"
+     ],
      "cfg": {
-      "kind": "taps"
+      "kind": "timed",
+      "min": 20,
+      "max": 40,
+      "step": 5,
+      "sides": null,
+      "label": "Hold"
      },
      "cue": {
-      "id": "how-taps-1",
-      "text": "Set up: in a plank on your hands and knees, hands under your shoulders, body straight from knees to head. Do it: 1. Lift one hand and touch the opposite shoulder, then put the hand back down. 2. Switch hands with every tap. One rep is: one tap. Count each side's taps separately. Keep: hips still, with no rocking side to side. Go slowly, about 2 seconds a tap."
+      "id": "how-farmer-1",
+      "text": "Hold a dumbbell in each hand at your sides, arms resting by your hips, back straight. Stand tall and hold for the full time. One rep is: one hold for the full time."
      },
      "say": {
-      "id": "say-taps-1",
-      "text": "Plank on your knees, hands under your shoulders. Tap the opposite shoulder, switch hands every tap. Hips still."
+      "id": "say-farmer-1",
+      "text": "A dumbbell in each hand at your sides. Stand tall and hold."
      }
     },
     {
      "n": 2,
-     "name": "Plank Shoulder Taps",
-     "how": "Set up: in a plank on your hands and toes, hands under your shoulders, body in a straight line from head to heels. Do it: 1. Lift one hand and touch the opposite shoulder, then put the hand back down. 2. Switch hands with every tap. One rep is: one tap. Count each side's taps separately. Keep: hips still, with no rocking side to side. Go slowly, about 2 seconds a tap.",
-     "note": "His start. Strong. Ultimate",
+     "name": "Farmer's Carry",
+     "how": "Works with: dumbbells, one in each hand. Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging.",
+     "note": "Both start",
      "see": null,
-     "startLine": "Set up: in a plank on your hands and toes, hands under your shoulders, body in a straight line from head to heels.",
-     "tools": [],
+     "startLine": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back.",
+     "tools": [
+      "dumbbell"
+     ],
      "cfg": {
-      "kind": "taps"
+      "kind": "timed",
+      "min": 20,
+      "max": 40,
+      "step": 5,
+      "sides": null,
+      "label": "Carry"
      },
      "cue": {
-      "id": "how-taps-2",
-      "text": "Set up: in a plank on your hands and toes, hands under your shoulders, body in a straight line from head to heels. Do it: 1. Lift one hand and touch the opposite shoulder, then put the hand back down. 2. Switch hands with every tap. One rep is: one tap. Count each side's taps separately. Keep: hips still, with no rocking side to side. Go slowly, about 2 seconds a tap."
+      "id": "how-farmer-2",
+      "text": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging."
      },
      "say": {
-      "id": "say-taps-2",
-      "text": "Plank on your toes, hands under your shoulders. Tap the opposite shoulder, switch hands every tap. Hips still."
+      "id": "say-farmer-2",
+      "text": "A dumbbell in each hand, chest up, shoulders down. Walk slowly, then turn and walk back."
+     }
+    },
+    {
+     "n": 3,
+     "name": "Suitcase Carry",
+     "how": "The same carry with one dumbbell in one hand. Walk the full time without leaning, then switch hands. One rep is: one carry for the full time, per side.",
+     "note": "Strong",
+     "see": null,
+     "tools": [
+      "dumbbell"
+     ],
+     "cfg": {
+      "kind": "timed",
+      "min": 20,
+      "max": 40,
+      "step": 5,
+      "sides": "hands",
+      "label": "Carry"
+     },
+     "cue": {
+      "id": "how-farmer-3",
+      "text": "The same carry with one dumbbell in one hand. Walk the full time without leaning, then switch hands. One rep is: one carry for the full time, per side."
+     },
+     "say": {
+      "id": "say-farmer-3",
+      "text": "One dumbbell in one hand. Walk without leaning, then switch hands."
+     }
+    },
+    {
+     "n": 4,
+     "name": "Mismatched Carry",
+     "how": "A dumbbell in each hand, one heavier than the other. Walk without leaning, then swap the weights. One rep is: one carry for the full time, per side.",
+     "note": "Ultimate",
+     "see": null,
+     "tools": [
+      "dumbbell"
+     ],
+     "cfg": {
+      "kind": "timed",
+      "min": 20,
+      "max": 40,
+      "step": 5,
+      "sides": "weights",
+      "label": "Carry"
+     },
+     "cue": {
+      "id": "how-farmer-4",
+      "text": "A dumbbell in each hand, one heavier than the other. Walk without leaning, then swap the weights. One rep is: one carry for the full time, per side."
+     },
+     "say": {
+      "id": "say-farmer-4",
+      "text": "One heavier dumbbell, one lighter. Walk without leaning, then swap the weights."
      }
     }
    ],
-   "prefix": [
-    1
-   ]
+   "prefix": [],
+   "defTool": "dumbbell"
   },
   "row": {
    "title": "Single-Arm Rows",
@@ -2466,9 +2456,9 @@ window.CONTENT = {
    ],
    "prefix": []
   },
-  "curl": {
-   "title": "Curl-Ups",
-   "short": "Curl-Ups",
+  "crunch": {
+   "title": "Crunch",
+   "short": "Crunch",
    "start": {
     "her": 1,
     "his": 1
@@ -2476,24 +2466,114 @@ window.CONTENT = {
    "steps": [
     {
      "n": 1,
-     "name": "Curl-Ups",
-     "how": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch. Do it: 1. Breathe out and lift your head, shoulders, and chest off the floor together, just enough to feel your abs work. 2. Hold, then lower slowly. 3. When all your holds are done, switch which knee is bent and do them again. One rep is: one 10-second hold. Keep: lower back still. Don't tuck your chin or tilt your head back. To make it harder, raise the starting number of holds, keeping the count going down each set.",
+     "name": "Crunch",
+     "how": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up. Do it: 1. Breathe out, brace your belly, and tuck your chin slightly. 2. Curl up by drawing your ribs toward your pelvis until your upper back lifts off the floor. Hold briefly. 3. Breathe in and slowly uncurl. One rep is: up and back down once. Keep: feet, tailbone and lower back on the floor. Move slowly, don't pull on your head, and don't let your hip flexors do the lifting.",
      "note": "Both start",
-     "see": "health.harvard.edu/staying-healthy/three-moves-for-better-spine-health",
-     "startLine": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch.",
+     "see": null,
+     "startLine": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up.",
+     "first": {
+      "id": "first-up",
+      "text": "First move: up."
+     },
      "tools": [],
      "cfg": {
-      "kind": "holds",
-      "sides": "legs",
-      "sec": 10
+      "kind": "reps",
+      "seq": [
+       [
+        "UP",
+        1
+       ],
+       [
+        "PAUSE",
+        1
+       ],
+       [
+        "DOWN",
+        3
+       ]
+      ],
+      "side": false,
+      "alt": false
      },
      "cue": {
-      "id": "how-curl-1",
-      "text": "Set up: on your back, one leg straight and the other knee bent with the foot flat. Slide your hands under your lower back to keep its natural arch. Do it: 1. Breathe out and lift your head, shoulders, and chest off the floor together, just enough to feel your abs work. 2. Hold, then lower slowly. 3. When all your holds are done, switch which knee is bent and do them again. One rep is: one 10-second hold. Keep: lower back still. Don't tuck your chin or tilt your head back. To make it harder, raise the starting number of holds, keeping the count going down each set."
+      "id": "how-crunch-1",
+      "text": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up. Do it: 1. Breathe out, brace your belly, and tuck your chin slightly. 2. Curl up by drawing your ribs toward your pelvis until your upper back lifts off the floor. Hold briefly. 3. Breathe in and slowly uncurl. One rep is: up and back down once. Keep: feet, tailbone and lower back on the floor. Move slowly, don't pull on your head, and don't let your hip flexors do the lifting."
      },
      "say": {
-      "id": "say-curl-1",
-      "text": "On your back, one knee bent, hands under your lower back. Lift your head and shoulders a little. Hold, lower slowly."
+      "id": "say-crunch-1",
+      "text": "On your back, knees bent, hands behind your head. Breathe out and curl up. Uncurl slowly."
+     }
+    },
+    {
+     "n": 2,
+     "name": "Vertical Toe Touches",
+     "how": "Set up: on your back, knees bent, feet flat, arms at your sides. Brace your belly and draw your shoulder blades back and down. Lift both feet and straighten your knees until your thighs are vertical, toes pointing away. Rest your hands on your thighs. Do it: 1. Breathe out and curl your upper body up, sliding your hands toward your ankles. 2. Hold about 5 seconds. 3. Lower slowly. One rep is: up, hold, and back down once. Keep: thighs vertical and never past it. Keep your lower back on the floor and your head in line with your upper spine.",
+     "note": "Strong",
+     "see": null,
+     "startLine": "Set up: on your back, knees bent, feet flat, arms at your sides. Brace your belly and draw your shoulder blades back and down. Lift both feet and straighten your knees until your thighs are vertical, toes pointing away. Rest your hands on your thighs.",
+     "tools": [],
+     "cfg": {
+      "kind": "reps",
+      "seq": [
+       [
+        "UP",
+        1
+       ],
+       [
+        "PAUSE",
+        5
+       ],
+       [
+        "DOWN",
+        3
+       ]
+      ],
+      "side": false,
+      "alt": false
+     },
+     "cue": {
+      "id": "how-crunch-2",
+      "text": "Set up: on your back, knees bent, feet flat, arms at your sides. Brace your belly and draw your shoulder blades back and down. Lift both feet and straighten your knees until your thighs are vertical, toes pointing away. Rest your hands on your thighs. Do it: 1. Breathe out and curl your upper body up, sliding your hands toward your ankles. 2. Hold about 5 seconds. 3. Lower slowly. One rep is: up, hold, and back down once. Keep: thighs vertical and never past it. Keep your lower back on the floor and your head in line with your upper spine."
+     },
+     "say": {
+      "id": "say-crunch-2",
+      "text": "Thighs straight up, hands on your thighs. Curl up toward your ankles, hold, lower slowly."
+     }
+    },
+    {
+     "n": 3,
+     "name": "Supine Bicycle Crunches",
+     "how": "Set up: on your back, hands lightly behind your head, abs braced. Lift both feet until your thighs are vertical, knees bent 90°. Do it: 1. Breathe out and drive one knee toward your chest while the other leg extends, staying off the floor. 2. Curl up and rotate so the opposite elbow moves toward the bent knee. Hold 1–2 seconds. 3. Return and switch sides. One rep is: one curl and turn to one side. Count each side separately. Keep: lower back pressed down, the turn coming from your trunk, and your head supported without pulling.",
+     "note": "Ultimate",
+     "see": null,
+     "startLine": "Set up: on your back, hands lightly behind your head, abs braced. Lift both feet until your thighs are vertical, knees bent 90°.",
+     "tools": [],
+     "cfg": {
+      "kind": "reps",
+      "seq": [
+       [
+        "UP",
+        1
+       ],
+       [
+        "PAUSE",
+        2
+       ],
+       [
+        "DOWN",
+        1
+       ]
+      ],
+      "side": false,
+      "alt": true
+     },
+     "cue": {
+      "id": "how-crunch-3",
+      "text": "Set up: on your back, hands lightly behind your head, abs braced. Lift both feet until your thighs are vertical, knees bent 90°. Do it: 1. Breathe out and drive one knee toward your chest while the other leg extends, staying off the floor. 2. Curl up and rotate so the opposite elbow moves toward the bent knee. Hold 1–2 seconds. 3. Return and switch sides. One rep is: one curl and turn to one side. Count each side separately. Keep: lower back pressed down, the turn coming from your trunk, and your head supported without pulling."
+     },
+     "say": {
+      "id": "say-crunch-3",
+      "text": "Thighs up, knees bent. Elbow toward the opposite knee, hold, then switch."
      }
     }
    ],
@@ -2662,126 +2742,233 @@ window.CONTENT = {
    "prefix": [],
    "only": "her"
   },
-  "bird": {
-   "title": "Bird Dog",
-   "short": "Bird Dog",
+  "deadbug": {
+   "title": "Dead Bug",
+   "short": "Dead Bug",
    "start": {
-    "her": 2,
+    "her": 1,
     "his": 2
    },
    "steps": [
     {
      "n": 1,
-     "name": "Wider Base",
-     "how": "The full Bird Dog with your hands and knees set wider apart than usual, which makes balancing easier. One rep is: one 10-second hold.",
-     "note": "—",
+     "name": "Toe Taps",
+     "how": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower one foot until your toes tap the floor, keeping that knee bent 90°. 2. Breathe in and lift it back to the start. 3. Switch legs with every rep. One rep is: one tap. Count each leg's taps separately. Keep: lower back flat and ribs down. Reach the foot down from the hip without bending the knee more.",
+     "note": "Her start",
      "see": null,
+     "startLine": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down.",
+     "first": {
+      "id": "first-down",
+      "text": "First move: down."
+     },
      "tools": [],
      "cfg": {
-      "kind": "holds",
-      "sides": "sides",
-      "sec": 10
+      "kind": "reps",
+      "seq": [
+       [
+        "DOWN",
+        2
+       ],
+       [
+        "UP",
+        2
+       ]
+      ],
+      "side": false,
+      "alt": true
      },
      "cue": {
-      "id": "how-bird-1",
-      "text": "The full Bird Dog with your hands and knees set wider apart than usual, which makes balancing easier. One rep is: one 10-second hold."
+      "id": "how-deadbug-1",
+      "text": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower one foot until your toes tap the floor, keeping that knee bent 90°. 2. Breathe in and lift it back to the start. 3. Switch legs with every rep. One rep is: one tap. Count each leg's taps separately. Keep: lower back flat and ribs down. Reach the foot down from the hip without bending the knee more."
      },
      "say": {
-      "id": "say-bird-1",
-      "text": "Hands and knees set wide. Reach one arm and the opposite leg out. Hold, back flat."
+      "id": "say-deadbug-1",
+      "text": "On your back, knees bent 90°. Lower one foot to tap, lift it back. Switch legs."
      }
     },
     {
      "n": 2,
-     "name": "Bird Dog",
-     "how": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat. Do it: 1. Reach one arm forward and the opposite leg straight back until both are level with the floor. 2. Hold, then return to your hands and knees. 3. Do all your holds on that side, then switch to the other arm and leg. One rep is: one 10-second hold. Keep: hips and shoulders level, eyes on the floor. Raise your arm and leg only as high as you can without your lower back sagging.",
-     "note": "Both start. Strong",
-     "see": "acefitness.org/resources/everyone/exercise-library/14/bird-dog",
-     "startLine": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat.",
+     "name": "Double Toe Taps",
+     "how": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower both feet together until your toes tap the floor, keeping your knees bent 90°. 2. Breathe in and lift both back to the start. One rep is: both feet down and back up once. Keep: lower back flat. If it lifts, lower your feet only part of the way.",
+     "note": "His start",
+     "see": null,
+     "startLine": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down.",
+     "first": {
+      "id": "first-down",
+      "text": "First move: down."
+     },
      "tools": [],
      "cfg": {
-      "kind": "holds",
-      "sides": "sides",
-      "sec": 10
+      "kind": "reps",
+      "seq": [
+       [
+        "DOWN",
+        3
+       ],
+       [
+        "UP",
+        1
+       ]
+      ],
+      "side": false
      },
      "cue": {
-      "id": "how-bird-2",
-      "text": "Set up: on your hands and knees, hands under your shoulders and knees under your hips. Tighten your belly so your back stays flat. Do it: 1. Reach one arm forward and the opposite leg straight back until both are level with the floor. 2. Hold, then return to your hands and knees. 3. Do all your holds on that side, then switch to the other arm and leg. One rep is: one 10-second hold. Keep: hips and shoulders level, eyes on the floor. Raise your arm and leg only as high as you can without your lower back sagging."
+      "id": "how-deadbug-2",
+      "text": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower both feet together until your toes tap the floor, keeping your knees bent 90°. 2. Breathe in and lift both back to the start. One rep is: both feet down and back up once. Keep: lower back flat. If it lifts, lower your feet only part of the way."
      },
      "say": {
-      "id": "say-bird-2",
-      "text": "Hands under your shoulders, knees under your hips, belly tight. Reach one arm forward and the opposite leg back. Hold, back flat."
+      "id": "say-deadbug-2",
+      "text": "On your back, knees bent 90°. Lower both feet to tap, lift them back. Back flat."
      }
     },
     {
      "n": 3,
-     "name": "Narrow Base",
-     "how": "Bring your hands closer together, your knees closer together, or both. One rep is: one 10-second hold.",
+     "name": "Dead Bug with Taps",
+     "how": "Set up: on your back, knees over hips bent 90°, arms over your shoulders with elbows bent 90°. Brace your belly. Do it: 1. Slowly reach one arm behind your head while the opposite leg lowers, elbow and knee staying bent. 2. Lightly tap the floor with that hand and foot. 3. Return to the start and switch sides. One rep is: one tap with one arm and the opposite leg. Keep: lower back down and no crunching at the top.",
      "note": "—",
      "see": null,
+     "startLine": "Set up: on your back, knees over hips bent 90°, arms over your shoulders with elbows bent 90°. Brace your belly.",
      "tools": [],
      "cfg": {
-      "kind": "holds",
-      "sides": "sides",
-      "sec": 10
+      "kind": "reps",
+      "seq": [
+       [
+        "UP",
+        3
+       ],
+       [
+        "DOWN",
+        1
+       ]
+      ],
+      "side": false,
+      "alt": true,
+      "words": "wall"
      },
      "cue": {
-      "id": "how-bird-3",
-      "text": "Bring your hands closer together, your knees closer together, or both. One rep is: one 10-second hold."
+      "id": "how-deadbug-3",
+      "text": "Set up: on your back, knees over hips bent 90°, arms over your shoulders with elbows bent 90°. Brace your belly. Do it: 1. Slowly reach one arm behind your head while the opposite leg lowers, elbow and knee staying bent. 2. Lightly tap the floor with that hand and foot. 3. Return to the start and switch sides. One rep is: one tap with one arm and the opposite leg. Keep: lower back down and no crunching at the top."
      },
      "say": {
-      "id": "say-bird-3",
-      "text": "Hands and knees closer together. Reach one arm and the opposite leg out. Hold, back flat."
+      "id": "say-deadbug-3",
+      "text": "Knees over hips, elbows bent. Reach one arm back as the opposite leg lowers. Tap, return, switch."
      }
     },
     {
      "n": 4,
-     "name": "Superman Hold",
-     "how": "Lie face down, arms forward. Brace your abs, then lift your arms, chest, and legs a few inches. Look at the floor, squeeze your back and glutes, and hold.",
+     "name": "Dead Bug",
+     "how": "Set up: on your back, arms straight up toward the ceiling, hips and knees bent 90°. Draw your navel toward your spine and press your lower back into the floor. Do it: 1. Extend your right arm overhead and your left leg straight, stopping just short of the floor. 2. Return to the start. 3. Switch sides. One rep is: one arm and the opposite leg out and back. Keep: lower back down, slow control, no breath holding. Don't reach so far that your back lifts.",
      "note": "—",
      "see": null,
+     "startLine": "Set up: on your back, arms straight up toward the ceiling, hips and knees bent 90°. Draw your navel toward your spine and press your lower back into the floor.",
      "tools": [],
      "cfg": {
-      "kind": "holds",
-      "sides": "none",
-      "sec": 10
+      "kind": "reps",
+      "seq": [
+       [
+        "UP",
+        3
+       ],
+       [
+        "DOWN",
+        1
+       ]
+      ],
+      "side": false,
+      "alt": true,
+      "words": "wall"
      },
      "cue": {
-      "id": "how-bird-4",
-      "text": "Lie face down, arms forward. Brace your abs, then lift your arms, chest, and legs a few inches. Look at the floor, squeeze your back and glutes, and hold."
+      "id": "how-deadbug-4",
+      "text": "Set up: on your back, arms straight up toward the ceiling, hips and knees bent 90°. Draw your navel toward your spine and press your lower back into the floor. Do it: 1. Extend your right arm overhead and your left leg straight, stopping just short of the floor. 2. Return to the start. 3. Switch sides. One rep is: one arm and the opposite leg out and back. Keep: lower back down, slow control, no breath holding. Don't reach so far that your back lifts."
      },
      "say": {
-      "id": "say-bird-4",
-      "text": "Face down, arms forward. Lift your arms, chest and legs a few inches. Eyes on the floor. Hold."
+      "id": "say-deadbug-4",
+      "text": "Arms up, knees over hips, back flat. Extend one arm and the opposite leg, return, switch."
      }
     },
     {
      "n": 5,
-     "name": "Banded Superman",
-     "how": "Equipment: a looped resistance band just above your knees. Keep your knees slightly apart to hold tension on the band, and lift your arms, chest, and legs while keeping your legs apart.",
+     "name": "Straight-Limb Dead Bug",
+     "how": "Start with your arms straight over your shoulders and your legs straight over your hips, knees nearly straight. Keep the arm and leg straight the whole time and extend the opposite pair slowly. One rep is: one arm and the opposite leg out and back. Keep: long spine, steady breathing, and stop where your back starts to arch.",
+     "note": "Strong",
+     "see": null,
+     "tools": [],
+     "cfg": {
+      "kind": "reps",
+      "seq": [
+       [
+        "UP",
+        3
+       ],
+       [
+        "DOWN",
+        1
+       ]
+      ],
+      "side": false,
+      "alt": true,
+      "words": "wall"
+     },
+     "cue": {
+      "id": "how-deadbug-5",
+      "text": "Start with your arms straight over your shoulders and your legs straight over your hips, knees nearly straight. Keep the arm and leg straight the whole time and extend the opposite pair slowly. One rep is: one arm and the opposite leg out and back. Keep: long spine, steady breathing, and stop where your back starts to arch."
+     },
+     "say": {
+      "id": "say-deadbug-5",
+      "text": "Arms and legs straight up. Lower one arm and the opposite leg slowly, return, switch."
+     }
+    },
+    {
+     "n": 6,
+     "name": "Hollow Body Tuck Hold",
+     "how": "Lie on your back, knees bent. Pull your ribs down so your lower back lightly touches the floor. Lift your head, shoulders and upper back 1–2 inches, reach your arms alongside your thighs, then lift your feet so your knees come toward your chest. Hold, then lower with control. One rep is: one hold. Start at 10 seconds and work up to 20. Keep: lower back pressed down. If it arches, bring your knees closer.",
+     "note": "—",
+     "see": null,
+     "tools": [],
+     "cfg": {
+      "kind": "timed",
+      "min": 10,
+      "max": 20,
+      "step": 5,
+      "sides": null,
+      "label": "Hold"
+     },
+     "cue": {
+      "id": "how-deadbug-6",
+      "text": "Lie on your back, knees bent. Pull your ribs down so your lower back lightly touches the floor. Lift your head, shoulders and upper back 1–2 inches, reach your arms alongside your thighs, then lift your feet so your knees come toward your chest. Hold, then lower with control. One rep is: one hold. Start at 10 seconds and work up to 20. Keep: lower back pressed down. If it arches, bring your knees closer."
+     },
+     "say": {
+      "id": "say-deadbug-6",
+      "text": "On your back, ribs down. Lift your shoulders, arms by your thighs, knees in. Hold."
+     }
+    },
+    {
+     "n": 7,
+     "name": "Hollow Body Hold",
+     "how": "From the tuck, slowly extend your legs away from your chest and reach your arms overhead. Your body forms a gentle \"C\". You don't need fully straight arms or legs. Hold, then lower with control. One rep is: one hold of 10–20 seconds. Keep: lower back pressed down. If it arches, bend your knees more or bring your arms back toward your thighs.",
      "note": "Ultimate",
      "see": null,
      "tools": [],
-     "need": "bands",
      "cfg": {
-      "kind": "holds",
-      "sides": "none",
-      "sec": 10
+      "kind": "timed",
+      "min": 10,
+      "max": 20,
+      "step": 5,
+      "sides": null,
+      "label": "Hold"
      },
      "cue": {
-      "id": "how-bird-5",
-      "text": "Equipment: a looped resistance band just above your knees. Keep your knees slightly apart to hold tension on the band, and lift your arms, chest, and legs while keeping your legs apart."
+      "id": "how-deadbug-7",
+      "text": "From the tuck, slowly extend your legs away from your chest and reach your arms overhead. Your body forms a gentle \"C\". You don't need fully straight arms or legs. Hold, then lower with control. One rep is: one hold of 10–20 seconds. Keep: lower back pressed down. If it arches, bend your knees more or bring your arms back toward your thighs."
      },
      "say": {
-      "id": "say-bird-5",
-      "text": "Band above your knees, knees apart. Lift your arms, chest and legs. Hold."
+      "id": "say-deadbug-7",
+      "text": "From the tuck, reach your legs out and arms overhead. Back pressed down. Hold."
      }
     }
    ],
-   "prefix": [
-    1,
-    3
-   ]
+   "prefix": []
   },
   "squats": {
    "title": "Squats",
@@ -3675,6 +3862,56 @@ window.CONTENT = {
    ],
    "prefix": []
   },
+  "xbody": {
+   "title": "Cross-Body Dumbbell Pickup",
+   "short": "Cross-Body Dumbbell Pickup",
+   "start": {
+    "her": 1,
+    "his": 1
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Cross-Body Dumbbell Pickup",
+     "how": "Set up: stand with your feet about hip-width apart and a light dumbbell on the floor outside each foot. Brace your belly. First move: down. Do it: 1. Push your hips back and hinge forward with a flat back and soft knees. 2. Reach your right hand across your body to the dumbbell outside your left foot and pick it up. 3. Stand up, turning your chest toward the dumbbell and keeping it close to your body. 4. In the same motion, set it back down where you picked it up. 5. Repeat with your left hand and the right dumbbell, and alternate sides with every rep. One rep is: one pickup and put-down. Count each side separately. Keep: back flat and the turn coming from your mid-back. Keep the dumbbell close, and don't round or twist your lower back.",
+     "note": "Both start",
+     "see": null,
+     "startLine": "Set up: stand with your feet about hip-width apart and a light dumbbell on the floor outside each foot. Brace your belly. First move: down.",
+     "first": {
+      "id": "first-down",
+      "text": "First move: down."
+     },
+     "tools": [
+      "dumbbell"
+     ],
+     "cfg": {
+      "kind": "reps",
+      "seq": [
+       [
+        "DOWN",
+        2
+       ],
+       [
+        "UP",
+        2
+       ]
+      ],
+      "side": false,
+      "alt": true
+     },
+     "cue": {
+      "id": "how-xbody-1",
+      "text": "Set up: stand with your feet about hip-width apart and a light dumbbell on the floor outside each foot. Brace your belly. First move: down. Do it: 1. Push your hips back and hinge forward with a flat back and soft knees. 2. Reach your right hand across your body to the dumbbell outside your left foot and pick it up. 3. Stand up, turning your chest toward the dumbbell and keeping it close to your body. 4. In the same motion, set it back down where you picked it up. 5. Repeat with your left hand and the right dumbbell, and alternate sides with every rep. One rep is: one pickup and put-down. Count each side separately. Keep: back flat and the turn coming from your mid-back. Keep the dumbbell close, and don't round or twist your lower back."
+     },
+     "say": {
+      "id": "say-xbody-1",
+      "text": "Dumbbells outside your feet. Hinge, reach across, pick one up, stand, and set it back. Switch hands."
+     }
+    }
+   ],
+   "prefix": [],
+   "defTool": "dumbbell"
+  },
   "rfly": {
    "title": "Seated Reverse Fly",
    "short": "Seated Reverse Fly",
@@ -3724,29 +3961,210 @@ window.CONTENT = {
    ],
    "prefix": [],
    "defTool": "dumbbell"
+  },
+  "balance": {
+   "title": "Single-Leg Balance",
+   "short": "Single-Leg Balance",
+   "start": {
+    "her": 1,
+    "his": 1
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Single-Leg Stance",
+     "how": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor. Do it: 1. Hold. 2. Switch legs. One rep is: one hold for the full time, per leg. Keep: standing hip level, back tall.",
+     "note": "Both start",
+     "see": null,
+     "startLine": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor.",
+     "tools": [],
+     "cfg": {
+      "kind": "timed",
+      "min": 20,
+      "max": 30,
+      "step": 5,
+      "sides": "legs",
+      "label": "Hold"
+     },
+     "cue": {
+      "id": "how-balance-1",
+      "text": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor. Do it: 1. Hold. 2. Switch legs. One rep is: one hold for the full time, per leg. Keep: standing hip level, back tall."
+     },
+     "say": {
+      "id": "say-balance-1",
+      "text": "Beside the counter, one hand on it. Lift one knee, look at one spot, and hold."
+     }
+    },
+    {
+     "n": 2,
+     "name": "Hands Free",
+     "how": "The same stance with your arms out at shoulder height and the counter within reach.",
+     "note": "—",
+     "see": null,
+     "tools": [],
+     "cfg": {
+      "kind": "timed",
+      "min": 20,
+      "max": 30,
+      "step": 5,
+      "sides": "legs",
+      "label": "Hold"
+     },
+     "cue": {
+      "id": "how-balance-2",
+      "text": "The same stance with your arms out at shoulder height and the counter within reach."
+     },
+     "say": {
+      "id": "say-balance-2",
+      "text": "Arms out at shoulder height, counter in reach. Lift one knee and hold."
+     }
+    },
+    {
+     "n": 3,
+     "name": "Eye Gaze",
+     "how": "The same stance. Follow your own moving hand with your eyes, without turning your head.",
+     "note": "—",
+     "see": null,
+     "tools": [],
+     "cfg": {
+      "kind": "timed",
+      "min": 20,
+      "max": 30,
+      "step": 5,
+      "sides": "legs",
+      "label": "Hold"
+     },
+     "cue": {
+      "id": "how-balance-3",
+      "text": "The same stance. Follow your own moving hand with your eyes, without turning your head."
+     },
+     "say": {
+      "id": "say-balance-3",
+      "text": "Lift one knee. Follow your moving hand with your eyes, head still."
+     }
+    },
+    {
+     "n": 4,
+     "name": "Arm Movements",
+     "how": "The same stance. Move your arms from shoulder height to overhead and back.",
+     "note": "Strong",
+     "see": null,
+     "tools": [],
+     "cfg": {
+      "kind": "timed",
+      "min": 20,
+      "max": 30,
+      "step": 5,
+      "sides": "legs",
+      "label": "Hold"
+     },
+     "cue": {
+      "id": "how-balance-4",
+      "text": "The same stance. Move your arms from shoulder height to overhead and back."
+     },
+     "say": {
+      "id": "say-balance-4",
+      "text": "Lift one knee. Move your arms from shoulder height to overhead and back."
+     }
+    },
+    {
+     "n": 5,
+     "name": "Torso Rotation",
+     "how": "Arms at shoulder height. Rotate your trunk so the elbow on the standing-leg side moves toward the lifted knee. Return to center.",
+     "note": "—",
+     "see": null,
+     "tools": [],
+     "cfg": {
+      "kind": "timed",
+      "min": 20,
+      "max": 30,
+      "step": 5,
+      "sides": "legs",
+      "label": "Hold"
+     },
+     "cue": {
+      "id": "how-balance-5",
+      "text": "Arms at shoulder height. Rotate your trunk so the elbow on the standing-leg side moves toward the lifted knee. Return to center."
+     },
+     "say": {
+      "id": "say-balance-5",
+      "text": "Lift one knee, arms out. Turn your elbow toward the knee, back to center."
+     }
+    },
+    {
+     "n": 6,
+     "name": "Soft Surface",
+     "how": "The stance on carpet, then a thin mat, then a thick mat or folded towel, starting with the counter in reach.",
+     "note": "—",
+     "see": null,
+     "tools": [],
+     "cfg": {
+      "kind": "timed",
+      "min": 20,
+      "max": 30,
+      "step": 5,
+      "sides": "legs",
+      "label": "Hold"
+     },
+     "cue": {
+      "id": "how-balance-6",
+      "text": "The stance on carpet, then a thin mat, then a thick mat or folded towel, starting with the counter in reach."
+     },
+     "say": {
+      "id": "say-balance-6",
+      "text": "Stand on the soft surface, counter in reach. Lift one knee and hold."
+     }
+    },
+    {
+     "n": 7,
+     "name": "Soft Surface with Rotation",
+     "how": "Torso Rotation on the soft surface.",
+     "note": "Ultimate",
+     "see": null,
+     "tools": [],
+     "cfg": {
+      "kind": "timed",
+      "min": 20,
+      "max": 30,
+      "step": 5,
+      "sides": "legs",
+      "label": "Hold"
+     },
+     "cue": {
+      "id": "how-balance-7",
+      "text": "Torso Rotation on the soft surface."
+     },
+     "say": {
+      "id": "say-balance-7",
+      "text": "On the soft surface, lift one knee and turn your elbow toward it."
+     }
+    }
+   ],
+   "prefix": []
   }
  },
  "ladderOrder": [
   "pushups",
   "pike",
-  "scap",
-  "taps",
+  "farmer",
   "row",
   "press",
   "bicep",
   "lateral",
   "calf",
   "plank",
-  "curl",
+  "crunch",
   "sideplank",
   "hipraise",
-  "bird",
+  "deadbug",
   "squats",
   "stepup",
   "rdl",
   "glute",
   "sllr",
-  "rfly"
+  "xbody",
+  "rfly",
+  "balance"
  ],
  "ladderIntro": [
   "Every version of each move, from easiest to hardest, with where each of you starts.",
@@ -3783,8 +4201,16 @@ window.CONTENT = {
     "t": "Floor Plank: work up from your starting time to 30 seconds, then move up a step."
    },
    {
-    "his": "10-second holds (Curl-Ups, Side Planks, Bird Dogs): keep the pattern going down each set (5, 3, 1, then 1 in set 4). Stop at the number of sets you chose. You can raise the starting number, as long as each set has fewer holds than the one before. Move up a step once the move feels steady and strong.",
-    "her": "10-second holds (Curl-Ups, Bird Dogs): start at 3, 2, 1, 1. When that feels steady, move to 4, 3, 2, 1, then to 5, 3, 1, 1. From there, you can raise the starting number. Each set has fewer holds than the one before, and set 4 is always 1. Stop at the number of sets you chose. Move up a step once the move feels steady and strong."
+    "t": "Single-Leg Balance: work up from 20 to 30 seconds per side, then move up a step."
+   },
+   {
+    "t": "Farmer's Carry: work up from 20 to 40 seconds, then move up a step."
+   },
+   {
+    "t": "Hollow holds: work up from 10 to 20 seconds, then move up a step."
+   },
+   {
+    "his": "10-second holds (Side Planks): keep the pattern going down each set (5, 3, 1, then 1 in set 4). Stop at the number of sets you chose. You can raise the starting number, as long as each set has fewer holds than the one before. Move up a step once the move feels steady and strong."
    },
    {
     "t": "Weights and bands: start with the lightest weight or band that lets you do 8–15 good reps. Her range: 2 to 5 lb. His range: 10 to 20 lb per hand. Choose your weight before each workout and keep it for the whole workout. Change your dumbbell plates only between workout days, never during a workout. Go up in weight only at 4 sets, once Single-Arm Rows and Seated Overhead Press have both reached the move-up point. Then move up one step: 1 lb for her, 2 lb for him."
@@ -3857,33 +4283,18 @@ window.CONTENT = {
     }
    }
   },
-  "Scapular Pushups": {
-   "muscles": "Along your ribs, under your armpits (serratus anterior)",
-   "feel": "Muscles along your ribs",
-   "fix": "Elbows bending. Keep them locked.",
+  "Farmer's Carry": {
+   "muscles": "Forearms and grip, shoulders (including the small rotator cuff muscles), upper back, and core",
+   "feel": "Your hands and forearms, shoulders, upper back, and abs",
+   "fix": "Your body leaning to one side, your shoulders shrugging, or your lower back arching. Stand tall with your ribs down and shoulders level, and put the weights down if your form slips.",
    "cues": {
     "feel": {
-     "id": "feel-scapular-pushups",
-     "text": "You should feel it in: Muscles along your ribs"
+     "id": "feel-farmer-s-carry",
+     "text": "You should feel it in: Your hands and forearms, shoulders, upper back, and abs"
     },
     "fix": {
-     "id": "fix-scapular-pushups",
-     "text": "Should not feel, or fix: Elbows bending. Keep them locked."
-    }
-   }
-  },
-  "Plank Shoulder Taps": {
-   "muscles": "Belly and sides of your waist (core), shoulders",
-   "feel": "Abs, sides of your waist, and shoulders",
-   "fix": "Hips rocking side to side. Slow down and keep your hips still.",
-   "cues": {
-    "feel": {
-     "id": "feel-plank-shoulder-taps",
-     "text": "You should feel it in: Abs, sides of your waist, and shoulders"
-    },
-    "fix": {
-     "id": "fix-plank-shoulder-taps",
-     "text": "Should not feel, or fix: Hips rocking side to side. Slow down and keep your hips still."
+     "id": "fix-farmer-s-carry",
+     "text": "Should not feel, or fix: Your body leaning to one side, your shoulders shrugging, or your lower back arching. Stand tall with your ribs down and shoulders level, and put the weights down if your form slips."
     }
    }
   },
@@ -3902,18 +4313,48 @@ window.CONTENT = {
     }
    }
   },
-  "Curl-Ups": {
-   "muscles": "Front of belly (rectus abdominis), with the sides of your waist (obliques) helping",
+  "Crunch": {
+   "muscles": "Front of belly (rectus abdominis) and deep core under it (transverse abdominis), with the sides of your waist (obliques) helping",
    "feel": "Your abs",
-   "fix": "Your lower back bending, chin tucking, or head tilting back. Keep your hands under your lower back.",
+   "fix": "Your hip flexors doing the lifting, pulling on your head, or your lower back arching. Move slowly and keep your neck relaxed. Stop if your lower back arches.",
    "cues": {
     "feel": {
-     "id": "feel-curl-ups",
+     "id": "feel-crunch",
      "text": "You should feel it in: Your abs"
     },
     "fix": {
-     "id": "fix-curl-ups",
-     "text": "Should not feel, or fix: Your lower back bending, chin tucking, or head tilting back. Keep your hands under your lower back."
+     "id": "fix-crunch",
+     "text": "Should not feel, or fix: Your hip flexors doing the lifting, pulling on your head, or your lower back arching. Move slowly and keep your neck relaxed. Stop if your lower back arches."
+    }
+   }
+  },
+  "Vertical Toe Touches": {
+   "muscles": "Front of belly (rectus abdominis), deep core under it (transverse abdominis), sides of your waist (obliques)",
+   "feel": "Your abs",
+   "fix": "Your thighs moving past vertical, your head pulling forward, or your lower back arching. Keep your thighs vertical. Stop if your lower back arches.",
+   "cues": {
+    "feel": {
+     "id": "feel-vertical-toe-touches",
+     "text": "You should feel it in: Your abs"
+    },
+    "fix": {
+     "id": "fix-vertical-toe-touches",
+     "text": "Should not feel, or fix: Your thighs moving past vertical, your head pulling forward, or your lower back arching. Keep your thighs vertical. Stop if your lower back arches."
+    }
+   }
+  },
+  "Supine Bicycle Crunches": {
+   "muscles": "Sides of your waist (obliques), front of belly (rectus abdominis), deep core under it (transverse abdominis)",
+   "feel": "Your abs and the sides of your waist",
+   "fix": "Pulling on your head, turning from your hips instead of your trunk, or your lower back arching. Go slowly. Stop if your lower back arches.",
+   "cues": {
+    "feel": {
+     "id": "feel-supine-bicycle-crunches",
+     "text": "You should feel it in: Your abs and the sides of your waist"
+    },
+    "fix": {
+     "id": "fix-supine-bicycle-crunches",
+     "text": "Should not feel, or fix: Pulling on your head, turning from your hips instead of your trunk, or your lower back arching. Go slowly. Stop if your lower back arches."
     }
    }
   },
@@ -3932,18 +4373,63 @@ window.CONTENT = {
     }
    }
   },
-  "Bird Dog": {
-   "muscles": "Along both sides of the spine (erector spinae), belly (rectus and transverse abdominis), upper back and shoulders, buttocks (glutes), back of thigh (hamstrings)",
-   "feel": "Back, glutes, and abs",
-   "fix": "A shoulder or hip dropping and twisting your body, your lower back sagging, or your head lifting. Keep your hips level, look at the floor, and lower your arm and leg if your back sags.",
+  "Toe Taps": {
+   "muscles": "Front of belly (rectus abdominis), deep core under it (transverse abdominis), sides of your waist (obliques), hip flexors",
+   "feel": "Your lower abs",
+   "fix": "Your lower back arching off the floor. Stop lowering your foot where your back starts to lift, and keep your ribs down. Stop if your lower back arches.",
    "cues": {
     "feel": {
-     "id": "feel-bird-dog",
-     "text": "You should feel it in: Back, glutes, and abs"
+     "id": "feel-toe-taps",
+     "text": "You should feel it in: Your lower abs"
     },
     "fix": {
-     "id": "fix-bird-dog",
-     "text": "Should not feel, or fix: A shoulder or hip dropping and twisting your body, your lower back sagging, or your head lifting. Keep your hips level, look at the floor, and lower your arm and leg if your back sags."
+     "id": "fix-toe-taps",
+     "text": "Should not feel, or fix: Your lower back arching off the floor. Stop lowering your foot where your back starts to lift, and keep your ribs down. Stop if your lower back arches."
+    }
+   }
+  },
+  "Double Toe Taps": {
+   "muscles": "Front of belly (rectus abdominis), deep core under it (transverse abdominis), sides of your waist (obliques), hip flexors",
+   "feel": "Your lower abs and the front of your hips",
+   "fix": "Your lower back arching off the floor. Lower your feet only part of the way, or go back to Toe Taps. Stop if your lower back arches.",
+   "cues": {
+    "feel": {
+     "id": "feel-double-toe-taps",
+     "text": "You should feel it in: Your lower abs and the front of your hips"
+    },
+    "fix": {
+     "id": "fix-double-toe-taps",
+     "text": "Should not feel, or fix: Your lower back arching off the floor. Lower your feet only part of the way, or go back to Toe Taps. Stop if your lower back arches."
+    }
+   }
+  },
+  "Dead Bug": {
+   "muscles": "Front of belly (rectus abdominis), deep core under it (transverse abdominis), sides of your waist (obliques), hip flexors",
+   "feel": "Your abs and the front of your hips, working to keep your back flat",
+   "fix": "Your lower back arching, jerky or fast movement, reaching too far, or holding your breath. Stop short of the floor and move slowly. Stop if your lower back arches.",
+   "cues": {
+    "feel": {
+     "id": "feel-dead-bug",
+     "text": "You should feel it in: Your abs and the front of your hips, working to keep your back flat"
+    },
+    "fix": {
+     "id": "fix-dead-bug",
+     "text": "Should not feel, or fix: Your lower back arching, jerky or fast movement, reaching too far, or holding your breath. Stop short of the floor and move slowly. Stop if your lower back arches."
+    }
+   }
+  },
+  "Hollow Body Hold": {
+   "muscles": "Front of belly (rectus abdominis), deep core under it (transverse abdominis), sides of your waist (obliques), hip flexors",
+   "feel": "Your abs, the front of your hips, and your thighs",
+   "fix": "Your lower back arching off the floor. Bend your knees more or bring your arms back toward your thighs, and end the hold when your back lifts. Stop if your lower back arches.",
+   "cues": {
+    "feel": {
+     "id": "feel-hollow-body-hold",
+     "text": "You should feel it in: Your abs, the front of your hips, and your thighs"
+    },
+    "fix": {
+     "id": "fix-hollow-body-hold",
+     "text": "Should not feel, or fix: Your lower back arching off the floor. Bend your knees more or bring your arms back toward your thighs, and end the hold when your back lifts. Stop if your lower back arches."
     }
    }
   },
@@ -4292,21 +4778,6 @@ window.CONTENT = {
     }
    }
   },
-  "Wall Scapular Pushups": {
-   "muscles": "Along your ribs, under your armpits (serratus anterior)",
-   "feel": "Muscles along your ribs",
-   "fix": "Elbows bending. Keep them locked.",
-   "cues": {
-    "feel": {
-     "id": "feel-scapular-pushups",
-     "text": "You should feel it in: Muscles along your ribs"
-    },
-    "fix": {
-     "id": "fix-scapular-pushups",
-     "text": "Should not feel, or fix: Elbows bending. Keep them locked."
-    }
-   }
-  },
   "Plank Hip Raises": {
    "muscles": "Front of belly (rectus abdominis), deep core under it (transverse abdominis), shoulder muscles that hold you steady",
    "feel": "Belly (core) and shoulders",
@@ -4364,6 +4835,111 @@ window.CONTENT = {
     "fix": {
      "id": "fix-glute-bridges",
      "text": "Should not feel, or fix: Cramp in the back of your legs. Move your feet closer to your glutes, about 6–8 inches away, push through your heels, and squeeze your glutes."
+    }
+   }
+  },
+  "Single-Leg Balance": {
+   "muscles": "Standing-leg and hip muscles (including the side of the hip, gluteus medius), calf and ankle muscles, deep core",
+   "feel": "Your standing leg, hip, and ankle working to hold you steady",
+   "fix": "Your standing hip dropping, your body leaning, or holding your breath. Keep the counter within reach and your standing hip level.",
+   "cues": {
+    "feel": {
+     "id": "feel-single-leg-balance",
+     "text": "You should feel it in: Your standing leg, hip, and ankle working to hold you steady"
+    },
+    "fix": {
+     "id": "fix-single-leg-balance",
+     "text": "Should not feel, or fix: Your standing hip dropping, your body leaning, or holding your breath. Keep the counter within reach and your standing hip level."
+    }
+   }
+  },
+  "Cross-Body Dumbbell Pickup": {
+   "muscles": "Back of thigh (hamstrings), buttocks (glutes), muscles along the spine (erector spinae), sides of your waist (obliques)",
+   "feel": "Back of your thighs, glutes, and the sides of your waist",
+   "fix": "Your lower back rounding or twisting, or your knees locking. Hinge at your hips with soft knees, turn from your mid-back, and keep the dumbbell close.",
+   "cues": {
+    "feel": {
+     "id": "feel-cross-body-dumbbell-pickup",
+     "text": "You should feel it in: Back of your thighs, glutes, and the sides of your waist"
+    },
+    "fix": {
+     "id": "fix-cross-body-dumbbell-pickup",
+     "text": "Should not feel, or fix: Your lower back rounding or twisting, or your knees locking. Hinge at your hips with soft knees, turn from your mid-back, and keep the dumbbell close."
+    }
+   }
+  },
+  "Wall Ankle Mobilization": {
+   "muscles": "Calf and ankle (soleus and gastrocnemius)",
+   "feel": "The back of your ankle and calf",
+   "fix": "Your front heel lifting, or pinching at the front of your ankle. Keep your heel down and stop at a slight pull.",
+   "cues": {
+    "feel": {
+     "id": "feel-wall-ankle-mobilization",
+     "text": "You should feel it in: The back of your ankle and calf"
+    },
+    "fix": {
+     "id": "fix-wall-ankle-mobilization",
+     "text": "Should not feel, or fix: Your front heel lifting, or pinching at the front of your ankle. Keep your heel down and stop at a slight pull."
+    }
+   }
+  },
+  "Quadruped Rotation": {
+   "muscles": "Mid-back rotators and shoulder blade muscles",
+   "feel": "A gentle turn through your mid-back",
+   "fix": "Your hips shifting or your lower back twisting. Keep your hips still and turn from your mid-back.",
+   "cues": {
+    "feel": {
+     "id": "feel-quadruped-rotation",
+     "text": "You should feel it in: A gentle turn through your mid-back"
+    },
+    "fix": {
+     "id": "fix-quadruped-rotation",
+     "text": "Should not feel, or fix: Your hips shifting or your lower back twisting. Keep your hips still and turn from your mid-back."
+    }
+   }
+  },
+  "Runner's Lunge With Rotation": {
+   "muscles": "Front of hip (hip flexors), buttocks (glutes), inner thigh, mid-back",
+   "feel": "The hip of your back leg, your inner thigh, and your mid-back",
+   "fix": "Your front knee drifting past your ankle, or your lower back arching. Rest your back knee on the floor to make it easier.",
+   "cues": {
+    "feel": {
+     "id": "feel-runner-s-lunge-with-rotation",
+     "text": "You should feel it in: The hip of your back leg, your inner thigh, and your mid-back"
+    },
+    "fix": {
+     "id": "fix-runner-s-lunge-with-rotation",
+     "text": "Should not feel, or fix: Your front knee drifting past your ankle, or your lower back arching. Rest your back knee on the floor to make it easier."
+    }
+   }
+  },
+  "Standing Rotation": {
+   "muscles": "Sides of your waist (obliques), mid-back",
+   "feel": "A turn through your mid-back and the sides of your waist",
+   "fix": "Your lower back arching or your hips swinging. Keep your belly tight and turn from your mid-back.",
+   "cues": {
+    "feel": {
+     "id": "feel-standing-rotation",
+     "text": "You should feel it in: A turn through your mid-back and the sides of your waist"
+    },
+    "fix": {
+     "id": "fix-standing-rotation",
+     "text": "Should not feel, or fix: Your lower back arching or your hips swinging. Keep your belly tight and turn from your mid-back."
+    }
+   }
+  },
+  "Standing Reach and Pulls": {
+   "muscles": "Sides of your trunk (obliques and lats), shoulders",
+   "feel": "A stretch along the side of your body and your reaching arm",
+   "fix": "Leaning forward or backward, or your lower back arching. Reach up and over to the side without twisting.",
+   "cues": {
+    "feel": {
+     "id": "feel-standing-reach-and-pulls",
+     "text": "You should feel it in: A stretch along the side of your body and your reaching arm"
+    },
+    "fix": {
+     "id": "fix-standing-reach-and-pulls",
+     "text": "Should not feel, or fix: Leaning forward or backward, or your lower back arching. Reach up and over to the side without twisting."
     }
    }
   }
@@ -5067,6 +5643,54 @@ window.CONTENT = {
    "who": "Both"
   },
   {
+   "id": "section-mobility",
+   "text": "Mobility routine.",
+   "where": "Start of the Mobility Routine",
+   "who": "Both"
+  },
+  {
+   "id": "speed-start",
+   "text": "Speed intervals.",
+   "where": "Start of Speed Intervals",
+   "who": "Both"
+  },
+  {
+   "id": "speed-moderate",
+   "text": "Moderate.",
+   "where": "Speed Intervals: moderate part",
+   "who": "Both"
+  },
+  {
+   "id": "speed-brisk",
+   "text": "Brisk.",
+   "where": "Speed Intervals: brisk part",
+   "who": "Both"
+  },
+  {
+   "id": "speed-easy",
+   "text": "Easy.",
+   "where": "Speed Intervals: easy part (week 13 on)",
+   "who": "Both"
+  },
+  {
+   "id": "speed-fast",
+   "text": "Fast push.",
+   "where": "Speed Intervals: fast push (week 13 on)",
+   "who": "Both"
+  },
+  {
+   "id": "switch-hands",
+   "text": "Switch hands.",
+   "where": "Switch hands (Suitcase Carry)",
+   "who": "Both"
+  },
+  {
+   "id": "swap-weights",
+   "text": "Swap the weights.",
+   "where": "Swap the weights (Mismatched Carry)",
+   "who": "Both"
+  },
+  {
    "id": "round-2",
    "text": "Round two.",
    "where": "Start of round 2",
@@ -5211,6 +5835,168 @@ window.CONTENT = {
    "who": "Both"
   },
   {
+   "id": "say-farmer-1",
+   "text": "A dumbbell in each hand at your sides. Stand tall and hold.",
+   "where": "Farmer's Carry ladder, step 1: Farmer's Hold, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-farmer-2",
+   "text": "A dumbbell in each hand, chest up, shoulders down. Walk slowly, then turn and walk back.",
+   "where": "Farmer's Carry ladder, step 2: Farmer's Carry, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-farmer-3",
+   "text": "One dumbbell in one hand. Walk without leaning, then switch hands.",
+   "where": "Farmer's Carry ladder, step 3: Suitcase Carry, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-farmer-4",
+   "text": "One heavier dumbbell, one lighter. Walk without leaning, then swap the weights.",
+   "where": "Farmer's Carry ladder, step 4: Mismatched Carry, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-crunch-1",
+   "text": "On your back, knees bent, hands behind your head. Breathe out and curl up. Uncurl slowly.",
+   "where": "Crunch ladder, step 1: Crunch, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-crunch-2",
+   "text": "Thighs straight up, hands on your thighs. Curl up toward your ankles, hold, lower slowly.",
+   "where": "Crunch ladder, step 2: Vertical Toe Touches, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-crunch-3",
+   "text": "Thighs up, knees bent. Elbow toward the opposite knee, hold, then switch.",
+   "where": "Crunch ladder, step 3: Supine Bicycle Crunches, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-deadbug-1",
+   "text": "On your back, knees bent 90°. Lower one foot to tap, lift it back. Switch legs.",
+   "where": "Dead Bug ladder, step 1: Toe Taps, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-deadbug-2",
+   "text": "On your back, knees bent 90°. Lower both feet to tap, lift them back. Back flat.",
+   "where": "Dead Bug ladder, step 2: Double Toe Taps, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-deadbug-3",
+   "text": "Knees over hips, elbows bent. Reach one arm back as the opposite leg lowers. Tap, return, switch.",
+   "where": "Dead Bug ladder, step 3: Dead Bug with Taps, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-deadbug-4",
+   "text": "Arms up, knees over hips, back flat. Extend one arm and the opposite leg, return, switch.",
+   "where": "Dead Bug ladder, step 4: Dead Bug, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-deadbug-5",
+   "text": "Arms and legs straight up. Lower one arm and the opposite leg slowly, return, switch.",
+   "where": "Dead Bug ladder, step 5: Straight-Limb Dead Bug, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-deadbug-6",
+   "text": "On your back, ribs down. Lift your shoulders, arms by your thighs, knees in. Hold.",
+   "where": "Dead Bug ladder, step 6: Hollow Body Tuck Hold, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-deadbug-7",
+   "text": "From the tuck, reach your legs out and arms overhead. Back pressed down. Hold.",
+   "where": "Dead Bug ladder, step 7: Hollow Body Hold, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-xbody-1",
+   "text": "Dumbbells outside your feet. Hinge, reach across, pick one up, stand, and set it back. Switch hands.",
+   "where": "Cross-Body Dumbbell Pickup ladder, step 1: Cross-Body Dumbbell Pickup, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-balance-1",
+   "text": "Beside the counter, one hand on it. Lift one knee, look at one spot, and hold.",
+   "where": "Single-Leg Balance ladder, step 1: Single-Leg Stance, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-balance-2",
+   "text": "Arms out at shoulder height, counter in reach. Lift one knee and hold.",
+   "where": "Single-Leg Balance ladder, step 2: Hands Free, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-balance-3",
+   "text": "Lift one knee. Follow your moving hand with your eyes, head still.",
+   "where": "Single-Leg Balance ladder, step 3: Eye Gaze, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-balance-4",
+   "text": "Lift one knee. Move your arms from shoulder height to overhead and back.",
+   "where": "Single-Leg Balance ladder, step 4: Arm Movements, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-balance-5",
+   "text": "Lift one knee, arms out. Turn your elbow toward the knee, back to center.",
+   "where": "Single-Leg Balance ladder, step 5: Torso Rotation, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-balance-6",
+   "text": "Stand on the soft surface, counter in reach. Lift one knee and hold.",
+   "where": "Single-Leg Balance ladder, step 6: Soft Surface, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-balance-7",
+   "text": "On the soft surface, lift one knee and turn your elbow toward it.",
+   "where": "Single-Leg Balance ladder, step 7: Soft Surface with Rotation, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-mobility-wall-ankle-mobilization",
+   "text": "Hands on the wall, front toes near it. Heel down, drive your knee toward the wall.",
+   "where": "Mobility Routine: Wall Ankle Mobilization, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-mobility-quadruped-rotation",
+   "text": "Hands and knees, one hand behind your head. Lift that elbow to the ceiling, then return.",
+   "where": "Mobility Routine: Quadruped Rotation, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-mobility-runner-s-lunge-with-rotation",
+   "text": "Lunge with hands by your front foot. Reach that arm up and turn, then return.",
+   "where": "Mobility Routine: Runner's Lunge With Rotation, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-mobility-standing-rotation",
+   "text": "One foot back. Turn toward your front inner thigh and return.",
+   "where": "Mobility Routine: Standing Rotation, short line",
+   "who": "Both"
+  },
+  {
+   "id": "say-mobility-standing-reach-and-pulls",
+   "text": "One foot back, elbow bent. Reach that arm overhead and bend to the side.",
+   "where": "Mobility Routine: Standing Reach and Pulls, short line",
+   "who": "Both"
+  },
+  {
    "id": "first-toward-the-wall",
    "text": "First move: toward the wall.",
    "where": "Sets 2 and up: the first move of a move",
@@ -5325,36 +6111,6 @@ window.CONTENT = {
    "who": "Both"
   },
   {
-   "id": "say-scap-1",
-   "text": "Hands on the wall, arms straight. Let your chest sink as your shoulder blades squeeze. Push the wall away. Elbows stay straight.",
-   "where": "Scapular Pushups ladder, step 1: Wall Scapular Pushups, short line",
-   "who": "Both"
-  },
-  {
-   "id": "say-scap-2",
-   "text": "Plank on your knees, arms straight. Let your chest sink, then round your upper back up. Elbows stay straight.",
-   "where": "Scapular Pushups ladder, step 2: From Your Knees, short line",
-   "who": "Both"
-  },
-  {
-   "id": "say-scap-3",
-   "text": "Plank on your toes, hands under your shoulders, fingers forward. Let your chest sink, then round your upper back up. Elbows stay straight.",
-   "where": "Scapular Pushups ladder, step 3: From Your Toes, short line",
-   "who": "Both"
-  },
-  {
-   "id": "say-taps-1",
-   "text": "Plank on your knees, hands under your shoulders. Tap the opposite shoulder, switch hands every tap. Hips still.",
-   "where": "Plank Shoulder Taps ladder, step 1: From Your Knees, short line",
-   "who": "Both"
-  },
-  {
-   "id": "say-taps-2",
-   "text": "Plank on your toes, hands under your shoulders. Tap the opposite shoulder, switch hands every tap. Hips still.",
-   "where": "Plank Shoulder Taps ladder, step 2: Plank Shoulder Taps, short line",
-   "who": "Both"
-  },
-  {
    "id": "say-row-1",
    "text": "Face down, arms forward. Lift your chest, pull your elbows to your sides, then reach forward again.",
    "where": "Single-Arm Rows ladder, step 1: Pull-Up Superman, short line",
@@ -5439,12 +6195,6 @@ window.CONTENT = {
    "who": "Both"
   },
   {
-   "id": "say-curl-1",
-   "text": "On your back, one knee bent, hands under your lower back. Lift your head and shoulders a little. Hold, lower slowly.",
-   "where": "Curl-Ups ladder, step 1: Curl-Ups, short line",
-   "who": "Both"
-  },
-  {
    "id": "say-hipraise-1",
    "text": "Forearms and toes, elbows under your shoulders. Lift your hips into an upside-down V. Lower back to the plank.",
    "where": "Plank Hip Raises ladder, step 1: Plank Hip Raises, short line",
@@ -5479,36 +6229,6 @@ window.CONTENT = {
    "text": "Side star plank, move your top arm and leg up and down while you hold.",
    "where": "Side Plank ladder, step 5: Side Star Plank with Movement, short line",
    "who": "His"
-  },
-  {
-   "id": "say-bird-1",
-   "text": "Hands and knees set wide. Reach one arm and the opposite leg out. Hold, back flat.",
-   "where": "Bird Dog ladder, step 1: Wider Base, short line",
-   "who": "Both"
-  },
-  {
-   "id": "say-bird-2",
-   "text": "Hands under your shoulders, knees under your hips, belly tight. Reach one arm forward and the opposite leg back. Hold, back flat.",
-   "where": "Bird Dog ladder, step 2: Bird Dog, short line",
-   "who": "Both"
-  },
-  {
-   "id": "say-bird-3",
-   "text": "Hands and knees closer together. Reach one arm and the opposite leg out. Hold, back flat.",
-   "where": "Bird Dog ladder, step 3: Narrow Base, short line",
-   "who": "Both"
-  },
-  {
-   "id": "say-bird-4",
-   "text": "Face down, arms forward. Lift your arms, chest and legs a few inches. Eyes on the floor. Hold.",
-   "where": "Bird Dog ladder, step 4: Superman Hold, short line",
-   "who": "Both"
-  },
-  {
-   "id": "say-bird-5",
-   "text": "Band above your knees, knees apart. Lift your arms, chest and legs. Hold.",
-   "where": "Bird Dog ladder, step 5: Banded Superman, short line",
-   "who": "Both"
   },
   {
    "id": "say-squats-1",
@@ -5739,18 +6459,6 @@ window.CONTENT = {
    "who": "Both"
   },
   {
-   "id": "first-in-your-chest-sinks-toward-the-wall",
-   "text": "First move: in (your chest sinks toward the wall).",
-   "where": "Sets 2 and up: the first move of a move",
-   "who": "Both"
-  },
-  {
-   "id": "first-down-your-chest-sinks",
-   "text": "First move: down (your chest sinks).",
-   "where": "Sets 2 and up: the first move of a move",
-   "who": "Both"
-  },
-  {
    "id": "first-up",
    "text": "First move: up.",
    "where": "Sets 2 and up: the first move of a move",
@@ -5769,27 +6477,15 @@ window.CONTENT = {
    "who": "Both"
   },
   {
-   "id": "feel-scapular-pushups",
-   "text": "You should feel it in: Muscles along your ribs",
-   "where": "What you should feel: Scapular Pushups",
+   "id": "feel-farmer-s-carry",
+   "text": "You should feel it in: Your hands and forearms, shoulders, upper back, and abs",
+   "where": "What you should feel: Farmer's Carry",
    "who": "Both"
   },
   {
-   "id": "fix-scapular-pushups",
-   "text": "Should not feel, or fix: Elbows bending. Keep them locked.",
-   "where": "Should not feel, or fix: Scapular Pushups",
-   "who": "Both"
-  },
-  {
-   "id": "feel-plank-shoulder-taps",
-   "text": "You should feel it in: Abs, sides of your waist, and shoulders",
-   "where": "What you should feel: Plank Shoulder Taps",
-   "who": "Both"
-  },
-  {
-   "id": "fix-plank-shoulder-taps",
-   "text": "Should not feel, or fix: Hips rocking side to side. Slow down and keep your hips still.",
-   "where": "Should not feel, or fix: Plank Shoulder Taps",
+   "id": "fix-farmer-s-carry",
+   "text": "Should not feel, or fix: Your body leaning to one side, your shoulders shrugging, or your lower back arching. Stand tall with your ribs down and shoulders level, and put the weights down if your form slips.",
+   "where": "Should not feel, or fix: Farmer's Carry",
    "who": "Both"
   },
   {
@@ -5805,15 +6501,39 @@ window.CONTENT = {
    "who": "Both"
   },
   {
-   "id": "feel-curl-ups",
+   "id": "feel-crunch",
    "text": "You should feel it in: Your abs",
-   "where": "What you should feel: Curl-Ups",
+   "where": "What you should feel: Crunch",
    "who": "Both"
   },
   {
-   "id": "fix-curl-ups",
-   "text": "Should not feel, or fix: Your lower back bending, chin tucking, or head tilting back. Keep your hands under your lower back.",
-   "where": "Should not feel, or fix: Curl-Ups",
+   "id": "fix-crunch",
+   "text": "Should not feel, or fix: Your hip flexors doing the lifting, pulling on your head, or your lower back arching. Move slowly and keep your neck relaxed. Stop if your lower back arches.",
+   "where": "Should not feel, or fix: Crunch",
+   "who": "Both"
+  },
+  {
+   "id": "feel-vertical-toe-touches",
+   "text": "You should feel it in: Your abs",
+   "where": "What you should feel: Vertical Toe Touches",
+   "who": "Both"
+  },
+  {
+   "id": "fix-vertical-toe-touches",
+   "text": "Should not feel, or fix: Your thighs moving past vertical, your head pulling forward, or your lower back arching. Keep your thighs vertical. Stop if your lower back arches.",
+   "where": "Should not feel, or fix: Vertical Toe Touches",
+   "who": "Both"
+  },
+  {
+   "id": "feel-supine-bicycle-crunches",
+   "text": "You should feel it in: Your abs and the sides of your waist",
+   "where": "What you should feel: Supine Bicycle Crunches",
+   "who": "Both"
+  },
+  {
+   "id": "fix-supine-bicycle-crunches",
+   "text": "Should not feel, or fix: Pulling on your head, turning from your hips instead of your trunk, or your lower back arching. Go slowly. Stop if your lower back arches.",
+   "where": "Should not feel, or fix: Supine Bicycle Crunches",
    "who": "Both"
   },
   {
@@ -5826,18 +6546,6 @@ window.CONTENT = {
    "id": "fix-side-plank",
    "text": "Should not feel, or fix: Hips turning or neck drifting. Keep your hips steady and gaze forward.",
    "where": "Should not feel, or fix: Side Plank",
-   "who": "Both"
-  },
-  {
-   "id": "feel-bird-dog",
-   "text": "You should feel it in: Back, glutes, and abs",
-   "where": "What you should feel: Bird Dog",
-   "who": "Both"
-  },
-  {
-   "id": "fix-bird-dog",
-   "text": "Should not feel, or fix: A shoulder or hip dropping and twisting your body, your lower back sagging, or your head lifting. Keep your hips level, look at the floor, and lower your arm and leg if your back sags.",
-   "where": "Should not feel, or fix: Bird Dog",
    "who": "Both"
   },
   {
@@ -6114,6 +6822,138 @@ window.CONTENT = {
    "id": "fix-glute-bridges",
    "text": "Should not feel, or fix: Cramp in the back of your legs. Move your feet closer to your glutes, about 6–8 inches away, push through your heels, and squeeze your glutes.",
    "where": "Should not feel, or fix: Glute Bridges",
+   "who": "Both"
+  },
+  {
+   "id": "feel-toe-taps",
+   "text": "You should feel it in: Your lower abs",
+   "where": "What you should feel: Toe Taps",
+   "who": "Both"
+  },
+  {
+   "id": "fix-toe-taps",
+   "text": "Should not feel, or fix: Your lower back arching off the floor. Stop lowering your foot where your back starts to lift, and keep your ribs down. Stop if your lower back arches.",
+   "where": "Should not feel, or fix: Toe Taps",
+   "who": "Both"
+  },
+  {
+   "id": "feel-double-toe-taps",
+   "text": "You should feel it in: Your lower abs and the front of your hips",
+   "where": "What you should feel: Double Toe Taps",
+   "who": "Both"
+  },
+  {
+   "id": "fix-double-toe-taps",
+   "text": "Should not feel, or fix: Your lower back arching off the floor. Lower your feet only part of the way, or go back to Toe Taps. Stop if your lower back arches.",
+   "where": "Should not feel, or fix: Double Toe Taps",
+   "who": "Both"
+  },
+  {
+   "id": "feel-dead-bug",
+   "text": "You should feel it in: Your abs and the front of your hips, working to keep your back flat",
+   "where": "What you should feel: Dead Bug",
+   "who": "Both"
+  },
+  {
+   "id": "fix-dead-bug",
+   "text": "Should not feel, or fix: Your lower back arching, jerky or fast movement, reaching too far, or holding your breath. Stop short of the floor and move slowly. Stop if your lower back arches.",
+   "where": "Should not feel, or fix: Dead Bug",
+   "who": "Both"
+  },
+  {
+   "id": "feel-hollow-body-hold",
+   "text": "You should feel it in: Your abs, the front of your hips, and your thighs",
+   "where": "What you should feel: Hollow Body Hold",
+   "who": "Both"
+  },
+  {
+   "id": "fix-hollow-body-hold",
+   "text": "Should not feel, or fix: Your lower back arching off the floor. Bend your knees more or bring your arms back toward your thighs, and end the hold when your back lifts. Stop if your lower back arches.",
+   "where": "Should not feel, or fix: Hollow Body Hold",
+   "who": "Both"
+  },
+  {
+   "id": "feel-single-leg-balance",
+   "text": "You should feel it in: Your standing leg, hip, and ankle working to hold you steady",
+   "where": "What you should feel: Single-Leg Balance",
+   "who": "Both"
+  },
+  {
+   "id": "fix-single-leg-balance",
+   "text": "Should not feel, or fix: Your standing hip dropping, your body leaning, or holding your breath. Keep the counter within reach and your standing hip level.",
+   "where": "Should not feel, or fix: Single-Leg Balance",
+   "who": "Both"
+  },
+  {
+   "id": "feel-cross-body-dumbbell-pickup",
+   "text": "You should feel it in: Back of your thighs, glutes, and the sides of your waist",
+   "where": "What you should feel: Cross-Body Dumbbell Pickup",
+   "who": "Both"
+  },
+  {
+   "id": "fix-cross-body-dumbbell-pickup",
+   "text": "Should not feel, or fix: Your lower back rounding or twisting, or your knees locking. Hinge at your hips with soft knees, turn from your mid-back, and keep the dumbbell close.",
+   "where": "Should not feel, or fix: Cross-Body Dumbbell Pickup",
+   "who": "Both"
+  },
+  {
+   "id": "feel-wall-ankle-mobilization",
+   "text": "You should feel it in: The back of your ankle and calf",
+   "where": "What you should feel: Wall Ankle Mobilization",
+   "who": "Both"
+  },
+  {
+   "id": "fix-wall-ankle-mobilization",
+   "text": "Should not feel, or fix: Your front heel lifting, or pinching at the front of your ankle. Keep your heel down and stop at a slight pull.",
+   "where": "Should not feel, or fix: Wall Ankle Mobilization",
+   "who": "Both"
+  },
+  {
+   "id": "feel-quadruped-rotation",
+   "text": "You should feel it in: A gentle turn through your mid-back",
+   "where": "What you should feel: Quadruped Rotation",
+   "who": "Both"
+  },
+  {
+   "id": "fix-quadruped-rotation",
+   "text": "Should not feel, or fix: Your hips shifting or your lower back twisting. Keep your hips still and turn from your mid-back.",
+   "where": "Should not feel, or fix: Quadruped Rotation",
+   "who": "Both"
+  },
+  {
+   "id": "feel-runner-s-lunge-with-rotation",
+   "text": "You should feel it in: The hip of your back leg, your inner thigh, and your mid-back",
+   "where": "What you should feel: Runner's Lunge With Rotation",
+   "who": "Both"
+  },
+  {
+   "id": "fix-runner-s-lunge-with-rotation",
+   "text": "Should not feel, or fix: Your front knee drifting past your ankle, or your lower back arching. Rest your back knee on the floor to make it easier.",
+   "where": "Should not feel, or fix: Runner's Lunge With Rotation",
+   "who": "Both"
+  },
+  {
+   "id": "feel-standing-rotation",
+   "text": "You should feel it in: A turn through your mid-back and the sides of your waist",
+   "where": "What you should feel: Standing Rotation",
+   "who": "Both"
+  },
+  {
+   "id": "fix-standing-rotation",
+   "text": "Should not feel, or fix: Your lower back arching or your hips swinging. Keep your belly tight and turn from your mid-back.",
+   "where": "Should not feel, or fix: Standing Rotation",
+   "who": "Both"
+  },
+  {
+   "id": "feel-standing-reach-and-pulls",
+   "text": "You should feel it in: A stretch along the side of your body and your reaching arm",
+   "where": "What you should feel: Standing Reach and Pulls",
+   "who": "Both"
+  },
+  {
+   "id": "fix-standing-reach-and-pulls",
+   "text": "Should not feel, or fix: Leaning forward or backward, or your lower back arching. Reach up and over to the side without twisting.",
+   "where": "Should not feel, or fix: Standing Reach and Pulls",
    "who": "Both"
   },
   {
@@ -6431,10 +7271,10 @@ window.CONTENT = {
    "his": {
     "tue": [
      15,
-     20,
-     20,
-     30,
-     20
+     15,
+     15,
+     15,
+     15
     ],
     "thu": [
      40,
@@ -6454,10 +7294,10 @@ window.CONTENT = {
    "her": {
     "tue": [
      15,
-     20,
-     25,
-     35,
-     40
+     15,
+     15,
+     15,
+     15
     ],
     "thu": [
      10,
@@ -6627,10 +7467,222 @@ window.CONTENT = {
      }
     }
    ]
+  },
+  "speed": {
+   "title": "Speed Intervals",
+   "blurb": "Tuesday's cardio, built up in stages to true speed work.",
+   "text": "This is Tuesday's cardio. Moderate means you can talk but not sing. Brisk means a clearly faster pace where you can still say a short sentence.",
+   "patterns": [
+    {
+     "weeks": "1–4",
+     "text": "3 min moderate, then 1 min brisk, repeated. Fill any leftover minutes at moderate."
+    },
+    {
+     "weeks": "5–8",
+     "text": "3 min moderate, then 2 min brisk, repeated."
+    },
+    {
+     "weeks": "9–12",
+     "text": "3 min moderate, then 3 min brisk, repeated."
+    },
+    {
+     "weeks": "13 on",
+     "text": "90 seconds easy, then 30 seconds true fast push (counts double), repeated."
+    }
+   ],
+   "quick": "Do them on the treadmill, outside, or in place with Quick Feet for the brisk part. Quick Feet: stand tall with soft knees and take small, fast steps on the balls of your feet, feet low, landing quietly, arms bent and pumping. No jumping. Do 10–15 seconds at a time, then March in Place until the brisk part ends.",
+   "phases": [
+    [
+     [
+      "moderate",
+      180
+     ],
+     [
+      "brisk",
+      60
+     ]
+    ],
+    [
+     [
+      "moderate",
+      180
+     ],
+     [
+      "brisk",
+      120
+     ]
+    ],
+    [
+     [
+      "moderate",
+      180
+     ],
+     [
+      "brisk",
+      180
+     ]
+    ],
+    [
+     [
+      "easy",
+      90
+     ],
+     [
+      "fast",
+      30
+     ]
+    ]
+   ],
+   "fill": [
+    "moderate",
+    "moderate",
+    "moderate",
+    "easy"
+   ],
+   "names": {
+    "moderate": "Moderate",
+    "brisk": "Brisk",
+    "easy": "Easy",
+    "fast": "Fast push"
+   }
   }
  },
  "plan": {
   "start": "2026-12-07",
   "bracket": 4
+ },
+ "mobility": {
+  "title": "Mobility Routine",
+  "blurb": "Loosens your ankles, hips, and mid-back before cardio.",
+  "text": "This is about 6 minutes, done on Tue, Thu and Sat before your cardio. Do 10 reps per side, with about 10 seconds to get into position and to switch.",
+  "reps": 10,
+  "repSec": 2,
+  "moves": [
+   {
+    "key": "wall-ankle-mobilization",
+    "name": "Wall Ankle Mobilization",
+    "targets": "The back of your ankle and calf",
+    "how": "Facing a wall with your hands on it, one foot forward with its toes about 3 inches from the wall and the other behind you. Keep the front heel down and drive that knee forward over your second toe toward the wall. Do all reps, then switch.",
+    "row": "Wall Ankle Mobilization",
+    "cues": {
+     "how": {
+      "id": "mobility-wall-ankle-mobilization-how",
+      "text": "Facing a wall with your hands on it, one foot forward with its toes about 3 inches from the wall and the other behind you. Keep the front heel down and drive that knee forward over your second toe toward the wall. Do all reps, then switch."
+     },
+     "feel": {
+      "id": "feel-wall-ankle-mobilization",
+      "text": "You should feel it in: The back of your ankle and calf"
+     },
+     "fix": {
+      "id": "fix-wall-ankle-mobilization",
+      "text": "Should not feel, or fix: Your front heel lifting, or pinching at the front of your ankle. Keep your heel down and stop at a slight pull."
+     },
+     "say": {
+      "id": "say-mobility-wall-ankle-mobilization",
+      "text": "Hands on the wall, front toes near it. Heel down, drive your knee toward the wall."
+     }
+    }
+   },
+   {
+    "key": "quadruped-rotation",
+    "name": "Quadruped Rotation",
+    "targets": "A gentle turn through your mid-back",
+    "how": "On hands and knees, right hand behind your head. Rotate and lift that elbow toward the ceiling, then return. Move from your mid-back, hips still. Do all reps, then switch.",
+    "row": "Quadruped Rotation",
+    "cues": {
+     "how": {
+      "id": "mobility-quadruped-rotation-how",
+      "text": "On hands and knees, right hand behind your head. Rotate and lift that elbow toward the ceiling, then return. Move from your mid-back, hips still. Do all reps, then switch."
+     },
+     "feel": {
+      "id": "feel-quadruped-rotation",
+      "text": "You should feel it in: A gentle turn through your mid-back"
+     },
+     "fix": {
+      "id": "fix-quadruped-rotation",
+      "text": "Should not feel, or fix: Your hips shifting or your lower back twisting. Keep your hips still and turn from your mid-back."
+     },
+     "say": {
+      "id": "say-mobility-quadruped-rotation",
+      "text": "Hands and knees, one hand behind your head. Lift that elbow to the ceiling, then return."
+     }
+    }
+   },
+   {
+    "key": "runner-s-lunge-with-rotation",
+    "name": "Runner's Lunge With Rotation",
+    "targets": "The hip of your back leg, your inner thigh, and your mid-back",
+    "how": "Left foot forward, left ankle under the knee, right leg back, a hand on each side of your front foot. Easier: rest the back knee on the floor. Reach your left arm overhead and rotate toward your left inner thigh, then return. Do all reps, then switch.",
+    "row": "Runner's Lunge With Rotation",
+    "cues": {
+     "how": {
+      "id": "mobility-runner-s-lunge-with-rotation-how",
+      "text": "Left foot forward, left ankle under the knee, right leg back, a hand on each side of your front foot. Easier: rest the back knee on the floor. Reach your left arm overhead and rotate toward your left inner thigh, then return. Do all reps, then switch."
+     },
+     "feel": {
+      "id": "feel-runner-s-lunge-with-rotation",
+      "text": "You should feel it in: The hip of your back leg, your inner thigh, and your mid-back"
+     },
+     "fix": {
+      "id": "fix-runner-s-lunge-with-rotation",
+      "text": "Should not feel, or fix: Your front knee drifting past your ankle, or your lower back arching. Rest your back knee on the floor to make it easier."
+     },
+     "say": {
+      "id": "say-mobility-runner-s-lunge-with-rotation",
+      "text": "Lunge with hands by your front foot. Reach that arm up and turn, then return."
+     }
+    }
+   },
+   {
+    "key": "standing-rotation",
+    "name": "Standing Rotation",
+    "targets": "A turn through your mid-back and the sides of your waist",
+    "how": "Right foot back, on the ball of that foot. Right arm up with a soft elbow, left arm long and down. Rotate toward your left inner thigh and return. Do all reps, then switch.",
+    "row": "Standing Rotation",
+    "cues": {
+     "how": {
+      "id": "mobility-standing-rotation-how",
+      "text": "Right foot back, on the ball of that foot. Right arm up with a soft elbow, left arm long and down. Rotate toward your left inner thigh and return. Do all reps, then switch."
+     },
+     "feel": {
+      "id": "feel-standing-rotation",
+      "text": "You should feel it in: A turn through your mid-back and the sides of your waist"
+     },
+     "fix": {
+      "id": "fix-standing-rotation",
+      "text": "Should not feel, or fix: Your lower back arching or your hips swinging. Keep your belly tight and turn from your mid-back."
+     },
+     "say": {
+      "id": "say-mobility-standing-rotation",
+      "text": "One foot back. Turn toward your front inner thigh and return."
+     }
+    }
+   },
+   {
+    "key": "standing-reach-and-pulls",
+    "name": "Standing Reach and Pulls",
+    "targets": "A stretch along the side of your body and your reaching arm",
+    "how": "Right foot back, on the ball of that foot. Bend your right elbow to 90° and keep your left arm straight. Reach your right arm overhead while side-bending toward the left. Do all reps, then switch.",
+    "row": "Standing Reach and Pulls",
+    "cues": {
+     "how": {
+      "id": "mobility-standing-reach-and-pulls-how",
+      "text": "Right foot back, on the ball of that foot. Bend your right elbow to 90° and keep your left arm straight. Reach your right arm overhead while side-bending toward the left. Do all reps, then switch."
+     },
+     "feel": {
+      "id": "feel-standing-reach-and-pulls",
+      "text": "You should feel it in: A stretch along the side of your body and your reaching arm"
+     },
+     "fix": {
+      "id": "fix-standing-reach-and-pulls",
+      "text": "Should not feel, or fix: Leaning forward or backward, or your lower back arching. Reach up and over to the side without twisting."
+     },
+     "say": {
+      "id": "say-mobility-standing-reach-and-pulls",
+      "text": "One foot back, elbow bent. Reach that arm overhead and bend to the side."
+     }
+    }
+   }
+  ]
  }
 };
