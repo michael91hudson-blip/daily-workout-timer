@@ -266,11 +266,11 @@ window.CONTENT = {
       "ladder": "farmer",
       "name": "Farmer's Carry",
       "amount": "20 sec",
-      "show": "Works with: dumbbells, one in each hand. Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging.",
-      "see": null,
+      "show": "Works with: dumbbells, one in each hand. Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down, away from your ears, and slightly back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging.",
+      "see": "acefitness.org/resources/everyone/exercise-library/359/farmer-s-carry",
       "how": {
        "id": "how-farmer-2",
-       "text": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging."
+       "text": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down, away from your ears, and slightly back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging."
       },
       "easier": "Farmer's Hold",
       "easierSteps": [
@@ -281,17 +281,17 @@ window.CONTENT = {
       ],
       "row": "Farmer's Carry",
       "start": 2,
-      "startLine": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back."
+      "startLine": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down, away from your ears, and slightly back."
      },
      "his": {
       "ladder": "farmer",
       "name": "Farmer's Carry",
       "amount": "20 sec",
-      "show": "Works with: dumbbells, one in each hand. Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging.",
-      "see": null,
+      "show": "Works with: dumbbells, one in each hand. Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down, away from your ears, and slightly back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging.",
+      "see": "acefitness.org/resources/everyone/exercise-library/359/farmer-s-carry",
       "how": {
        "id": "how-farmer-2",
-       "text": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging."
+       "text": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down, away from your ears, and slightly back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging."
       },
       "easier": "Farmer's Hold",
       "easierSteps": [
@@ -302,7 +302,7 @@ window.CONTENT = {
       ],
       "row": "Farmer's Carry",
       "start": 2,
-      "startLine": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back."
+      "startLine": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down, away from your ears, and slightly back."
      }
     },
     {
@@ -355,7 +355,7 @@ window.CONTENT = {
       "name": "Crunch",
       "amount": "8–15",
       "show": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up. Do it: 1. Breathe out, brace your belly, and tuck your chin slightly. 2. Curl up by drawing your ribs toward your pelvis until your upper back lifts off the floor. Hold briefly. 3. Breathe in and slowly uncurl. One rep is: up and back down once. Keep: feet, tailbone and lower back on the floor. Move slowly, don't pull on your head, and don't let your hip flexors do the lifting.",
-      "see": null,
+      "see": "acefitness.org/resources/everyone/exercise-library/52/crunch",
       "how": {
        "id": "how-crunch-1",
        "text": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up. Do it: 1. Breathe out, brace your belly, and tuck your chin slightly. 2. Curl up by drawing your ribs toward your pelvis until your upper back lifts off the floor. Hold briefly. 3. Breathe in and slowly uncurl. One rep is: up and back down once. Keep: feet, tailbone and lower back on the floor. Move slowly, don't pull on your head, and don't let your hip flexors do the lifting."
@@ -375,7 +375,7 @@ window.CONTENT = {
       "name": "Crunch",
       "amount": "8–15",
       "show": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up. Do it: 1. Breathe out, brace your belly, and tuck your chin slightly. 2. Curl up by drawing your ribs toward your pelvis until your upper back lifts off the floor. Hold briefly. 3. Breathe in and slowly uncurl. One rep is: up and back down once. Keep: feet, tailbone and lower back on the floor. Move slowly, don't pull on your head, and don't let your hip flexors do the lifting.",
-      "see": null,
+      "see": "acefitness.org/resources/everyone/exercise-library/52/crunch",
       "how": {
        "id": "how-crunch-1",
        "text": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up. Do it: 1. Breathe out, brace your belly, and tuck your chin slightly. 2. Curl up by drawing your ribs toward your pelvis until your upper back lifts off the floor. Hold briefly. 3. Breathe in and slowly uncurl. One rep is: up and back down once. Keep: feet, tailbone and lower back on the floor. Move slowly, don't pull on your head, and don't let your hip flexors do the lifting."
@@ -437,7 +437,7 @@ window.CONTENT = {
       "name": "Toe Taps",
       "amount": "8–15/side",
       "show": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower one foot until your toes tap the floor, keeping that knee bent 90°. 2. Breathe in and lift it back to the start. 3. Switch legs with every rep. One rep is: one tap. Count each leg's taps separately. Keep: lower back flat and ribs down. Reach the foot down from the hip without bending the knee more.",
-      "see": null,
+      "see": "healthline.com/health/exercise-fitness/dead-bug-exercise",
       "how": {
        "id": "how-deadbug-1",
        "text": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower one foot until your toes tap the floor, keeping that knee bent 90°. 2. Breathe in and lift it back to the start. 3. Switch legs with every rep. One rep is: one tap. Count each leg's taps separately. Keep: lower back flat and ribs down. Reach the foot down from the hip without bending the knee more."
@@ -745,13 +745,13 @@ window.CONTENT = {
      "n": 6,
      "her": {
       "ladder": "calf",
-      "name": "Single-Leg Calf Raises",
-      "amount": "8–15/side",
-      "show": "Works with (optional): a dumbbell or kettlebell held in your free hand. Start with the lightest weight that lets you do 8–15 good reps. Set up: stand on one foot, holding the counter for balance. First move: up. Do it: 1. Push through the ball of your foot and lift your heel as high as is comfortable. 2. Pause, then lower your heel with control. 3. Do every rep on that foot, then switch. One rep is: heels up and back down once.",
+      "name": "Calf Raises with Dumbbells",
+      "amount": "8–15",
+      "show": "Works with: dumbbells, one in each hand. Start with the lightest weight that lets you do 8–15 good reps. Set up: stand with your feet hip-width apart, a dumbbell in each hand, palms facing your thighs, arms straight at your sides. Keep a hand near the counter for balance. First move: up. Do it: 1. Push through the balls of both feet and lift your heels as high as is comfortable. 2. Pause, then lower your heels with control. One rep is: heels up and back down once. Keep: arms straight, standing tall.",
       "see": null,
       "how": {
-       "id": "how-calf-2",
-       "text": "Set up: stand on one foot, holding the counter for balance. First move: up. Do it: 1. Push through the ball of your foot and lift your heel as high as is comfortable. 2. Pause, then lower your heel with control. 3. Do every rep on that foot, then switch. One rep is: heels up and back down once."
+       "id": "how-calf-6",
+       "text": "Set up: stand with your feet hip-width apart, a dumbbell in each hand, palms facing your thighs, arms straight at your sides. Keep a hand near the counter for balance. First move: up. Do it: 1. Push through the balls of both feet and lift your heels as high as is comfortable. 2. Pause, then lower your heels with control. One rep is: heels up and back down once. Keep: arms straight, standing tall."
       },
       "easier": "Two-leg calf raise",
       "easierSteps": [
@@ -760,9 +760,9 @@ window.CONTENT = {
         "n": 1
        }
       ],
-      "row": "Single-Leg Calf Raises",
+      "row": "Calf Raises with Dumbbells",
       "start": 2,
-      "startLine": "Set up: stand on one foot, holding the counter for balance. First move: up.",
+      "startLine": "Set up: stand with your feet hip-width apart, a dumbbell in each hand, palms facing your thighs, arms straight at your sides. Keep a hand near the counter for balance. First move: up.",
       "first": {
        "id": "first-up",
        "text": "First move: up."
@@ -782,11 +782,11 @@ window.CONTENT = {
       "easierSteps": [
        {
         "ladder": "calf",
-        "n": 2
+        "n": 3
        }
       ],
       "row": "Heel Off a Step",
-      "start": 3
+      "start": 4
      }
     },
     {
@@ -1115,7 +1115,7 @@ window.CONTENT = {
       "name": "Toe Taps",
       "amount": "8–15/side",
       "show": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower one foot until your toes tap the floor, keeping that knee bent 90°. 2. Breathe in and lift it back to the start. 3. Switch legs with every rep. One rep is: one tap. Count each leg's taps separately. Keep: lower back flat and ribs down. Reach the foot down from the hip without bending the knee more.",
-      "see": null,
+      "see": "healthline.com/health/exercise-fitness/dead-bug-exercise",
       "how": {
        "id": "how-deadbug-1",
        "text": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower one foot until your toes tap the floor, keeping that knee bent 90°. 2. Breathe in and lift it back to the start. 3. Switch legs with every rep. One rep is: one tap. Count each leg's taps separately. Keep: lower back flat and ribs down. Reach the foot down from the hip without bending the knee more."
@@ -1163,7 +1163,7 @@ window.CONTENT = {
       "name": "Single-Leg Balance",
       "amount": "20 sec/side",
       "show": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor. Do it: 1. Hold. 2. Switch legs. One rep is: one hold for the full time, per leg. Keep: standing hip level, back tall.",
-      "see": null,
+      "see": "acefitness.org/blog/5658/5-ways-to-progress-traditional-balance-exercises",
       "how": {
        "id": "how-balance-1",
        "text": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor. Do it: 1. Hold. 2. Switch legs. One rep is: one hold for the full time, per leg. Keep: standing hip level, back tall."
@@ -1179,7 +1179,7 @@ window.CONTENT = {
       "name": "Single-Leg Balance",
       "amount": "20 sec/side",
       "show": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor. Do it: 1. Hold. 2. Switch legs. One rep is: one hold for the full time, per leg. Keep: standing hip level, back tall.",
-      "see": null,
+      "see": "acefitness.org/blog/5658/5-ways-to-progress-traditional-balance-exercises",
       "how": {
        "id": "how-balance-1",
        "text": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor. Do it: 1. Hold. 2. Switch legs. One rep is: one hold for the full time, per leg. Keep: standing hip level, back tall."
@@ -1860,10 +1860,10 @@ window.CONTENT = {
     {
      "n": 2,
      "name": "Farmer's Carry",
-     "how": "Works with: dumbbells, one in each hand. Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging.",
+     "how": "Works with: dumbbells, one in each hand. Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down, away from your ears, and slightly back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging.",
      "note": "Both start",
-     "see": null,
-     "startLine": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back.",
+     "see": "acefitness.org/resources/everyone/exercise-library/359/farmer-s-carry",
+     "startLine": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down, away from your ears, and slightly back.",
      "tools": [
       "dumbbell"
      ],
@@ -1877,7 +1877,7 @@ window.CONTENT = {
      },
      "cue": {
       "id": "how-farmer-2",
-      "text": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down and back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging."
+      "text": "Set up: hold a dumbbell in each hand with a firm grip, palms facing your body, arms resting by your hips. Stand tall, chest up, ribs down, shoulders down, away from your ears, and slightly back. Do it: 1. Keep your back straight and walk slowly for the time. 2. At the end, turn around and walk back. 3. Put the weights down with control. One rep is: one carry for the full time. Keep: shoulders level, no leaning, no shrugging."
      },
      "say": {
       "id": "say-farmer-2",
@@ -2188,7 +2188,7 @@ window.CONTENT = {
    "short": "Calf Raises",
    "start": {
     "her": 2,
-    "his": 3
+    "his": 4
    },
    "steps": [
     {
@@ -2232,9 +2232,50 @@ window.CONTENT = {
     },
     {
      "n": 2,
+     "name": "Calf Raises with Dumbbells",
+     "how": "Works with: dumbbells, one in each hand. Start with the lightest weight that lets you do 8–15 good reps. Set up: stand with your feet hip-width apart, a dumbbell in each hand, palms facing your thighs, arms straight at your sides. Keep a hand near the counter for balance. First move: up. Do it: 1. Push through the balls of both feet and lift your heels as high as is comfortable. 2. Pause, then lower your heels with control. One rep is: heels up and back down once. Keep: arms straight, standing tall.",
+     "note": "Her start",
+     "see": null,
+     "startLine": "Set up: stand with your feet hip-width apart, a dumbbell in each hand, palms facing your thighs, arms straight at your sides. Keep a hand near the counter for balance. First move: up.",
+     "first": {
+      "id": "first-up",
+      "text": "First move: up."
+     },
+     "tools": [
+      "dumbbell"
+     ],
+     "cfg": {
+      "kind": "reps",
+      "seq": [
+       [
+        "UP",
+        1
+       ],
+       [
+        "PAUSE",
+        1
+       ],
+       [
+        "DOWN",
+        3
+       ]
+      ],
+      "side": false
+     },
+     "cue": {
+      "id": "how-calf-6",
+      "text": "Set up: stand with your feet hip-width apart, a dumbbell in each hand, palms facing your thighs, arms straight at your sides. Keep a hand near the counter for balance. First move: up. Do it: 1. Push through the balls of both feet and lift your heels as high as is comfortable. 2. Pause, then lower your heels with control. One rep is: heels up and back down once. Keep: arms straight, standing tall."
+     },
+     "say": {
+      "id": "say-calf-6",
+      "text": "A dumbbell in each hand, a hand near the counter. Lift both heels high, pause, lower slowly."
+     }
+    },
+    {
+     "n": 3,
      "name": "Single-Leg Calf Raises",
      "how": "Works with (optional): a dumbbell or kettlebell held in your free hand. Start with the lightest weight that lets you do 8–15 good reps. Set up: stand on one foot, holding the counter for balance. First move: up. Do it: 1. Push through the ball of your foot and lift your heel as high as is comfortable. 2. Pause, then lower your heel with control. 3. Do every rep on that foot, then switch. One rep is: heels up and back down once.",
-     "note": "Her start",
+     "note": "—",
      "see": null,
      "startLine": "Set up: stand on one foot, holding the counter for balance. First move: up.",
      "first": {
@@ -2273,7 +2314,7 @@ window.CONTENT = {
      }
     },
     {
-     "n": 3,
+     "n": 4,
      "name": "Heel Off a Step",
      "how": "Works with (optional): a dumbbell or kettlebell held in your free hand. Start with the lightest weight that lets you do 8–15 good reps. Stand on one foot with the front half of that foot on a step and the heel hanging off, holding the rail or the wall. Push through the ball of your foot to lift your heel, pause, then lower with control. One rep is: heels up and back down once.",
      "note": "His start",
@@ -2310,7 +2351,7 @@ window.CONTENT = {
      }
     },
     {
-     "n": 4,
+     "n": 5,
      "name": "Slow and Paused",
      "how": "The same move on the step, going up and down slowly and pausing at the top. One rep is: heels up and back down once.",
      "note": "Strong",
@@ -2344,7 +2385,7 @@ window.CONTENT = {
      }
     },
     {
-     "n": 5,
+     "n": 6,
      "name": "With a Dumbbell",
      "how": "Works with: a dumbbell or kettlebell held in one hand. Start with the lightest weight that lets you do 8–15 good reps. One rep is: heels up and back down once.",
      "note": "Ultimate",
@@ -2382,9 +2423,9 @@ window.CONTENT = {
     }
    ],
    "prefix": [
-    3,
     4,
-    5
+    5,
+    6
    ]
   },
   "plank": {
@@ -2469,7 +2510,7 @@ window.CONTENT = {
      "name": "Crunch",
      "how": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up. Do it: 1. Breathe out, brace your belly, and tuck your chin slightly. 2. Curl up by drawing your ribs toward your pelvis until your upper back lifts off the floor. Hold briefly. 3. Breathe in and slowly uncurl. One rep is: up and back down once. Keep: feet, tailbone and lower back on the floor. Move slowly, don't pull on your head, and don't let your hip flexors do the lifting.",
      "note": "Both start",
-     "see": null,
+     "see": "acefitness.org/resources/everyone/exercise-library/52/crunch",
      "startLine": "Set up: on your back, knees bent, feet flat, heels 12–18 inches from your tailbone. Hands behind your head, elbows pulled back without arching your lower back. First move: up.",
      "first": {
       "id": "first-up",
@@ -2509,7 +2550,7 @@ window.CONTENT = {
      "name": "Vertical Toe Touches",
      "how": "Set up: on your back, knees bent, feet flat, arms at your sides. Brace your belly and draw your shoulder blades back and down. Lift both feet and straighten your knees until your thighs are vertical, toes pointing away. Rest your hands on your thighs. Do it: 1. Breathe out and curl your upper body up, sliding your hands toward your ankles. 2. Hold about 5 seconds. 3. Lower slowly. One rep is: up, hold, and back down once. Keep: thighs vertical and never past it. Keep your lower back on the floor and your head in line with your upper spine.",
      "note": "Strong",
-     "see": null,
+     "see": "acefitness.org/resources/everyone/exercise-library/243/vertical-toe-touches",
      "startLine": "Set up: on your back, knees bent, feet flat, arms at your sides. Brace your belly and draw your shoulder blades back and down. Lift both feet and straighten your knees until your thighs are vertical, toes pointing away. Rest your hands on your thighs.",
      "tools": [],
      "cfg": {
@@ -2545,7 +2586,7 @@ window.CONTENT = {
      "name": "Supine Bicycle Crunches",
      "how": "Set up: on your back, hands lightly behind your head, abs braced. Lift both feet until your thighs are vertical, knees bent 90°. Do it: 1. Breathe out and drive one knee toward your chest while the other leg extends, staying off the floor. 2. Curl up and rotate so the opposite elbow moves toward the bent knee. Hold 1–2 seconds. 3. Return and switch sides. One rep is: one curl and turn to one side. Count each side separately. Keep: lower back pressed down, the turn coming from your trunk, and your head supported without pulling.",
      "note": "Ultimate",
-     "see": null,
+     "see": "acefitness.org/resources/everyone/exercise-library/241/supine-bicycle-crunches",
      "startLine": "Set up: on your back, hands lightly behind your head, abs braced. Lift both feet until your thighs are vertical, knees bent 90°.",
      "tools": [],
      "cfg": {
@@ -2755,7 +2796,7 @@ window.CONTENT = {
      "name": "Toe Taps",
      "how": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down. Do it: 1. Breathe out and lower one foot until your toes tap the floor, keeping that knee bent 90°. 2. Breathe in and lift it back to the start. 3. Switch legs with every rep. One rep is: one tap. Count each leg's taps separately. Keep: lower back flat and ribs down. Reach the foot down from the hip without bending the knee more.",
      "note": "Her start",
-     "see": null,
+     "see": "healthline.com/health/exercise-fitness/dead-bug-exercise",
      "startLine": "Set up: on your back, arms at your sides, palms down. Lift both feet so your hips and knees are bent 90°, shins parallel to the floor. Press your lower back into the floor. First move: down.",
      "first": {
       "id": "first-down",
@@ -2859,7 +2900,7 @@ window.CONTENT = {
      "name": "Dead Bug",
      "how": "Set up: on your back, arms straight up toward the ceiling, hips and knees bent 90°. Draw your navel toward your spine and press your lower back into the floor. Do it: 1. Extend your right arm overhead and your left leg straight, stopping just short of the floor. 2. Return to the start. 3. Switch sides. One rep is: one arm and the opposite leg out and back. Keep: lower back down, slow control, no breath holding. Don't reach so far that your back lifts.",
      "note": "—",
-     "see": null,
+     "see": "nasm.org/resource-center/exercise-library/dead-bug",
      "startLine": "Set up: on your back, arms straight up toward the ceiling, hips and knees bent 90°. Draw your navel toward your spine and press your lower back into the floor.",
      "tools": [],
      "cfg": {
@@ -2924,7 +2965,7 @@ window.CONTENT = {
      "name": "Hollow Body Tuck Hold",
      "how": "Lie on your back, knees bent. Pull your ribs down so your lower back lightly touches the floor. Lift your head, shoulders and upper back 1–2 inches, reach your arms alongside your thighs, then lift your feet so your knees come toward your chest. Hold, then lower with control. One rep is: one hold. Start at 10 seconds and work up to 20. Keep: lower back pressed down. If it arches, bring your knees closer.",
      "note": "—",
-     "see": null,
+     "see": "onepeloton.com/blog/hollow-hold",
      "tools": [],
      "cfg": {
       "kind": "timed",
@@ -2948,7 +2989,7 @@ window.CONTENT = {
      "name": "Hollow Body Hold",
      "how": "From the tuck, slowly extend your legs away from your chest and reach your arms overhead. Your body forms a gentle \"C\". You don't need fully straight arms or legs. Hold, then lower with control. One rep is: one hold of 10–20 seconds. Keep: lower back pressed down. If it arches, bend your knees more or bring your arms back toward your thighs.",
      "note": "Ultimate",
-     "see": null,
+     "see": "onepeloton.com/blog/hollow-hold",
      "tools": [],
      "cfg": {
       "kind": "timed",
@@ -3975,7 +4016,7 @@ window.CONTENT = {
      "name": "Single-Leg Stance",
      "how": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor. Do it: 1. Hold. 2. Switch legs. One rep is: one hold for the full time, per leg. Keep: standing hip level, back tall.",
      "note": "Both start",
-     "see": null,
+     "see": "acefitness.org/blog/5658/5-ways-to-progress-traditional-balance-exercises",
      "startLine": "Set up: stand beside the counter, feet hip-width apart, one hand on the counter. Brace your core. Lift one knee to 90° with the foot flexed. Look at one spot on the wall or floor.",
      "tools": [],
      "cfg": {
@@ -4940,6 +4981,21 @@ window.CONTENT = {
     "fix": {
      "id": "fix-standing-reach-and-pulls",
      "text": "Should not feel, or fix: Leaning forward or backward, or your lower back arching. Reach up and over to the side without twisting."
+    }
+   }
+  },
+  "Calf Raises with Dumbbells": {
+   "muscles": "Rounded top part of the calf (gastrocnemius), flat muscle beneath it (soleus)",
+   "feel": "Calf muscles",
+   "fix": "Sharp, stabbing, or pinching pain in a joint means stop that move.",
+   "cues": {
+    "feel": {
+     "id": "feel-heel-off-a-step",
+     "text": "You should feel it in: Calf muscles"
+    },
+    "fix": {
+     "id": "fix-heel-off-a-step",
+     "text": "Should not feel, or fix: Sharp, stabbing, or pinching pain in a joint means stop that move."
     }
    }
   }
@@ -6153,27 +6209,33 @@ window.CONTENT = {
    "who": "Both"
   },
   {
+   "id": "say-calf-6",
+   "text": "A dumbbell in each hand, a hand near the counter. Lift both heels high, pause, lower slowly.",
+   "where": "Calf Raises ladder, step 2: Calf Raises with Dumbbells, short line",
+   "who": "Both"
+  },
+  {
    "id": "say-calf-2",
    "text": "One foot, holding the counter. Lift your heel high, pause, lower slowly.",
-   "where": "Calf Raises ladder, step 2: Single-Leg Calf Raises, short line",
+   "where": "Calf Raises ladder, step 3: Single-Leg Calf Raises, short line",
    "who": "Both"
   },
   {
    "id": "say-calf-3",
    "text": "One foot on the step, heel hanging off, hold the rail. Lift your heel, pause, lower slowly.",
-   "where": "Calf Raises ladder, step 3: Heel Off a Step, short line",
+   "where": "Calf Raises ladder, step 4: Heel Off a Step, short line",
    "who": "Both"
   },
   {
    "id": "say-calf-4",
    "text": "On the step, go up and down slowly. Pause at the top.",
-   "where": "Calf Raises ladder, step 4: Slow and Paused, short line",
+   "where": "Calf Raises ladder, step 5: Slow and Paused, short line",
    "who": "Both"
   },
   {
    "id": "say-calf-5",
    "text": "Hold the weight in one hand. Lift your heels, pause, lower slowly.",
-   "where": "Calf Raises ladder, step 5: With a Dumbbell, short line",
+   "where": "Calf Raises ladder, step 6: With a Dumbbell, short line",
    "who": "Both"
   },
   {
@@ -7554,7 +7616,7 @@ window.CONTENT = {
  "mobility": {
   "title": "Mobility Routine",
   "blurb": "Loosens your ankles, hips, and mid-back before cardio.",
-  "text": "This is about 6 minutes, done on Tue, Thu and Sat before your cardio. Do 10 reps per side, with about 10 seconds to get into position and to switch.",
+  "text": "This is about 6 minutes, done on Tue, Thu and Sat before your cardio. You can also do it on any other day. Do 10 reps per side, with about 10 seconds to get into position and to switch.",
   "reps": 10,
   "repSec": 2,
   "moves": [
@@ -7581,7 +7643,8 @@ window.CONTENT = {
       "id": "say-mobility-wall-ankle-mobilization",
       "text": "Hands on the wall, front toes near it. Heel down, drive your knee toward the wall."
      }
-    }
+    },
+    "see": "acefitness.org/certifiednewsarticle/2910/a-detailed-guide-to-designing-activity-specific-warm-up-and-mobility-drills"
    },
    {
     "key": "quadruped-rotation",
@@ -7606,7 +7669,8 @@ window.CONTENT = {
       "id": "say-mobility-quadruped-rotation",
       "text": "Hands and knees, one hand behind your head. Lift that elbow to the ceiling, then return."
      }
-    }
+    },
+    "see": "acefitness.org/resources/pros/expert-articles/5203/top-exercises-to-gain-thoracic-mobility"
    },
    {
     "key": "runner-s-lunge-with-rotation",
@@ -7631,7 +7695,8 @@ window.CONTENT = {
       "id": "say-mobility-runner-s-lunge-with-rotation",
       "text": "Lunge with hands by your front foot. Reach that arm up and turn, then return."
      }
-    }
+    },
+    "see": "acefitness.org/resources/pros/expert-articles/5203/top-exercises-to-gain-thoracic-mobility"
    },
    {
     "key": "standing-rotation",
@@ -7656,7 +7721,8 @@ window.CONTENT = {
       "id": "say-mobility-standing-rotation",
       "text": "One foot back. Turn toward your front inner thigh and return."
      }
-    }
+    },
+    "see": "acefitness.org/resources/pros/expert-articles/5203/top-exercises-to-gain-thoracic-mobility"
    },
    {
     "key": "standing-reach-and-pulls",
@@ -7681,7 +7747,8 @@ window.CONTENT = {
       "id": "say-mobility-standing-reach-and-pulls",
       "text": "One foot back, elbow bent. Reach that arm overhead and bend to the side."
      }
-    }
+    },
+    "see": "acefitness.org/resources/pros/expert-articles/5203/top-exercises-to-gain-thoracic-mobility"
    }
   ]
  }

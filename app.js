@@ -55,12 +55,13 @@
     pace: store.get('pace', N.paceDefault),
     repspeed: store.get('repspeed', N.paceDefault),
     talk: store.get('talk', 1),
+    captions: store.get('captions', 1),
     ff: store.get('ff', 'off'),
     theme: store.get('theme', 'match'),
     voicepick: store.get('voicepick', 'auto'),
     rounds: store.get('rounds', N.roundsDefault)
   };
-  var BUILD = 'Version 1.1 \u00b7 Dec 8, 2026 \u00b7 7:33 PM CST';
+  var BUILD = 'Version 1.2 \u00b7 Dec 11, 2026 \u00b7 6:39 PM CST';
   /* week 1 starts on plan.start; weeks keep counting after week 4 (Next Phase) */
   function planWeek(dt) {
     var P = C.plan, a = P.start.split('-'), d = dt || new Date();
@@ -130,6 +131,16 @@
     store.set('resume', null);
     store.set('reset_v11', 1);
   }
+  /* Dec 11 (Version 1.2): the Calf Raises ladder gained a step at 2 (Calf Raises with Dumbbells, Kay's start). Her step 2 stays on step 2, which is now the two-leg version she can do;
+     her steps from 3 up and his steps from 2 up move up one so each stays on the same version. An old unfinished workout is dropped once. */
+  if (store.get('reset_v12', 0) !== 1) {
+    [['her', 3], ['his', 2]].forEach(function (x) {
+      var k = 'step_' + x[0] + '_calf', v = store.get(k, null);
+      if (typeof v === 'number' && v >= x[1]) store.set(k, v + 1);
+    });
+    store.set('resume', null);
+    store.set('reset_v12', 1);
+  }
   var WEEK = planWeek();
   var RATES = [0.7, 0.85, 1, 1.2, 1.4];
   var SPEEDNAMES = ['Slowest', 'Slow', 'Normal', 'Fast', 'Faster'];
@@ -141,6 +152,7 @@
   if (!(S.pace >= 0 && S.pace < N.paceNames.length)) S.pace = N.paceDefault;
   if (!(S.repspeed >= 0 && S.repspeed < N.paceNames.length)) S.repspeed = N.paceDefault;
   if (S.talk !== 0 && S.talk !== 1) S.talk = 1;
+  if (S.captions !== 0 && S.captions !== 1) S.captions = 1;
   if (['both', 'feel', 'fix', 'off'].indexOf(S.ff) < 0) S.ff = 'off';
   /* the look: Match phone (Soft glow by day, Dark athletic when the phone is dark), or one theme always */
   var THEMES = [{ t: 'Match phone', v: 'match' }, { t: 'Soft glow', v: 'glow' }, { t: 'Dark athletic', v: 'dark' }, { t: 'Sunrise', v: 'sun' }];
@@ -329,6 +341,7 @@
     showCap: function (it) {
       clearTimeout(this.capTimer);
       if (!G.ui || !G.ui.cap) return;
+      if (!S.captions) { G.ui.cap.textContent = ''; return; }
       if (it.nocap) { G.ui.cap.textContent = ''; return; }
       G.ui.cap.textContent = it.parts.map(function (p) { return p.text; }).join(' ');
     },
@@ -504,9 +517,22 @@
 
   /* ---------- playing screens ---------- */
   function paceLabel() { return 'Pace: ' + N.paceNames[S.pace]; }
-  function cyclePace() {
-    S.pace = (S.pace + 1) % N.paceNames.length; store.set('pace', S.pace);
+  /* Pace changes take effect at once: the countdown on screen and every switch-sides pause in the current move use the new length */
+  function applyPace() {
+    var s = G.step, b = N.breakSec[S.pace];
+    if (!G.running || !s) return;
+    if (s.t === 'ready') s.dur = b;
+    else if (s.tracks) s.tracks.forEach(function (t) { t.ph.forEach(function (p) { if (p.pace) p.dur = b; }); });
+    else if (s.t === 'warmup' && s.parts) s.parts.forEach(function (p) { if (p.gap) p.sec = b; });
     if (G.ui && G.ui.pace) G.ui.pace.textContent = paceLabel();
+    TESTLOG('pace-apply', b);
+  }
+  function setPace(v) {
+    S.pace = v; store.set('pace', v);
+    applyPace();
+  }
+  function cyclePace() {
+    setPace((S.pace + 1) % N.paceNames.length);
     TESTLOG('pace', S.pace);
   }
   function scaffold(sec, secName, prog) {
@@ -519,6 +545,7 @@
     ui.cards = h('div', { class: 'cards' });
     ui.mot = h('div', { class: 'mot' }, '');
     ui.cap = h('div', { class: 'cap' }, '');
+    if (!S.captions) ui.cap.style.display = 'none';
     ui.pause = h('button', { class: 'btn alt', type: 'button', onclick: function () { togglePause(); } }, 'Pause');
     ui.repeat = h('button', { class: 'btn alt', type: 'button', onclick: function () { repeatStep(); } }, 'Repeat');
     ui.skip = h('button', { class: 'btn', type: 'button', onclick: function () { skipPress(); } }, 'Skip');
@@ -592,7 +619,7 @@
   function seqSum(seq) { return seq.reduce(function (a, q) { return a + q[1]; }, 0); }
   function holdPh(dur, label) { return { k: 'hold', dur: dur, beep: true, label: label, strip: 'HOLD', cls: 'hold', say: CUE.hold }; }
   function brkPh() { return { k: 'brk', dur: N.holdBreak, label: 'Rest', strip: 'REST', cls: 'pause', say: CUE.rest }; }
-  function switchPh(cue, label) { return { k: 'pause', dur: breakSec(), beep: true, label: label, strip: 'SWITCH', cls: 'wswitch', say: cue }; }
+  function switchPh(cue, label) { return { k: 'pause', pace: true, dur: breakSec(), beep: true, label: label, strip: 'SWITCH', cls: 'wswitch', say: cue }; }
   function holdPhases(pid, R, set) {
     var c = R.cfg, n = holdsIn(holdPatOf(pid, R.ladder), set), ph = [], i, sd, unit;
     if (c.sides === 'legs' || c.sides === 'sides') {
@@ -629,10 +656,10 @@
     if (st.mob) {
       var seq = scaleSeq([['REP', C.mobility.repSec]]), rs = seqSum(seq), mr = C.mobility.reps;
       ph.push({ k: 'reps', n: mr, repSec: rs, dur: mr * rs, label: 'Side 1', done: true, seq: null });
-      ph.push({ k: 'pause', dur: breakSec(), beep: true, label: 'Switch sides', strip: 'SWITCH', cls: 'wswitch', say: CUE.sides });
+      ph.push({ k: 'pause', pace: true, dur: breakSec(), beep: true, label: 'Switch sides', strip: 'SWITCH', cls: 'wswitch', say: CUE.sides });
       ph.push({ k: 'reps', n: mr, repSec: rs, dur: mr * rs, label: 'Side 2', done: true, seq: null });
     } else if (st.kind === 'once') ph.push({ k: 'hold', dur: N.hold, beep: true, label: 'Hold' });
-    else ph.push({ k: 'hold', dur: N.hold, beep: true, label: 'Side 1' }, { k: 'pause', dur: breakSec(), beep: true, label: 'Switch sides', say: CUE.sides }, { k: 'hold', dur: N.hold, beep: true, label: 'Side 2' });
+    else ph.push({ k: 'hold', dur: N.hold, beep: true, label: 'Side 1' }, { k: 'pause', pace: true, dur: breakSec(), beep: true, label: 'Switch sides', say: CUE.sides }, { k: 'hold', dur: N.hold, beep: true, label: 'Side 2' });
     return { pid: null, ph: ph, pi: 0, el: 0, fin: false, repIdx: -1, upSaid: false, downSaid: false };
   }
 
@@ -834,7 +861,7 @@
     var ui = scaffold('warm', 'Warm-up', C.warmup.label);
     s.age = 0; s.pi = 0; s.pel = 0; s.said = -1; s.parts = []; s.prep = 0;
     C.warmup.parts.forEach(function (p, i) {
-      if (i > 0) s.parts.push({ gap: true, next: p.name, cue: p.next, sec: breakSec() });
+      if (i > 0) s.parts.push({ gap: true, pace: true, next: p.name, cue: p.next, sec: breakSec() });
       s.parts.push({ part: i + 1, name: p.name.toUpperCase(), sec: p.sec, how: p.how });
     });
     var who = namedList().map(shownName).join(' & ');
@@ -936,6 +963,11 @@
       if (!s.single && s.n === 1 && s.set >= 2) Voice.say([CUEBY['set-' + s.set]], { blocking: s.listen });
       Voice.say([CUEBY['move-' + s.n]], { blocking: s.listen });
       if (s.set >= 2) {
+        var nmOf = act.map(function (pid) { return res[pid].name.replace(/\s*\([^)]*\)/g, ''); });
+        if (nmOf.every(function (x) { return x === nmOf[0]; })) Voice.say([{ text: nmOf[0] + '.' }], { blocking: s.listen });
+        else act.forEach(function (pid) { Voice.say([{ text: sayName(pid) + ', ' + res[pid].name.replace(/\s*\([^)]*\)/g, '') + '.' }], { blocking: s.listen }); });
+      }
+      if (s.set >= 2) {
         var firsts = act.filter(function (pid) { return res[pid].first; });
         if (firsts.length) queueCueGroups(firsts, function (pid) { return res[pid].first; }, ['first'], {});
       }
@@ -977,24 +1009,15 @@
   stepTick.ready = function (s, dt) {
     s.age += dt;
     var shown;
-    if (s.listen && Voice.blockingPending() && s.listenWait < 120) {
-      s.listenWait += dt;
-      G.ui.phase.textContent = 'Listen';
-      s.cardsList.forEach(function (x) {
-        x.card.big.textContent = x.on ? 'LISTEN' : 'Done';
-        x.card.st.textContent = x.on ? 'Listen to how to do it' : 'Done — rest';
-        x.card.barFill.style.width = '0%';
-      });
-      return;
-    }
     var before = s.dur - s.el;
     s.el += dt;
     beepCross(before, s.dur - s.el);
     shown = String(Math.max(0, Math.ceil(s.dur - s.el)));
-    G.ui.phase.textContent = 'Get ready';
+    var talking = s.listen && Voice.blockingPending();
+    G.ui.phase.textContent = talking ? 'Listen' : 'Get ready';
     s.cardsList.forEach(function (x) {
       x.card.big.textContent = x.on ? shown : 'Done';
-      x.card.st.textContent = x.on ? (s.what === 'walk' ? 'Get ready' : 'Get into position') : 'Done — rest';
+      x.card.st.textContent = x.on ? (talking ? 'Listen, and get into position' : (s.what === 'walk' ? 'Get ready' : 'Get into position')) : 'Done — rest';
       x.card.barFill.style.width = Math.min(1, s.el / s.dur) * 100 + '%';
     });
     if (s.el >= s.dur) advance();
@@ -1063,7 +1086,7 @@
     var ui = scaffold('cool', secNameOf(s.grp), (s.grp === 'mobility' ? 'Move ' : 'Stretch ') + (s.k + 1) + ' of ' + s.total + ((s.rounds > 1 && !s.single) ? ' · Round ' + s.round + ' of ' + s.rounds : ''));
     var t = mkStretchTrack(s.st);
     s.age = 0; s.frozen = 0; s.tracks = [t]; s.activeCount = namedList().length;
-    var card = makeCard({ who: namedList().map(shownName).join(' & '), mv: s.st.name, amt: s.st.targets, howText: s.st.how, howOpen: true });
+    var card = makeCard({ who: namedList().map(shownName).join(' & '), mv: s.st.name, amt: s.st.targets, see: s.st.see || null, howText: s.st.how, howOpen: true });
     s.cardsList = [{ card: card, t: t, on: true }];
     ui.phase.textContent = 'Go';
     setUpDownMode(s);
@@ -1331,8 +1354,8 @@
       TESTLOG('skip', 'warm-part'); return;
     }
     if (s.t === 'ready') {
-      if (s.listen && Voice.blockingPending() && s.listenWait < 120) {
-        Voice.clear(); s.listenWait = 120; s.dur = SKIP_PREP; s.el = 0;
+      if (s.listen && Voice.blockingPending()) {
+        Voice.clear(); if (s.dur - s.el > SKIP_PREP) s.el = s.dur - SKIP_PREP;
         TESTLOG('skip', 'talk'); return;
       }
       if (s.dur - s.el > SKIP_PREP) s.el = s.dur - SKIP_PREP;
@@ -1349,7 +1372,7 @@
       var p = s.parts[s.pi];
       return p && p.gap ? 'Skip wait' : 'Skip part';
     }
-    if (s.t === 'ready') return (s.listen && Voice.blockingPending() && s.listenWait < 120) ? 'Skip talk' : 'Skip wait';
+    if (s.t === 'ready') return (s.listen && Voice.blockingPending()) ? 'Skip talk' : 'Skip wait';
     if (s.t === 'move' || s.t === 'stretch') return 'Skip move';
     if (s.t === 'rest') return 'Skip rest';
     return 'Skip';
@@ -1725,6 +1748,8 @@
     return h('section', { class: 'sec voicebox' }, h('h2', {}, 'Voice'),
       h('label', {}, 'Speed'), speedRow,
       h('label', {}, 'Voice (the phone voice; your own recordings still play first)'), h('div', { class: 'ctl' }, pickSel), h('div', { class: 'vtest' }, refresh), pickNote,
+      h('label', {}, 'Captions (the spoken words shown on screen)'),
+      segOf([{ t: 'On', v: 1 }, { t: 'Off', v: 0 }], function () { return S.captions; }, function (v) { S.captions = v; store.set('captions', v); }),
       h('label', {}, 'Spoken instructions (how to do each move)'),
       segOf([{ t: 'On', v: 1 }, { t: 'Off', v: 0 }], function () { return S.talk; }, function (v) { S.talk = v; store.set('talk', v); }),
       h('label', {}, 'Spoken feel and fix (what you should feel, and what to fix)'),
@@ -1739,7 +1764,7 @@
   function settingsBox() {
     return h('section', { class: 'sec voicebox' }, h('h2', {}, 'Pace, rep speed and rounds'),
       h('label', {}, 'Pace (time to get ready and to switch sides)'),
-      segOf(N.paceNames.map(function (n, i) { return { t: n, v: i }; }), function () { return S.pace; }, function (v) { S.pace = v; store.set('pace', v); }),
+      segOf(N.paceNames.map(function (n, i) { return { t: n, v: i }; }), function () { return S.pace; }, function (v) { setPace(v); }),
       h('label', {}, 'Rep speed (reps, and the circuit)'),
       segOf(N.paceNames.map(function (n, i) { return { t: n, v: i }; }), function () { return S.repspeed; }, function (v) { S.repspeed = v; store.set('repspeed', v); }),
       h('label', {}, 'Rounds (cool-down and Hip Flexibility)'),
@@ -2192,6 +2217,6 @@
   }
 
   /* ---------- go ---------- */
-  if (TEST) window.__app = { mkTrack: mkTrack, mkStretchTrack: mkStretchTrack, curMoves: curMoves, S: S, G: G, Voice: Voice, Snd: Snd, N: N, C: C, startDay: startDay, resolve: resolve, histLine: histLine, togglePause: togglePause, startSingle: startSingle, startTimer: startTimer, startCardio: startCardio, startHip: startHip, repeatStep: repeatStep, planWeek: planWeek, bracket: bracket, histList: histList, renderHome: renderHome, renderSettings: renderSettings, renderProgress: renderProgress, renderWeek: renderWeek, renderMoveUp: renderMoveUp, renderBackup: renderBackup, backupData: backupData, renderPre: renderPre, progressDue: progressDue, eqOf: eqOf, setEq: setEq, wristNow: wristNow, doResume: doResume, getResume: getResume, renderCardio: renderCardio, isRestDay: isRestDay, holdPatOf: holdPatOf, wtOf: wtOf, setWtOf: setWtOf, advance: advance, store: store, windowLeft: windowLeft, cyclePace: cyclePace, cardioDefault: cardioDefault, walkDefault: walkDefault, buildDay: buildDay, startMobility: startMobility, speedSegs: speedSegs, timedOf: timedOf, setTimedOf: setTimedOf };
+  if (TEST) window.__app = { mkTrack: mkTrack, mkStretchTrack: mkStretchTrack, curMoves: curMoves, S: S, G: G, Voice: Voice, Snd: Snd, N: N, C: C, startDay: startDay, resolve: resolve, histLine: histLine, togglePause: togglePause, startSingle: startSingle, startTimer: startTimer, startCardio: startCardio, startHip: startHip, repeatStep: repeatStep, planWeek: planWeek, bracket: bracket, histList: histList, renderHome: renderHome, renderSettings: renderSettings, renderProgress: renderProgress, renderWeek: renderWeek, renderMoveUp: renderMoveUp, renderBackup: renderBackup, backupData: backupData, renderPre: renderPre, progressDue: progressDue, eqOf: eqOf, setEq: setEq, wristNow: wristNow, doResume: doResume, getResume: getResume, renderCardio: renderCardio, isRestDay: isRestDay, holdPatOf: holdPatOf, wtOf: wtOf, setWtOf: setWtOf, advance: advance, store: store, windowLeft: windowLeft, cyclePace: cyclePace, startPlan: startPlan, setPace: setPace, applyPace: applyPace, cardioDefault: cardioDefault, walkDefault: walkDefault, buildDay: buildDay, startMobility: startMobility, speedSegs: speedSegs, timedOf: timedOf, setTimedOf: setTimedOf };
   if (store.get('safety_ok', false)) renderHome(); else renderSafety();
 })();
